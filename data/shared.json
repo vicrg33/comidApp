@@ -1,0 +1,829 @@
+{
+  "schemaVersion": 1,
+  "recipes": {
+    "schemaVersion": 1,
+    "recipes": [
+      {
+        "id": "5315f576-151d-434e-b776-814d5c13b805",
+        "name": "habas",
+        "minutes": 200,
+        "servings": 4,
+        "kcal": 200,
+        "macros": [
+          80,
+          10,
+          10
+        ],
+        "categories": [
+          "Carnes"
+        ],
+        "ingredients": [
+          {
+            "name": "chiken",
+            "quantity": 400,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "frie"
+        ]
+      },
+      {
+        "id": "ejemplo-inicial-v1-lentejas",
+        "name": "Lentejas con verduras",
+        "categories": [
+          "Legumbres",
+          "Verduras"
+        ],
+        "minutes": 50,
+        "servings": 4,
+        "kcal": 430,
+        "macros": [
+          24,
+          56,
+          20
+        ],
+        "ingredients": [
+          {
+            "name": "lentejas",
+            "quantity": 400,
+            "unit": "g"
+          },
+          {
+            "name": "zanahoria",
+            "quantity": 200,
+            "unit": "g"
+          },
+          {
+            "name": "cebolla",
+            "quantity": 150,
+            "unit": "g"
+          },
+          {
+            "name": "pimiento rojo",
+            "quantity": 150,
+            "unit": "g"
+          },
+          {
+            "name": "tomate triturado",
+            "quantity": 200,
+            "unit": "g"
+          },
+          {
+            "name": "aceite de oliva",
+            "quantity": 20,
+            "unit": "ml"
+          },
+          {
+            "name": "agua",
+            "quantity": 1200,
+            "unit": "ml"
+          },
+          {
+            "name": "sal",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "pimentón",
+            "quantity": null,
+            "unit": "al gusto"
+          }
+        ],
+        "steps": [
+          "Lavar las lentejas y cortar las verduras en trozos pequeños.",
+          "Calentar el aceite en una olla y rehogar cebolla, zanahoria y pimiento.",
+          "Añadir tomate y pimentón; remover unos minutos.",
+          "Incorporar lentejas y agua. Cocer a fuego suave hasta que estén tiernas, añadiendo agua si hace falta.",
+          "Ajustar de sal y repartir en cuatro raciones."
+        ],
+        "isExample": true
+      },
+      {
+        "id": "ejemplo-inicial-v1-pollo",
+        "name": "Pollo al curry con arroz",
+        "categories": [
+          "Carnes",
+          "Arroces"
+        ],
+        "minutes": 30,
+        "servings": 2,
+        "kcal": 590,
+        "macros": [
+          32,
+          43,
+          25
+        ],
+        "ingredients": [
+          {
+            "name": "pechuga de pollo",
+            "quantity": 300,
+            "unit": "g"
+          },
+          {
+            "name": "arroz",
+            "quantity": 150,
+            "unit": "g"
+          },
+          {
+            "name": "leche de coco",
+            "quantity": 150,
+            "unit": "ml"
+          },
+          {
+            "name": "cebolla",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "name": "aceite de oliva",
+            "quantity": 10,
+            "unit": "ml"
+          },
+          {
+            "name": "curry",
+            "quantity": 5,
+            "unit": "g"
+          },
+          {
+            "name": "sal",
+            "quantity": null,
+            "unit": "al gusto"
+          }
+        ],
+        "steps": [
+          "Cocer el arroz en agua siguiendo las indicaciones del envase y escurrir.",
+          "Cortar el pollo en dados y picar la cebolla.",
+          "Rehogar la cebolla con aceite, añadir el pollo y dorar.",
+          "Agregar curry y leche de coco; cocinar hasta que el pollo esté completamente hecho.",
+          "Servir con el arroz y repartir en dos raciones."
+        ],
+        "isExample": true
+      },
+      {
+        "id": "ejemplo-inicial-v1-crema",
+        "name": "Crema de calabacín y patata",
+        "categories": [
+          "Verduras",
+          "Sopas y cremas"
+        ],
+        "minutes": 35,
+        "servings": 4,
+        "kcal": 220,
+        "macros": [
+          12,
+          53,
+          35
+        ],
+        "ingredients": [
+          {
+            "name": "calabacín",
+            "quantity": 800,
+            "unit": "g"
+          },
+          {
+            "name": "patata",
+            "quantity": 400,
+            "unit": "g"
+          },
+          {
+            "name": "cebolla",
+            "quantity": 150,
+            "unit": "g"
+          },
+          {
+            "name": "aceite de oliva",
+            "quantity": 30,
+            "unit": "ml"
+          },
+          {
+            "name": "agua",
+            "quantity": 700,
+            "unit": "ml"
+          },
+          {
+            "name": "sal",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "pimienta",
+            "quantity": null,
+            "unit": "al gusto"
+          }
+        ],
+        "steps": [
+          "Lavar el calabacín, pelar la patata y trocear junto con la cebolla.",
+          "Rehogar la cebolla en el aceite y añadir el resto de verduras.",
+          "Cubrir con el agua y cocer hasta que la patata esté tierna.",
+          "Triturar, ajustar de sal y pimienta y añadir agua si se desea más ligera."
+        ],
+        "isExample": true
+      },
+      {
+        "id": "ejemplo-inicial-v1-pasta",
+        "name": "Pasta con tomate y atún",
+        "categories": [
+          "Pastas",
+          "Pescados"
+        ],
+        "minutes": 25,
+        "servings": 2,
+        "kcal": 560,
+        "macros": [
+          27,
+          54,
+          19
+        ],
+        "ingredients": [
+          {
+            "name": "pasta",
+            "quantity": 180,
+            "unit": "g"
+          },
+          {
+            "name": "atún al natural escurrido",
+            "quantity": 160,
+            "unit": "g"
+          },
+          {
+            "name": "tomate triturado",
+            "quantity": 300,
+            "unit": "g"
+          },
+          {
+            "name": "cebolla",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "name": "aceite de oliva",
+            "quantity": 15,
+            "unit": "ml"
+          },
+          {
+            "name": "orégano",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "sal",
+            "quantity": null,
+            "unit": "al gusto"
+          }
+        ],
+        "steps": [
+          "Picar la cebolla y rehogarla en el aceite.",
+          "Añadir el tomate y cocinar a fuego suave durante unos 15 minutos.",
+          "Cocer la pasta según el envase y reservar un poco del agua de cocción.",
+          "Mezclar la salsa con el atún escurrido y el orégano.",
+          "Incorporar la pasta y, si hace falta, un poco del agua reservada."
+        ],
+        "isExample": true
+      },
+      {
+        "id": "ejemplo-inicial-v1-salmon",
+        "name": "Salmón al horno con patata",
+        "categories": [
+          "Pescados",
+          "Verduras"
+        ],
+        "minutes": 45,
+        "servings": 2,
+        "kcal": 610,
+        "macros": [
+          30,
+          28,
+          42
+        ],
+        "ingredients": [
+          {
+            "name": "salmón",
+            "quantity": 350,
+            "unit": "g"
+          },
+          {
+            "name": "patata",
+            "quantity": 400,
+            "unit": "g"
+          },
+          {
+            "name": "calabacín",
+            "quantity": 300,
+            "unit": "g"
+          },
+          {
+            "name": "aceite de oliva",
+            "quantity": 15,
+            "unit": "ml"
+          },
+          {
+            "name": "limón",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "sal",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "pimienta",
+            "quantity": null,
+            "unit": "al gusto"
+          }
+        ],
+        "steps": [
+          "Precalentar el horno a 200 °C y cortar patata y calabacín en rodajas finas.",
+          "Colocar las verduras en una fuente con el aceite, sal y pimienta. Hornear unos 25 minutos.",
+          "Añadir el salmón y zumo de limón.",
+          "Hornear hasta que el pescado esté hecho y las patatas tiernas; el tiempo depende del grosor."
+        ],
+        "isExample": true
+      },
+      {
+        "id": "ejemplo-inicial-v1-tortilla",
+        "name": "Tortilla de espinacas",
+        "categories": [
+          "Huevos",
+          "Verduras"
+        ],
+        "minutes": 20,
+        "servings": 2,
+        "kcal": 290,
+        "macros": [
+          30,
+          10,
+          60
+        ],
+        "ingredients": [
+          {
+            "name": "huevo",
+            "quantity": 4,
+            "unit": "unidades"
+          },
+          {
+            "name": "espinacas",
+            "quantity": 250,
+            "unit": "g"
+          },
+          {
+            "name": "cebolla",
+            "quantity": 80,
+            "unit": "g"
+          },
+          {
+            "name": "aceite de oliva",
+            "quantity": 15,
+            "unit": "ml"
+          },
+          {
+            "name": "sal",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "pimienta",
+            "quantity": null,
+            "unit": "al gusto"
+          }
+        ],
+        "steps": [
+          "Picar la cebolla y rehogar con el aceite.",
+          "Añadir las espinacas y cocinar hasta que pierdan volumen y se evapore el exceso de agua.",
+          "Batir los huevos y mezclar con las verduras, sal y pimienta.",
+          "Cuajar la tortilla por ambos lados hasta que el huevo esté hecho."
+        ],
+        "isExample": true
+      },
+      {
+        "id": "ejemplo-inicial-v1-garbanzos",
+        "name": "Garbanzos salteados con espinacas",
+        "categories": [
+          "Legumbres",
+          "Verduras"
+        ],
+        "minutes": 20,
+        "servings": 2,
+        "kcal": 420,
+        "macros": [
+          23,
+          49,
+          28
+        ],
+        "ingredients": [
+          {
+            "name": "garbanzos cocidos escurridos",
+            "quantity": 400,
+            "unit": "g"
+          },
+          {
+            "name": "espinacas",
+            "quantity": 250,
+            "unit": "g"
+          },
+          {
+            "name": "cebolla",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "name": "ajo",
+            "quantity": 2,
+            "unit": "unidades"
+          },
+          {
+            "name": "aceite de oliva",
+            "quantity": 20,
+            "unit": "ml"
+          },
+          {
+            "name": "pimentón",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "comino",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "sal",
+            "quantity": null,
+            "unit": "al gusto"
+          }
+        ],
+        "steps": [
+          "Enjuagar y escurrir los garbanzos cocidos.",
+          "Picar cebolla y ajo y rehogar en el aceite.",
+          "Añadir espinacas y cocinar hasta que estén tiernas.",
+          "Incorporar los garbanzos, pimentón y comino; saltear unos minutos y ajustar de sal."
+        ],
+        "isExample": true
+      },
+      {
+        "id": "ejemplo-inicial-v1-arroz",
+        "name": "Arroz con verduras y huevo",
+        "categories": [
+          "Arroces",
+          "Verduras",
+          "Huevos"
+        ],
+        "minutes": 30,
+        "servings": 2,
+        "kcal": 510,
+        "macros": [
+          18,
+          57,
+          25
+        ],
+        "ingredients": [
+          {
+            "name": "arroz",
+            "quantity": 160,
+            "unit": "g"
+          },
+          {
+            "name": "huevo",
+            "quantity": 2,
+            "unit": "unidades"
+          },
+          {
+            "name": "zanahoria",
+            "quantity": 150,
+            "unit": "g"
+          },
+          {
+            "name": "guisantes",
+            "quantity": 150,
+            "unit": "g"
+          },
+          {
+            "name": "pimiento rojo",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "name": "aceite de oliva",
+            "quantity": 20,
+            "unit": "ml"
+          },
+          {
+            "name": "sal",
+            "quantity": null,
+            "unit": "al gusto"
+          }
+        ],
+        "steps": [
+          "Cocer el arroz según el envase y escurrir.",
+          "Cortar zanahoria y pimiento en dados y saltear con el aceite.",
+          "Añadir guisantes y cocinar hasta que todas las verduras estén tiernas.",
+          "Agregar los huevos batidos y remover hasta que estén cuajados.",
+          "Incorporar el arroz, mezclar bien y ajustar de sal."
+        ],
+        "isExample": true
+      },
+      {
+        "id": "ejemplo-inicial-v1-merluza",
+        "name": "Merluza con tomate y guisantes",
+        "categories": [
+          "Pescados",
+          "Verduras"
+        ],
+        "minutes": 30,
+        "servings": 2,
+        "kcal": 330,
+        "macros": [
+          42,
+          25,
+          33
+        ],
+        "ingredients": [
+          {
+            "name": "merluza",
+            "quantity": 350,
+            "unit": "g"
+          },
+          {
+            "name": "tomate triturado",
+            "quantity": 300,
+            "unit": "g"
+          },
+          {
+            "name": "guisantes",
+            "quantity": 150,
+            "unit": "g"
+          },
+          {
+            "name": "cebolla",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "name": "aceite de oliva",
+            "quantity": 20,
+            "unit": "ml"
+          },
+          {
+            "name": "agua",
+            "quantity": 100,
+            "unit": "ml"
+          },
+          {
+            "name": "sal",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "perejil",
+            "quantity": null,
+            "unit": "al gusto"
+          }
+        ],
+        "steps": [
+          "Picar la cebolla y rehogar en el aceite.",
+          "Añadir tomate, agua y guisantes. Cocinar a fuego suave unos 15 minutos.",
+          "Colocar la merluza sobre la salsa y tapar.",
+          "Cocinar hasta que el pescado esté hecho; ajustar de sal y terminar con perejil."
+        ],
+        "isExample": true
+      },
+      {
+        "id": "ejemplo-inicial-v1-ensalada",
+        "name": "Ensalada de alubias blancas",
+        "categories": [
+          "Legumbres",
+          "Ensaladas"
+        ],
+        "minutes": 15,
+        "servings": 2,
+        "kcal": 400,
+        "macros": [
+          21,
+          48,
+          31
+        ],
+        "ingredients": [
+          {
+            "name": "alubias blancas cocidas escurridas",
+            "quantity": 400,
+            "unit": "g"
+          },
+          {
+            "name": "tomate",
+            "quantity": 250,
+            "unit": "g"
+          },
+          {
+            "name": "pepino",
+            "quantity": 150,
+            "unit": "g"
+          },
+          {
+            "name": "cebolla",
+            "quantity": 60,
+            "unit": "g"
+          },
+          {
+            "name": "aceite de oliva",
+            "quantity": 20,
+            "unit": "ml"
+          },
+          {
+            "name": "vinagre",
+            "quantity": 15,
+            "unit": "ml"
+          },
+          {
+            "name": "sal",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "perejil",
+            "quantity": null,
+            "unit": "al gusto"
+          }
+        ],
+        "steps": [
+          "Enjuagar y escurrir bien las alubias cocidas.",
+          "Lavar tomate y pepino, y cortar en dados junto con la cebolla.",
+          "Mezclar aceite, vinagre y sal para el aliño.",
+          "Juntar alubias y verduras, aliñar y terminar con perejil picado."
+        ],
+        "isExample": true
+      }
+    ],
+    "categories": [
+      "Carnes",
+      "Pescados",
+      "Legumbres",
+      "Verduras",
+      "Arroces",
+      "Pastas",
+      "Huevos",
+      "Sopas y cremas",
+      "Ensaladas",
+      "Postres",
+      "Otros"
+    ],
+    "seedBatches": [
+      "recetas-iniciales-v1"
+    ]
+  },
+  "menu": {
+    "schemaVersion": 1,
+    "defaultPeople": 2,
+    "weeks": {
+      "2026-11-23": {
+        "days": [
+          {
+            "lunch": {
+              "people": 2,
+              "notes": "",
+              "outside": false,
+              "dishes": [
+                {
+                  "id": "90db9552-687c-4409-ae72-f672f6fb64fd",
+                  "recipeId": "5315f576-151d-434e-b776-814d5c13b805",
+                  "servings": 2,
+                  "recipe": {
+                    "id": "5315f576-151d-434e-b776-814d5c13b805",
+                    "name": "habas",
+                    "minutes": 200,
+                    "servings": 4,
+                    "kcal": 200,
+                    "macros": [
+                      80,
+                      10,
+                      10
+                    ],
+                    "categories": [
+                      "Carnes"
+                    ],
+                    "ingredients": [
+                      {
+                        "name": "chiken",
+                        "quantity": 400,
+                        "unit": "g"
+                      }
+                    ],
+                    "steps": [
+                      "frie"
+                    ]
+                  }
+                }
+              ]
+            },
+            "dinner": {
+              "people": 2,
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            }
+          },
+          {
+            "lunch": {
+              "people": 2,
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            },
+            "dinner": {
+              "people": 2,
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            }
+          },
+          {
+            "lunch": {
+              "people": 2,
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            },
+            "dinner": {
+              "people": 2,
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            }
+          },
+          {
+            "lunch": {
+              "people": 2,
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            },
+            "dinner": {
+              "people": 2,
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            }
+          },
+          {
+            "lunch": {
+              "people": 2,
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            },
+            "dinner": {
+              "people": 2,
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            }
+          },
+          {
+            "lunch": {
+              "people": 2,
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            },
+            "dinner": {
+              "people": 2,
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            }
+          },
+          {
+            "lunch": {
+              "people": 2,
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            },
+            "dinner": {
+              "people": 2,
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            }
+          }
+        ],
+        "shopping": {
+          "schemaVersion": 1,
+          "signature": "[{\"id\":\"[\\\"chiken\\\",\\\"g\\\"]\",\"name\":\"chiken\",\"quantity\":200,\"unit\":\"g\"}]",
+          "items": [
+            {
+              "id": "[\"chiken\",\"g\"]",
+              "name": "chiken",
+              "quantity": 200,
+              "unit": "g",
+              "requiredQuantity": 200,
+              "override": false,
+              "bought": false,
+              "manual": false
+            }
+          ]
+        }
+      }
+    }
+  }
+}
