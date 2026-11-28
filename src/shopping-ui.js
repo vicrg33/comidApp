@@ -1,0 +1,84 @@
+import { units } from './recipes.js';
+import { generate, manualItem, editQuantity, restoreQuantity, formatAmount, sortedItems, signature, shareText } from './shopping.js';
+
+const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const errorBox='<p data-shopping-error class="form-error" role="alert" tabindex="-1"></p>';
+export function createShopping({content,dialog,openDialog,heading,state,planner}) {
+  const week=()=>planner.week();
+  const label=()=>{const date=new Date();date.setHours(12,0,0,0);date.setDate(date.getDate()-(date.getDay()+6)%7+state.offset*7);return date.toLocaleDateString('es-ES',{day:'numeric',month:'long',year:'numeric'});};
+  function fail(error) {const box=(dialog.open?dialog:content).querySelector('[data-shopping-error]');if(box){box.textContent=error.message;box.focus();}}
+  function change(action) {planner.change(w=>{action(w);});document.querySelector('#announcement').textContent='Compra guardada en este navegador.';}
+  function render() {
+    try {
+      const w=week(),list=w.shopping,items=sortedItems(list),bought=items.filter(i=>i.bought).length;
+      const stale=list&&list.signature!==signature(w);
+      content.innerHTML=`${heading('Lista de la compra','Ingredientes del menú y productos que quieras añadir.')}${errorBox}<div class="purchase-toolbar"><button class="primary-button" data-shopping-generate>Generar lista</button><button class="danger-button" data-shopping-clear ${!items.length?'disabled':''}>Borrar lista</button></div>${stale?'<p class="purchase-notice">El menú ha cambiado o aún no has generado sus ingredientes. Pulsa Generar para actualizar la lista.</p>':''}<div class="shopping-layout"><section class="panel shopping-panel"><div class="shopping-progress"><strong>${bought} / ${items.length}</strong><span class="muted">productos comprados</span></div><progress max="${items.length||1}" value="${bought}" aria-label="Productos comprados"></progress>${items.length?`<ul class="shopping-list">${items.map(item=>`<li><label class="shopping-item ${item.bought?'bought':''}"><input type="checkbox" data-shopping-check="${esc(item.id)}" ${item.bought?'checked':''}><span>${esc(item.name)}${item.manual?'<small class="item-kind">Añadido manualmente</small>':item.override?'<small class="item-kind">Cantidad editada</small>':''}</span></label><button class="quantity-button" data-shopping-edit="${esc(item.id)}" aria-label="Editar cantidad de ${esc(item.name)}">${esc(formatAmount(item.quantity,item.unit))}<span aria-hidden="true">›</span></button></li>`).join('')}</ul>`:'<p class="empty-state">La lista está vacía. Genera los ingredientes del menú o añade un producto.</p>'}<button class="text-button add-product" data-shopping-add>+ Añadir producto manualmente</button></section><aside class="panel shopping-actions"><h2>Compartir la compra</h2><p class="muted">Comparte los pendientes o la lista completa.</p><button class="secondary-button" data-shopping-share ${!items.length?'disabled':''}>Compartir lista</button><p class="muted small">Generar vuelve a calcular las cantidades del menú. Conserva los productos manuales y desmarca las cantidades que cambien.</p><p class="muted small">Los cambios se guardan en este navegador. La sincronización entre dispositivos llegará en la próxima fase.</p></aside></div>`;
+    } catch(error) {content.innerHTML=`<h1>Compra</h1>${errorBox}`;fail(error);}
+  }
+  function edit(id=null) {
+    const item=week().shopping?.items.find(i=>i.id===id);
+    const allowed=!item||item.manual?units:item.unit==='g'?['g','kg']:item.unit==='ml'?['ml','L']:[item.unit];
+    openDialog(item?'Editar cantidad':'Añadir producto',`<form data-shopping-form data-id="${esc(id||'')}">${errorBox}${!item?'<label>Producto<input name="name" required autocomplete="off"></label>':`<p><strong>${esc(item.name)}</strong></p>`}<div class="form-columns"><label>Cantidad<input name="quantity" type="number" min="0" step="any" value="${item?.quantity??''}" ${item?.unit==='al gusto'?'disabled':'required'}></label><label>Unidad<select name="unit" data-shopping-unit data-previous="${esc(item?.unit||'g')}">${allowed.map(u=>`<option ${u===item?.unit?'selected':''}>${esc(u)}</option>`).join('')}</select></label></div>${item&&!item.manual?`<p class="muted small">Cantidad generada: ${esc(formatAmount(item.requiredQuantity,item.unit))}. Editarla no cambia la receta ni el menú.</p>`:''}<button class="primary-button full-width" type="submit">Guardar producto</button>${item?.override?`<button class="text-button" type="button" data-shopping-restore="${esc(id)}">Restablecer cantidad generada</button>`:''}</form>`);
+  }
+  function shareDialog() {
+    openDialog('Compartir la compra',`${errorBox}<label class="category-choice"><input type="checkbox" data-share-all> Incluir también los comprados</label><label class="search-label">Texto para compartir<textarea data-share-text rows="10" readonly></textarea></label><div class="dialog-actions"><button class="primary-button" data-native-share>Compartir</button><button class="secondary-button" data-copy-share>Copiar texto</button><a class="secondary-button" data-whatsapp target="_blank" rel="noopener noreferrer">Abrir WhatsApp</a></div><p class="muted small">Si copiar no está disponible, selecciona el texto y cópialo manualmente.</p>`);
+    updateShare();
+  }
+  function updateShare() {
+    try {
+      const text=shareText(week().shopping,`Semana del ${label()}`,dialog.querySelector('[data-share-all]').checked);
+      dialog.querySelector('[data-share-text]').value=text;
+      dialog.querySelector('[data-whatsapp]').href=`https://wa.me/?text=${encodeURIComponent(text)}`;
+      dialog.querySelectorAll('[data-native-share],[data-copy-share]').forEach(b=>b.disabled=false);
+      dialog.querySelector('[data-shopping-error]').textContent='';
+    } catch(error) {
+      dialog.querySelector('[data-share-text]').value='';dialog.querySelector('[data-whatsapp]').removeAttribute('href');dialog.querySelectorAll('[data-native-share],[data-copy-share]').forEach(b=>b.disabled=true);fail(error);
+    }
+  }
+  document.addEventListener('click',async event=>{
+    const b=event.target.closest('button');if(!b)return;
+    try {
+      if(b.hasAttribute('data-shopping-generate')) {change(w=>w.shopping=generate(w,w.shopping));render();}
+      else if(b.hasAttribute('data-shopping-clear'))openDialog('Borrar lista de la compra',`${errorBox}<p>¿Borrar todos los productos de esta semana, incluidos los añadidos manualmente? El menú se conserva y podrás volver a generar sus ingredientes.</p><div class="dialog-actions"><button class="danger-button" data-shopping-confirm-clear>Borrar lista</button><button class="secondary-button" data-close>Cancelar</button></div>`);
+      else if(b.hasAttribute('data-shopping-confirm-clear')) {change(w=>w.shopping=null);dialog.close();render();}
+      else if(b.hasAttribute('data-shopping-add'))edit();
+      else if(b.dataset.shoppingEdit)edit(b.dataset.shoppingEdit);
+      else if(b.dataset.shoppingRestore) {change(w=>restoreQuantity(w.shopping.items.find(i=>i.id===b.dataset.shoppingRestore)));dialog.close();render();}
+      else if(b.hasAttribute('data-shopping-share'))shareDialog();
+      else if(b.hasAttribute('data-native-share')) {
+        const text=dialog.querySelector('[data-share-text]').value;
+        if(!navigator.share)throw new Error('Este navegador no ofrece compartir. Utiliza Copiar texto o Abrir WhatsApp.');
+        await navigator.share({title:'Lista de la compra',text});
+      } else if(b.hasAttribute('data-copy-share')) {
+        const field=dialog.querySelector('[data-share-text]');
+        if(!navigator.clipboard?.writeText) {field.focus();field.select();throw new Error('Copia el texto seleccionado con el menú del navegador o Ctrl+C.');}
+        await navigator.clipboard.writeText(field.value);dialog.querySelector('[data-shopping-error]').textContent='Texto copiado.';
+      }
+    } catch(error) {if(error.name!=='AbortError')fail(error);}
+  });
+  document.addEventListener('change',event=>{
+    const input=event.target;
+    if(input.hasAttribute('data-share-all'))updateShare();
+    if(input.hasAttribute('data-shopping-unit')) {
+      const q=input.form.elements.quantity,base={g:1,kg:1000,ml:1,L:1000};
+      const compatible=[['g','kg'],['ml','L']].some(group=>group.includes(input.value)&&group.includes(input.dataset.previous));
+      if(compatible&&Number.isFinite(q.valueAsNumber))q.value=q.valueAsNumber*base[input.dataset.previous]/base[input.value];
+      q.disabled=input.value==='al gusto';q.required=!q.disabled;input.dataset.previous=input.value;
+    }
+    if(input.dataset.shoppingCheck) {
+      try {change(w=>{w.shopping.items.find(i=>i.id===input.dataset.shoppingCheck).bought=input.checked;});render();[...content.querySelectorAll('[data-shopping-check]')].find(i=>i.dataset.shoppingCheck===input.dataset.shoppingCheck)?.focus();}
+      catch(error){input.checked=!input.checked;fail(error);}
+    }
+  });
+  document.addEventListener('submit',event=>{
+    const form=event.target;if(!form.matches('[data-shopping-form]'))return;event.preventDefault();
+    try {
+      const v=new FormData(form),quantity=form.elements.quantity.valueAsNumber,unit=v.get('unit');
+      change(w=>{
+        if(form.dataset.id)editQuantity(w.shopping.items.find(i=>i.id===form.dataset.id),quantity,unit);
+        else {w.shopping??={schemaVersion:1,signature:'',items:[]};w.shopping.items.push(manualItem(v.get('name'),quantity,unit,crypto.randomUUID()));}
+      });dialog.close();render();
+    } catch(error){fail(error);}
+  });
+  return {render};
+}

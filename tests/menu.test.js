@@ -1,0 +1,41 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {dateKey,monday,weekKey,emptyWeek,planDish,setMeal,nutrition,pruneWeeks,openMenuStore} from '../src/menu.js';
+const recipe=()=>({id:'r',name:'Lentejas',minutes:40,servings:4,kcal:400,macros:[20,50,30],categories:['Legumbres'],ingredients:[{name:'lentejas',quantity:400,unit:'g'}],steps:['Cocer.']});
+const memory=()=>{const map=new Map();return {getItem:k=>map.get(k)??null,setItem:(k,v)=>map.set(k,v)};};
+test('Semana local de lunes a domingo, también al cambiar de año',()=>{
+ assert.equal(dateKey(monday(new Date(2027,0,3))),'2026-12-28');assert.equal(weekKey(1,new Date(2026,11,31)),'2027-01-04');
+});
+test('Snapshot independiente de receta editada o eliminada',()=>{
+ const r=recipe();const dish=planDish(r,2,'d');r.name='Cambio';r.ingredients[0].quantity=999;
+ assert.equal(dish.recipe.name,'Lentejas');assert.equal(dish.recipe.ingredients[0].quantity,400);assert.equal(dish.servings,2);
+});
+test('Promedio solo en días planificados y personas independientes de raciones',()=>{
+ const w=emptyWeek();w.days[0].lunch.dishes=[planDish(recipe(),2,'a')];w.days[0].dinner.outside=true;
+ w.days[1].lunch.people=4;w.days[1].lunch.dishes=[planDish(recipe(),2,'b')];
+ const n=nutrition(w);assert.equal(n.count,2);assert.equal(n.kcal,300);assert.equal(n.days[0].incomplete,false);assert.equal(n.days[1].incomplete,true);assert.deepEqual(n.macros,[20,50,30]);
+ assert.equal(nutrition(emptyWeek()).kcal,null);assert.equal(nutrition(emptyWeek()).macros,null);
+});
+test('Porcentajes ponderados por energía, fuera de casa excluido',()=>{
+ const w=emptyWeek(),r=recipe();r.kcal=100;r.macros=[100,0,0];w.days[0].lunch.dishes=[planDish(r,1,'a')];
+ r.kcal=300;r.macros=[0,100,0];w.days[0].dinner.dishes=[planDish(r,1,'b')];assert.deepEqual(nutrition(w).macros,[25,75,0]);
+ w.days[0].dinner.outside=true;assert.deepEqual(nutrition(w).macros,[100,0,0]);
+});
+test('Fuera de casa impide pérdida silenciosa de platos y valida personas',()=>{
+ const w=emptyWeek();w.days[0].lunch.dishes=[planDish(recipe(),2,'d')];
+ assert.throws(()=>setMeal(w,0,'lunch',{people:2,notes:'',outside:true}),/Quita primero/);assert.equal(w.days[0].lunch.dishes.length,1);
+ assert.throws(()=>setMeal(w,0,'lunch',{people:0,notes:'',outside:false}));
+});
+test('Retiene cinco semanas anteriores, actual y futuras y limpia compra asociada',()=>{
+ const now=new Date(2026,10,28),data={weeks:{}};
+ for(const offset of [-6,-5,0,8])data.weeks[weekKey(offset,now)]=emptyWeek();pruneWeeks(data,now);assert.equal(Object.keys(data.weeks).length,3);assert.equal(data.weeks[weekKey(-6,now)],undefined);
+});
+test('Persiste raciones, notas y personas al reabrir, detecta otras pestañas',()=>{
+ const storage=memory(),now=()=>new Date(2026,10,28),store=openMenuStore(storage,now),other=openMenuStore(storage,now),data=store.read(),key=weekKey(0,now());
+ data.weeks[key]=emptyWeek(3);data.weeks[key].days[0].lunch.dishes=[planDish(recipe(),2,'d')];data.weeks[key].days[0].lunch.notes='Remojar';store.write(data);
+ const saved=openMenuStore(storage,now).read().weeks[key].days[0].lunch;assert.equal(saved.dishes[0].servings,2);assert.equal(saved.people,3);assert.equal(saved.notes,'Remojar');assert.throws(()=>other.write(other.read()),/Otra pestaña/);
+});
+test('Fallo de almacenamiento mantiene estado anterior; datos corruptos se conservan',()=>{
+ const storage=memory(),store=openMenuStore(storage);storage.setItem=()=>{throw new Error('Cuota');};const d=store.read();d.defaultPeople=5;assert.throws(()=>store.write(d));assert.equal(store.read().defaultPeople,2);
+ assert.throws(()=>openMenuStore({getItem:()=>'{mal'}));
+});
