@@ -795,7 +795,7 @@
           {
             "lunch": {
               "people": 2,
-              "notes": "Prueba B",
+              "notes": "Prueba offline",
               "outside": false,
               "dishes": []
             },
