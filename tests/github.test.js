@@ -3,7 +3,10 @@ import assert from 'node:assert/strict';
 import { mergeShared, equal, GitHubClient, toBase64, fromBase64, GitHubError, validateConfig } from '../src/github.js';
 import { SyncEngine } from '../src/sync.js';
 import { emptyShared, validateShared } from '../src/shared-state.js';
-import { emptyWeek } from '../src/menu.js';
+import { emptyWeek, planDish } from '../src/menu.js';
+import { aggregate } from '../src/shopping.js';
+import { validateRecipe } from '../src/recipes.js';
+import { readFileSync } from 'node:fs';
 const state=()=>({schemaVersion:1,recipes:{schemaVersion:1,categories:['Otros'],recipes:[{id:'a',name:'Arroz'},{id:'b',name:'Pasta'}]},menu:{schemaVersion:1,defaultPeople:2,weeks:{}}});
 test('Combina recetas distintas y detecta edición concurrente de la misma receta',()=>{
  const base=state(),local=structuredClone(base),remote=structuredClone(base);local.recipes.recipes[0].name='Arroz local';remote.recipes.recipes[1].name='Pasta remota';
@@ -51,6 +54,37 @@ function engineSetup(base,local,remote) {
  const adapter={snapshot:()=>structuredClone(value),validate:()=>{},canApply:()=>true,apply:next=>value=structuredClone(next)};
  const engine=new SyncEngine({client,adapter,base,onStatus:s=>status=s});return {engine,client,adapter,value:()=>value,writes:()=>writes,status:()=>status};
 }
+test('Altas simultáneas de receta normal y preparada llegan al otro dispositivo y a la compra', async () => {
+  const base = JSON.parse(readFileSync(new URL('../data/shared.json', import.meta.url), 'utf8'));
+  const first = structuredClone(base), second = structuredClone(base);
+  const normal = {id:'test-alta-normal',name:'Tomate de prueba',categories:[base.recipes.categories[0]],
+    minutes:5,servings:1,kcal:30,macros:[10,80,10],
+    ingredients:[{name:'tomate',quantity:1,unit:'unidades'}],steps:['Cortar el tomate.']};
+  const prepared = {...normal,id:'test-alta-preparada',name:'Plato de prueba SIN RECETA',
+    minutes:null,isPreparedMeal:true,ingredients:[],steps:[]};
+  first.recipes.recipes.push(validateRecipe(normal,first.recipes.categories,first.recipes.recipes));
+  second.recipes.recipes.push(validateRecipe(prepared,second.recipes.categories,second.recipes.recipes));
+  const writer = engineSetup(base,first,base);
+  const reader = engineSetup(base,second,base);
+  reader.engine.client = writer.client;
+  writer.adapter.validate = reader.adapter.validate = validateShared;
+  await writer.engine.run();
+  await reader.engine.run();
+  await writer.engine.run();
+  assert.equal(writer.status().kind,'saved');
+  assert.equal(reader.status().kind,'saved');
+  assert.equal(writer.writes(),2);
+  const result = fromBase64(toBase64(writer.value()));
+  assert.deepEqual(result,reader.value());
+  assert.deepEqual(result.menu,base.menu);
+  assert.deepEqual(result.recipes.recipes.filter(r=>r.id!==normal.id && r.id!==prepared.id),base.recipes.recipes);
+  const week = emptyWeek();
+  for(const id of [normal.id,prepared.id]) {
+    week.days[0].lunch.dishes.push(planDish(result.recipes.recipes.find(r=>r.id===id),2,id));
+  }
+  assert.deepEqual(aggregate(week).map(({name,quantity,unit})=>({name,quantity,unit})),
+    [{name:'tomate',quantity:2,unit:'unidades'}]);
+});
 test('Sincronización integra cambios ajenos sin commits innecesarios',async()=>{
  const base=state(),remote=structuredClone(base);remote.recipes.recipes[0].name='Remoto';const setup=engineSetup(base,base,remote);await setup.engine.run();assert.equal(setup.writes(),0);assert.equal(setup.value().recipes.recipes[0].name,'Remoto');assert.equal(setup.status().kind,'saved');
 });

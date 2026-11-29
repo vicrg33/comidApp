@@ -3,6 +3,7 @@ import { readFileSync, writeFileSync, existsSync, realpathSync } from 'node:fs';
 import { dirname, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { validateShared } from '../src/shared-state.js';
+import { mergeShared } from '../src/github.js';
 import { prepareRecipes, replaceRecipeBook, reassignRecipeCategories } from './preparar-recipebox.mjs';
 
 // Se ejecuta en la terminal del usuario, con la autenticación propia de Git.
@@ -120,20 +121,38 @@ try {
       const localDataChanged=!!git(['status','--porcelain','--','data/shared.json']).text;
       const remoteDataChanged=!!git(['diff','--name-only','HEAD',remoteHead,'--','data/shared.json']).text;
       const dataConflict=localDataChanged&&remoteDataChanged;
-      if(dataConflict&&!preferLocal)throw new Error('Hay cambios locales y remotos en shared.json. Hay que combinarlos o autorizar --preferir-local; no se ha sobrescrito ninguno.');
+      let combinedShared=null;
+      if(dataConflict&&!preferLocal) {
+        const base=validateData(git(['show','HEAD:data/shared.json']).text);
+        const local=validateData(readFileSync(sharedPath,'utf8'));
+        const remote=validateData(git(['show',remoteHead+':data/shared.json']).text);
+        const combined=mergeShared(base,local,remote);
+        if(combined.conflicts.length) {
+          throw new Error('Hay versiones incompatibles del mismo dato: '+combined.conflicts.map(conflict=>conflict.path.join(' / ')).join(', ')+'. Resuélvelas antes de publicar. Los archivos locales se conservan.');
+        }
+        validateData(JSON.stringify(combined.value));
+        combinedShared=JSON.stringify(combined.value,null,2)+'\n';
+        console.log('Cambios compatibles de recetas, menú y compra combinados automáticamente.');
+      }
       if(checkOnly&&dataConflict&&preferLocal)console.log('Se conservará el shared.json local autorizado y se integrará primero el avance remoto de main.');
       if(!checkOnly) {
-        const localShared=dataConflict&&preferLocal?readFileSync(sharedPath,'utf8'):null;
+        const localShared=dataConflict?readFileSync(sharedPath,'utf8'):null;
+        let integrated=false;
         try {
           if(localShared!==null) {
             git(['restore','--source=HEAD','--worktree','--','data/shared.json']);
-            // Refrescar las estadísticas del índice tras restaurar el archivo.
-            // Puede devolver 1 por otros archivos modificados, que se conservan.
-            git(['update-index','--refresh'],true);
+            // Reconstruir la entrada del archivo restaurado aplica los filtros de
+            // finales de línea y actualiza sus estadísticas antes del merge.
+            git(['add','--','data/shared.json']);
+            if(!git(['diff','--cached','--quiet','--','data/shared.json'],true).ok) {
+              git(['restore','--source=HEAD','--staged','--','data/shared.json']);
+              throw new Error('Git no pudo preparar la versión base de shared.json para integrar el remoto. El JSON local se conserva.');
+            }
           }
           git(['merge','--ff-only',remoteHead]);
+          integrated=true;
         } finally {
-          if(localShared!==null)writeFileSync(sharedPath,localShared,'utf8');
+          if(localShared!==null)writeFileSync(sharedPath,integrated&&combinedShared!==null?combinedShared:localShared,'utf8');
         }
       }
     }

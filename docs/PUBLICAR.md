@@ -14,7 +14,7 @@ La fase 6 está aprobada. El usuario confirma la subida y apertura de **https://
    node scripts/subir-github.mjs
    ```
 
-   El mismo comando publica código y cambios locales del JSON; recoge avances remotos mediante fast-forward cuando es seguro y valida los datos. Si hay cambios locales y remotos simultáneos en el JSON, se detiene para revisarlos. No repite importaciones de recetas automáticamente. Usa la autenticación habitual de Git; no pongas el PAT de la aplicación en comandos ni uses `--force`. Detalles en [REEMPLAZAR_RECETARIO.md](REEMPLAZAR_RECETARIO.md).
+   El mismo comando publica código y cambios locales del JSON. Combina automáticamente las recetas, el menú y la compra mediante la versión común y valida el resultado antes de integrar el avance remoto mediante fast-forward. Si dos versiones de la misma receta, comida o producto son incompatibles, se detiene e indica cuáles requieren resolución. Usa la autenticación habitual de Git. Mantén el PAT de la aplicación exclusivamente en Ajustes. Detalles en [REEMPLAZAR_RECETARIO.md](REEMPLAZAR_RECETARIO.md).
 3. Abre [Actions](https://github.com/vicrg33/comidApp/actions) y espera a que **Publicar web en Pages** termine en verde. Si la primera ejecución ocurrió antes de activar Pages y falló, entra en ese workflow y usa **Run workflow → main → Run workflow** después del paso 1.
 4. Abre **https://vicrg33.github.io/comidApp/** y comprueba las tres pestañas y Ajustes. Si muestra 404 mientras se está publicando, espera a que termine la ejecución y vuelve a cargar.
 

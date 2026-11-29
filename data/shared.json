@@ -12,11 +12,11 @@
         ],
         "minutes": 30,
         "servings": 2,
-        "kcal": 335,
+        "kcal": 333,
         "macros": [
-          22.6,
-          46.4,
-          31
+          22.569171980650186,
+          46.40828831104017,
+          31.022539708309658
         ],
         "ingredients": [
           {
@@ -50,7 +50,7 @@
             "unit": "al gusto"
           },
           {
-            "name": "cayena (opcional)",
+            "name": "cayena",
             "quantity": null,
             "unit": "al gusto"
           },
@@ -64,9 +64,9 @@
           "Hacemos un sofrito con la cebolla picada en una cama de AOVE. Cuando este dorada añadimos el ajo y las setas. Cuando esté hecho añadimos las especias y sofreimos unos segundos. Después, añadimos las alubias con el caldo del bote, añadimos agua (opcional, al gusto) y cuando se caliente y empiece a hervir (unos 5 minutos), apagamos, dejamos reposar un rato y listo"
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
-          "assumptions": "Bote: 400 g escurridos; cebolla 150 g; ajo 3 g/diente; setas 250 g y AOVE 20 g asumidos.",
-          "proteinGrams": 37.534,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. alubias cocidas escurridas 400 g comestibles; cebolla 150 g comestibles; diente de ajo 6 g comestibles; setas 250 g comestibles; aceite de oliva virgen extra 20 g comestibles",
+          "proteinGrams": 37.53,
           "carbGrams": 77.18,
           "fatGrams": 22.93,
           "residualAlcoholGrams": 0
@@ -88,11 +88,11 @@
         ],
         "minutes": 30,
         "servings": 2,
-        "kcal": 180,
+        "kcal": 471,
         "macros": [
-          10.5,
-          62.2,
-          27.3
+          9.998503345182735,
+          52.30012493352623,
+          37.70137172129103
         ],
         "ingredients": [
           {
@@ -151,11 +151,11 @@
           "Sofríe ajo y cebolla con el aceite, añade panceta y pimentón, y mezcla con las verduras."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 9.4,
-          "carbGrams": 55.4,
-          "fatGrams": 10.8,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. judías verdes 250 g comestibles; patata 540 g comestibles; zanahoria 160 g comestibles; diente de ajo 6 g comestibles; cebolla 75 g comestibles; hueso de jamón o panceta (estimado como panceta) 40 g comestibles; aceite de oliva virgen extra 20 g comestibles",
+          "proteinGrams": 23.55,
+          "carbGrams": 123.18,
+          "fatGrams": 39.47,
           "residualAlcoholGrams": 0
         }
       },
@@ -169,11 +169,11 @@
         ],
         "minutes": 90,
         "servings": 4,
-        "kcal": 465,
+        "kcal": 467,
         "macros": [
-          17.6,
-          59.9,
-          22.5
+          17.641766104672335,
+          59.87703249855395,
+          22.48120139677371
         ],
         "ingredients": [
           {
@@ -233,9 +233,9 @@
           "Paralelamente cocemos el arroz, mezclamos todo y a comer"
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
-          "assumptions": "Faltan raciones/tiempo: 4 raciones y 90 min incluyendo 1 h de marinado. Pimientos 150 g cada uno, tofu 2 packs de 200 g, arroz seco 300 g, soja 40 ml. AOVE 15 g añadido por el salteado; agua/vinagre de marinado al gusto.",
-          "proteinGrams": 82.35000000000001,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. pimiento verde 150 g comestibles; pimiento rojo 150 g comestibles; pimiento amarillo 150 g comestibles; cebolla 150 g comestibles; tofu 400 g comestibles; arroz seco 300 g comestibles; salsa de soja 40 g comestibles; aceite de oliva virgen extra 15 g comestibles",
+          "proteinGrams": 82.35,
           "carbGrams": 279.5,
           "fatGrams": 46.64,
           "residualAlcoholGrams": 0
@@ -260,9 +260,9 @@
         "servings": 2,
         "kcal": 450,
         "macros": [
-          11,
-          69.9,
-          19.1
+          11.04031613533434,
+          69.89832164106207,
+          19.061362223603595
         ],
         "ingredients": [
           {
@@ -297,8 +297,8 @@
           },
           {
             "name": "espárragos trigueros",
-            "quantity": 100,
-            "unit": "g"
+            "quantity": 5,
+            "unit": "unidades"
           },
           {
             "name": "champiñones",
@@ -320,11 +320,11 @@
           "Saltear en una olla la cebolla y el pimiento en cuadraditos con un poco de aceite. Echas el tomate y dejas que reduzca el agua. Echas la zanahoria, el calabacín, y el arroz. Añadimos las especias, y cuando el arroz tiene ya unas vueltas, añadimos el caldo. Antes de cerrar la olla, cuando está caliente ya el caldo, echamos los trigueros congelados y los champiñones cortados en 4. Cerramos la olla, y una vez suba la válvula 6 minutos. Cuando pasen, enfrias la olla bajo el agua, y la abres"
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
-          "assumptions": "Medida de arroz: 160 g secos. Caldo 400 ml; media cebolla 75 g; medio pimiento 75 g; zanahoria pequeña 60 g; calabacín pequeño 200 g; espárragos 100 g; champiñones 150 g; tomate 3 cucharadas de 15 g. AOVE 15 g del sofrito añadido.",
-          "proteinGrams": 24.864999999999995,
-          "carbGrams": 157.42499999999998,
-          "fatGrams": 19.080000000000002,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. arroz seco 160 g comestibles; caldo de verduras 400 g comestibles; cebolla 75 g comestibles; pimiento rojo o verde 75 g comestibles; zanahoria 60 g comestibles; calabacín 200 g comestibles; espárragos trigueros 100 g comestibles; champiñones 150 g comestibles; tomate triturado 45 g comestibles; aceite de oliva virgen extra 15 g comestibles",
+          "proteinGrams": 24.86,
+          "carbGrams": 157.42,
+          "fatGrams": 19.08,
           "residualAlcoholGrams": 0
         },
         "importSource": {
@@ -344,17 +344,17 @@
         ],
         "minutes": 55,
         "servings": 6,
-        "kcal": 345,
+        "kcal": 346,
         "macros": [
-          9.9,
-          53,
-          37.1
+          9.901156981013953,
+          53.030904997531934,
+          37.06793802145411
         ],
         "ingredients": [
           {
             "name": "yogur natural",
-            "quantity": 125,
-            "unit": "g"
+            "quantity": 1,
+            "unit": "unidades"
           },
           {
             "name": "aceite de girasol",
@@ -396,11 +396,11 @@
           "Se bate bien todo, se echa a un molde y se mete al horno. El horno deberá eatar precalentado a 180°. Se deja en el horno 45 minutos, se apaga el horno y se comprueba con un cuchillo si está hecho: se pincha y si sale limpio, está hecho y se saca, sino, dejarlo un rato en el horno (aunque esté apagado, aún conserva calor y se termina de hacer). Si quieres que quede extra crujiente espolvorear azúcar por encima al meterlo al horno."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
-          "assumptions": "Yogur/vaso de 125 ml: yogur 125 g; aceite medio vaso 57.5 g; azúcar un vaso 100 g; harina tres vasos 225 g sin compactar; cacao puro 25 g. Levadura 16 g sin aporte significativo; limón opcional excluido.",
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. yogur natural 125 g comestibles; aceite de girasol 58 g comestibles; azúcar 100 g comestibles; harina de trigo 225 g comestibles; huevo 150 g comestibles; levadura química 16 g comestibles; cacao puro o colacao (estimado como cacao puro) 25 g comestibles",
           "proteinGrams": 51.4,
           "carbGrams": 275.3,
-          "fatGrams": 85.525,
+          "fatGrams": 85.53,
           "residualAlcoholGrams": 0
         },
         "importSource": {
@@ -421,11 +421,11 @@
         ],
         "minutes": 50,
         "servings": 2,
-        "kcal": 519,
+        "kcal": 530,
         "macros": [
-          31.6,
-          7.7,
-          60.7
+          29.7969488796826,
+          6.979226626519016,
+          63.22382449379839
         ],
         "ingredients": [
           {
@@ -435,7 +435,7 @@
           },
           {
             "name": "cebolla",
-            "quantity": 0.6667,
+            "quantity": 0.667,
             "unit": "unidades"
           },
           {
@@ -469,11 +469,11 @@
           "Agrega tomate, agua y sal; cocina en olla a presión unos 25 minutos."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 82,
-          "carbGrams": 20,
-          "fatGrams": 70,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. aguja de cerdo 400 g comestibles; cebolla 100 g comestibles; zanahoria 100 g comestibles; tomate triturado 100 g comestibles; aceite de oliva virgen extra 10 g comestibles; agua 250 g comestibles",
+          "proteinGrams": 79,
+          "carbGrams": 18.5,
+          "fatGrams": 74.5,
           "residualAlcoholGrams": 0
         }
       },
@@ -485,11 +485,11 @@
         ],
         "minutes": 30,
         "servings": 2,
-        "kcal": 155,
+        "kcal": 154,
         "macros": [
-          18.2,
-          32,
-          49.8
+          18.15850705161689,
+          31.991751066730888,
+          49.84974188165222
         ],
         "ingredients": [
           {
@@ -537,10 +537,10 @@
           "Se lavan y se cortan los champiñones. En una cazuela se sofríen 2 ajos bien picados y se echa una cayena, que no se dore mucho el ajo. Añadimos los champis. Añadimos la cucharada de harina y que se haga bien. Añadimos un vasito de vino blanco/vinagre/limón, perejil picado, y un poco de agua. Dejamos cocinar todo 20 o 25 minutos, y listo."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
-          "assumptions": "Champiñones 400 g; vasito 100 ml: se calcula la alternativa vino blanco, con alcohol residual aproximado. Harina cucharada 10 g; AOVE 15 g por sofrito. Vinagre/limón quedan como alternativa escrita.",
-          "proteinGrams": 13.384,
-          "carbGrams": 23.580000000000002,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. vino blanco o vinagre o limón (estimado como vino) 100 g comestibles; champiñones 400 g comestibles; diente de ajo 6 g comestibles; harina de trigo 10 g comestibles; aceite de oliva virgen extra 15 g comestibles",
+          "proteinGrams": 13.38,
+          "carbGrams": 23.58,
           "fatGrams": 16.33,
           "residualAlcoholGrams": 2
         },
@@ -561,11 +561,11 @@
         ],
         "minutes": 30,
         "servings": 1.5,
-        "kcal": 795,
+        "kcal": 793,
         "macros": [
-          19,
-          3.5,
-          77.5
+          18.952446588559614,
+          3.5148173673328738,
+          77.53273604410751
         ],
         "ingredients": [
           {
@@ -595,8 +595,8 @@
           "Llevamos a ebulliciónel vino, bajamos el fuego a intensidad baja y tapamos la cazuela. Dejamos hacer unos 20 minutos y estaría."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
-          "assumptions": "Se respetan 1.5 raciones. Vaso de vino 200 ml; AOVE 10 g; alcohol residual del vino 2 g/100 g, aproximado.",
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. chorizo de cocer 250 g comestibles; vino blanco 200 g comestibles; aceite de oliva virgen extra 10 g comestibles",
           "proteinGrams": 55,
           "carbGrams": 10.2,
           "fatGrams": 100,
@@ -623,9 +623,9 @@
         "servings": 2,
         "kcal": 373,
         "macros": [
-          18.5,
-          43.1,
-          38.4
+          19.646534089003655,
+          62.564136959656594,
+          17.789328951339748
         ],
         "ingredients": [
           {
@@ -685,11 +685,11 @@
           "Se puede echar, a la hora de comer, mayonesa o aceite y vinagre"
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas por ración reconstruidas del registro aprobado.",
-          "proteinGrams": 34.6,
-          "carbGrams": 80.4,
-          "fatGrams": 31.8,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. patata 540 g comestibles; zanahoria 160 g comestibles; huevo 50 g comestibles; atún al natural escurrido 60 g comestibles; cebolla 75 g comestibles; tomate 150 g comestibles; aceitunas 50 g comestibles; pepinillos o cebolletas en vinagre 50 g comestibles",
+          "proteinGrams": 36.62,
+          "carbGrams": 116.6,
+          "fatGrams": 14.73,
           "residualAlcoholGrams": 0
         },
         "importSource": {
@@ -710,11 +710,11 @@
         ],
         "minutes": 10,
         "servings": 2,
-        "kcal": 430,
+        "kcal": 432,
         "macros": [
-          26.900000000000002,
-          40.800000000000004,
-          32.3
+          26.882966396292005,
+          40.78794901506373,
+          32.329084588644264
         ],
         "ingredients": [
           {
@@ -732,8 +732,8 @@
           "Ponemos en una olla un bote de garbanzos y callos precocinados al gusto. También echamos medio vasito de agua para que queden más líquidos. Calentamos a fuego medio la olla. Cuando esté bien caliente y se haya deshecho el \"bloque\" de callos, dejamos 5 minutillos más en la olla y listo."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
-          "assumptions": "Bote de garbanzos 400 g escurridos; bloque de callos precocinados 300 g. Composición de callos genérica: cambia bastante por marca.",
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. garbanzos cocidos escurridos 400 g comestibles; callos precocinados 300 g comestibles",
           "proteinGrams": 58,
           "carbGrams": 88,
           "fatGrams": 31,
@@ -756,11 +756,11 @@
         ],
         "minutes": 30,
         "servings": 2,
-        "kcal": 264,
+        "kcal": 207,
         "macros": [
-          39.4,
-          29.2,
-          31.4
+          33.294077365799154,
+          29.095334748481587,
+          37.610587885719255
         ],
         "ingredients": [
           {
@@ -770,7 +770,7 @@
           },
           {
             "name": "cebolla",
-            "quantity": 0.6667,
+            "quantity": 0.667,
             "unit": "unidades"
           },
           {
@@ -804,12 +804,12 @@
           "Sofríe cebolla y ajo, añade harina, tomate, vino y un poco del líquido. Cuece 8–10 minutos y añade los mejillones."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 52,
-          "carbGrams": 38.6,
-          "fatGrams": 18.4,
-          "residualAlcoholGrams": 0
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. mejillones frescos 250 g comestibles; cebolla 100 g comestibles; diente de ajo 3 g comestibles; tomate triturado 150 g comestibles; vino blanco 100 g comestibles; aceite de oliva virgen extra 10 g comestibles; harina de trigo 5 g comestibles",
+          "proteinGrams": 33.29,
+          "carbGrams": 29.09,
+          "fatGrams": 16.72,
+          "residualAlcoholGrams": 2
         }
       },
       {
@@ -821,11 +821,11 @@
         ],
         "minutes": 25,
         "servings": 2,
-        "kcal": 390,
+        "kcal": 372,
         "macros": [
-          12.2,
-          71.6,
-          16.2
+          11.39587657693507,
+          71.56838493885847,
+          17.035738484206448
         ],
         "ingredients": [
           {
@@ -874,11 +874,11 @@
           "Saltea las verduras cortadas con el ajo y el aceite. Añade noodles y soja y mezcla."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 23.8,
-          "carbGrams": 139.2,
-          "fatGrams": 14,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. noodles secos 160 g comestibles; zanahoria 100 g comestibles; pimiento rojo 150 g comestibles; repollo rojo 100 g comestibles; diente de ajo 3 g comestibles; salsa de soja 15 g comestibles; aceite de oliva virgen extra 10 g comestibles",
+          "proteinGrams": 21.19,
+          "carbGrams": 133.09,
+          "fatGrams": 14.08,
           "residualAlcoholGrams": 0
         }
       },
@@ -890,11 +890,11 @@
         ],
         "minutes": 30,
         "servings": 2,
-        "kcal": 765,
+        "kcal": 767,
         "macros": [
-          16.6,
-          34.4,
-          49
+          16.553162370882074,
+          34.38365538140702,
+          49.063182247710905
         ],
         "ingredients": [
           {
@@ -937,8 +937,8 @@
           "Preparamos la masa y la horneamos el tiempo que toque con todos los ingredientes menos la burrata y las nueces. Al acabar ponemos la burrata en el medio y al horno 6 mins A 170°. Si ha quedado agua, quitar con un papel de cocina. Al sacar añadir nueces, abrir la burrata y a comeeeeeeer."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
-          "assumptions": "Masa de pizza espelta 250 g; champiñones 100 g, tomate 100 g, rallado 80 g, burrata 125 g y nueces 30 g. Productos genéricos, no etiqueta de Carrefour.",
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. masa de pizza de espelta 250 g comestibles; champiñones 100 g comestibles; tomate triturado 100 g comestibles; queso rallado 80 g comestibles; burrata con trufa 125 g comestibles; nueces 30 g comestibles",
           "proteinGrams": 63.5,
           "carbGrams": 131.9,
           "fatGrams": 83.65,
@@ -961,11 +961,11 @@
         ],
         "minutes": 780,
         "servings": 3,
-        "kcal": 405,
+        "kcal": 436,
         "macros": [
-          40.9,
-          1.3,
-          57.8
+          40.93731542432894,
+          1.1812842947334918,
+          57.881400280937555
         ],
         "ingredients": [
           {
@@ -1015,11 +1015,11 @@
           "Cuando haya pasado el tiempo indicado, se pone el pollo en una bandeja de horno y la salsa del macerado encima. Hornear a 190° 40-45 minutos, y para dorar 15-20 minutos a 230° en la balda de arriba del horno"
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
-          "assumptions": "Se conserva el tiempo total 780 min, incluido macerado. Pollo 1 kg bruto con hueso/piel: 650 g comestibles estimados; vinagre 100 ml. No se añade aceite no indicado.",
-          "proteinGrams": 124.268,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. diente de ajo 12 g comestibles; vinagre 100 g comestibles; pollo con hueso 700 g comestibles",
+          "proteinGrams": 133.77,
           "carbGrams": 3.86,
-          "fatGrams": 78.06,
+          "fatGrams": 84.06,
           "residualAlcoholGrams": 0
         },
         "importSource": {
@@ -1040,11 +1040,11 @@
         ],
         "minutes": 20,
         "servings": 2.5,
-        "kcal": 300,
+        "kcal": 299,
         "macros": [
-          8.5,
-          65.5,
-          26
+          8.523495715210252,
+          65.48705546683871,
+          25.98944881795104
         ],
         "ingredients": [
           {
@@ -1082,10 +1082,10 @@
           "Se cachelan las patatas, se parten las zanahorias en cachitos y los puerros se cortan en cachos de 1 cm aprox. Se echa todo a sofreir en la olla express. Cuando esté sofrito, echamos agua (hasta cubrir y 1 cm más), sal, pimienta y una cayena. Se cuece 8-10 minutos, se remueve bien todo al abrir la olla, y a comer."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
-          "assumptions": "2–3 raciones se convierte en base de 2.5. Puerro grande 200 g; patatas 180 g/unidad; zanahorias 80 g/unidad; AOVE 20 g.",
-          "proteinGrams": 15.96,
-          "carbGrams": 122.6,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. puerro 200 g comestibles; patata 540 g comestibles; zanahoria 240 g comestibles; aceite de oliva virgen extra 20 g comestibles",
+          "proteinGrams": 15.95,
+          "carbGrams": 122.56,
           "fatGrams": 21.62,
           "residualAlcoholGrams": 0
         },
@@ -1106,11 +1106,11 @@
         ],
         "minutes": 140,
         "servings": 4.5,
-        "kcal": 595,
+        "kcal": 593,
         "macros": [
-          30,
-          14.7,
-          55.3
+          30.12079865368181,
+          14.427833495731344,
+          55.451367850586834
         ],
         "ingredients": [
           {
@@ -1188,11 +1188,11 @@
           "Bates todo menos el cerdo y el laurel. Pones la salsa, el laurel y 950 ml de agua en una olla y pones a hervir 5 minutos, bajas el fuego a bajo y lo dejas haciéndose 2 horas tapado y removiendo de vez en cuando. Cuando la carne se deshaga, quitas la carne y la deshebras. Subes la salsa y que se reduzca a 1/3 de lo que está. Cuando haya reducido echas la carne, remueves y lo pones sobre cualquier pan"
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
-          "assumptions": "4–5 raciones: base 4.5. Cucharada mostaza/tomate 15 g; Bovril 2 cucharaditas = 10 g. Se cuenta toda la salsa reducida; el agua evaporada no cambia energía. Pan de servicio no incluido.",
-          "proteinGrams": 201.16599999999997,
-          "carbGrams": 98.16000000000001,
-          "fatGrams": 164.546,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. aguja de cerdo 1000 g comestibles; cebolla 150 g comestibles; diente de ajo 24 g comestibles; vinagre 180 g comestibles; azúcar 50 g comestibles; pimentón dulce 2 g comestibles; pimentón picante 2 g comestibles; comino 2 g comestibles; mostaza 45 g comestibles; tomate frito 30 g comestibles; ketchup 80 g comestibles; concentrado de carne bovril 10 g comestibles",
+          "proteinGrams": 201.09,
+          "carbGrams": 96.32,
+          "fatGrams": 164.53,
           "residualAlcoholGrams": 0
         },
         "importSource": {
@@ -1213,11 +1213,11 @@
         ],
         "minutes": 45,
         "servings": 2.5,
-        "kcal": 840,
+        "kcal": 841,
         "macros": [
-          14.9,
-          22.7,
-          62.4
+          14.893950997226886,
+          22.736677876451367,
+          62.36937112632175
         ],
         "ingredients": [
           {
@@ -1261,7 +1261,7 @@
             "unit": "g"
           },
           {
-            "name": "pimienta negra",
+            "name": "pimienta",
             "quantity": null,
             "unit": "al gusto"
           },
@@ -1293,8 +1293,8 @@
           "Echas la mezcla del bold en la base ya dorada de la quiche y lo metes al horno unos 20 min. Cuando esté casi casi hecho, pones la Mozzarela partida en lonchas sobre la quiche y lo horneas otro poco hasta que esta se derrita."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
-          "assumptions": "2–3 raciones: 2.5. Gouda 2 lonchas de 20 g; mozzarella 125 g; medio calabacín 150 g; 6 champiñones 120 g; nata 50 ml; masa 230 g. AOVE 10 g y mantequilla 5 g indicados en preparación.",
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. huevo 200 g comestibles; queso gouda 40 g comestibles; mozzarella 125 g comestibles; calabacín 150 g comestibles; cebolla 30 g comestibles; champiñones 120 g comestibles; nata líquida 50 g comestibles; masa quebrada 230 g comestibles; aceite de oliva virgen extra 10 g comestibles; mantequilla 5 g comestibles",
           "proteinGrams": 78.28,
           "carbGrams": 119.5,
           "fatGrams": 145.69,
@@ -1319,11 +1319,11 @@
         ],
         "minutes": 40,
         "servings": 4,
-        "kcal": 425,
+        "kcal": 428,
         "macros": [
-          16.4,
-          59,
-          24.6
+          16.41878943241291,
+          59.06499423209399,
+          24.51621633549309
         ],
         "ingredients": [
           {
@@ -1367,12 +1367,12 @@
             "unit": "g"
           },
           {
-            "name": "tofu (topping elegido)",
+            "name": "tofu",
             "quantity": 200,
             "unit": "g"
           },
           {
-            "name": "puerro (topping elegido)",
+            "name": "puerro",
             "quantity": 0.67,
             "unit": "unidades"
           },
@@ -1382,7 +1382,7 @@
             "unit": "unidades"
           },
           {
-            "name": "espinacas (topping elegido)",
+            "name": "espinacas",
             "quantity": 100,
             "unit": "g"
           },
@@ -1402,11 +1402,11 @@
           "Luego añades los fideos (ya cocidos) y toppings (ya cocinados) que prefieras."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
-          "assumptions": "Sin raciones: 4 por el volumen de caldo. Miso sobre 20 g; fideos secos 240 g; cebolleta 50 g; AOVE 15 g para sofrito. Toppings son alternativas: escenario tofu 200 g, puerro 100 g, zanahoria 80 g y espinacas 100 g; otros excluidos.",
-          "proteinGrams": 70.10400000000001,
-          "carbGrams": 251.78,
-          "fatGrams": 46.59,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. cebolla 150 g comestibles; diente de ajo 6 g comestibles; cebolleta 60 g comestibles; caldo de verduras 1000 g comestibles; sopa de miso 20 g comestibles; bebida de avena 500 g comestibles; fideos secos 240 g comestibles; tofu 200 g comestibles; puerro 101 g comestibles; zanahoria 80 g comestibles; espinacas 100 g comestibles; aceite de oliva virgen extra 15 g comestibles",
+          "proteinGrams": 70.22,
+          "carbGrams": 252.62,
+          "fatGrams": 46.6,
           "residualAlcoholGrams": 0
         },
         "importSource": {
@@ -1426,11 +1426,11 @@
         ],
         "minutes": 90,
         "servings": 6,
-        "kcal": 1300,
+        "kcal": 1302,
         "macros": [
-          4.4,
-          50.4,
-          45.2
+          4.3816743066403765,
+          50.43278957207612,
+          45.18553612128352
         ],
         "ingredients": [
           {
@@ -1455,8 +1455,8 @@
           },
           {
             "name": "aceite de girasol",
-            "quantity": 200,
-            "unit": "ml"
+            "quantity": 184,
+            "unit": "g"
           },
           {
             "name": "leche entera",
@@ -1528,10 +1528,10 @@
           "Para acabar, echar los filipinos blancos en cachitos por encima de la tarta."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
-          "assumptions": "Se respetan 6 raciones grandes. Leche entera; aceite 0.92 g/ml; colorante 1.5 cucharadas; Filipinos blancos 100 g asumidos. Incluye todo el frosting y decoración. Valores altos esperables por tamaño y azúcar.",
-          "proteinGrams": 85.55000000000001,
-          "carbGrams": 984.675,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. harina de trigo 330 g comestibles; cacao puro 30 g comestibles; azúcar 300 g comestibles; huevo 150 g comestibles; aceite de girasol 184 g comestibles; leche entera 250 g comestibles; vinagre 15 g comestibles; bicarbonato 7 g comestibles; levadura química 5 g comestibles; colorante rojo 23 g comestibles; filipinos blancos 100 g comestibles; queso crema 225 g comestibles; mantequilla 115 g comestibles; azúcar glas 350 g comestibles",
+          "proteinGrams": 85.55,
+          "carbGrams": 984.67,
           "fatGrams": 392.1,
           "residualAlcoholGrams": 0
         },
@@ -1553,11 +1553,11 @@
         ],
         "minutes": 10,
         "servings": 4,
-        "kcal": 410,
+        "kcal": 412,
         "macros": [
-          11.8,
-          21,
-          67.2
+          11.831282330420995,
+          21.059401295459587,
+          67.1093163741194
         ],
         "ingredients": [
           {
@@ -1596,11 +1596,11 @@
           "Antes de servir echar (al gusto) el huevo cocido y los tacos de jamón por encima."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas por ración reconstruidas del registro aprobado.",
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. tomate 1001 g comestibles; diente de ajo 3 g comestibles; pan 100 g comestibles; aceite de oliva virgen extra 100 g comestibles; huevo 100 g comestibles; jamón serrano en tacos 60 g comestibles",
           "proteinGrams": 48.8,
-          "carbGrams": 86.8,
-          "fatGrams": 123.2,
+          "carbGrams": 86.86,
+          "fatGrams": 123.02,
           "residualAlcoholGrams": 0
         },
         "importSource": {
@@ -1620,11 +1620,11 @@
         ],
         "minutes": 10,
         "servings": 10,
-        "kcal": 110,
+        "kcal": 111,
         "macros": [
-          1.2,
-          4.6,
-          94.2
+          1.1768073878152903,
+          4.585875790644958,
+          94.23731682153976
         ],
         "ingredients": [
           {
@@ -1664,8 +1664,8 @@
           },
           {
             "name": "aceite de oliva virgen extra",
-            "quantity": 125,
-            "unit": "ml"
+            "quantity": 115,
+            "unit": "g"
           },
           {
             "name": "vinagre",
@@ -1685,10 +1685,10 @@
           "Retira a un bol y añade los ajos picados en crudo"
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
-          "assumptions": "Sin raciones: 10 raciones de salsa, unas 28 g cada una. AOVE 125 ml = 115 g. Hierbas/especias secas aproximadas: cayena 6 g, orégano 6 g, tomillo 1 g, comino 2 g, perejil 4 g, pimentón 6 g.",
-          "proteinGrams": 3.2680000000000002,
-          "carbGrams": 12.735,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. diente de ajo 12 g comestibles; cayena molida 6 g comestibles; orégano 6 g comestibles; tomillo 1 g comestibles; comino 2 g comestibles; perejil 4 g comestibles; pimentón dulce 6 g comestibles; aceite de oliva virgen extra 115 g comestibles; vinagre 125 g comestibles",
+          "proteinGrams": 3.27,
+          "carbGrams": 12.73,
           "fatGrams": 116.31,
           "residualAlcoholGrams": 0
         },
@@ -1709,17 +1709,17 @@
         ],
         "minutes": 45,
         "servings": 8,
-        "kcal": 60,
+        "kcal": 62,
         "macros": [
-          11.5,
-          17.9,
-          70.6
+          11.694178343486211,
+          18.493175570115415,
+          69.81264608639836
         ],
         "ingredients": [
           {
             "name": "yogur natural",
-            "quantity": 300,
-            "unit": "g"
+            "quantity": 2.4,
+            "unit": "unidades"
           },
           {
             "name": "pepino",
@@ -1743,8 +1743,8 @@
           },
           {
             "name": "aceite de oliva virgen extra",
-            "quantity": 30,
-            "unit": "ml"
+            "quantity": 27.6,
+            "unit": "g"
           },
           {
             "name": "sal",
@@ -1763,11 +1763,11 @@
           "Estrujamos el pepino con las manos hasta que suelte el líquido. Tiramos el líquido y echamos el pepino a la mezla anterior. Revolvemos y echamos sal y pimienta. Echamos el eneldo y refrigeramos media horita."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
-          "assumptions": "Sin raciones: 8 de salsa, unas 70 g antes de escurrir pepino. Yogur natural entero, pepino 250 g, ajo 1–3 = 2 dientes; vinagre 45 ml; AOVE 30 ml = 27.6 g.",
-          "proteinGrams": 14.134,
-          "carbGrams": 21.905,
-          "fatGrams": 38.38,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. yogur natural 300 g comestibles; pepino 300 g comestibles; diente de ajo 6 g comestibles; vinagre de vino 45 g comestibles; aceite de oliva virgen extra 28 g comestibles",
+          "proteinGrams": 14.48,
+          "carbGrams": 22.91,
+          "fatGrams": 38.43,
           "residualAlcoholGrams": 0
         },
         "importSource": {
@@ -1787,17 +1787,17 @@
         ],
         "minutes": 15,
         "servings": 1.5,
-        "kcal": 365,
+        "kcal": 312,
         "macros": [
-          47.3,
-          4.7,
-          48
+          41.44648790103607,
+          4.579604298242988,
+          53.97390780072094
         ],
         "ingredients": [
           {
             "name": "sepia limpia",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 300,
+            "unit": "g"
           },
           {
             "name": "diente de ajo",
@@ -1829,11 +1829,11 @@
           "Necesitamos la sartén muy caliente, por lo que la ponemos ya al fuego, a nivel bajo. Mientras se calienta sofreímos un poquititin los ajos y hacemos un majado con los ajos, su aceite, perejil, sal, limón y vinagre. Partimos la sepia en cachos (ojo que en la sartén encogen), y los secamos bien con papel. Ponemos la sarten a fuego alto, añadimos aceite y cuando esté bien caliente echamos la sepia y la hacemos un minuto/minuto y medio removiendo bien. Sacamos la sepia y la secamos, secando también la plancha o sartén. Echamos de nuevo aceite a la plancha y también un poco de sal, la ponemos a fuego alto y esperamos que se caliente. Echamos la sepia a la plancha y la hacemos durante dos minutos para que se dore. Tras esto, echamos el majado a la plancha, lo salteamos 15-30 segundos, y listo, a comer."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
-          "assumptions": "1–2 raciones: 1.5. Sepia limpia 400 g; limón 20 g de zumo; vinagre 15 ml y AOVE 25 g retenido para todos los usos de la preparación.",
-          "proteinGrams": 64.464,
-          "carbGrams": 6.3549999999999995,
-          "fatGrams": 29.05,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. sepia limpia 300 g comestibles; diente de ajo 6 g comestibles; zumo de limón 20 g comestibles; vinagre 15 g comestibles; aceite de oliva virgen extra 25 g comestibles",
+          "proteinGrams": 48.46,
+          "carbGrams": 5.35,
+          "fatGrams": 28.05,
           "residualAlcoholGrams": 0
         },
         "importSource": {
@@ -1853,11 +1853,11 @@
         ],
         "minutes": 40,
         "servings": 3.5,
-        "kcal": 705,
+        "kcal": 707,
         "macros": [
-          32.8,
-          18.3,
-          48.9
+          32.78598357823454,
+          18.319793791201164,
+          48.8942226305643
         ],
         "ingredients": [
           {
@@ -1882,7 +1882,7 @@
           },
           {
             "name": "cebolla",
-            "quantity": 0.3333333333333333,
+            "quantity": 0.333,
             "unit": "unidades"
           },
           {
@@ -1916,9 +1916,9 @@
           "Sobre el hojaldre SIN ESPACHURRAR, ponemos cebolla, champis, queso y york debajo de lo que sería el solomillo, y encima del solomillo pues igual, cebolla, champis, queso y york. Cerramos el hojaldre, ponemos huevo por encima y horneamos a 200° durante 20 minutos (ojo que quizá haya que dejarlo más tiempo, abrir el solomillo y comprobar que la carne por dentro no está rosa)"
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
-          "assumptions": "3–4 raciones: 3.5. Solomillo 600 g, hojaldre 250 g, queso 100 g, york 100 g. Se añaden de la preparación champiñones 200 g, 1 huevo para pintar y AOVE 10 g para sellar.",
-          "proteinGrams": 202.85000000000002,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. solomillo de cerdo 600 g comestibles; hojaldre 250 g comestibles; queso 100 g comestibles; jamón york 100 g comestibles; cebolla 50 g comestibles; champiñones 200 g comestibles; huevo 50 g comestibles; aceite de oliva virgen extra 10 g comestibles",
+          "proteinGrams": 202.85,
           "carbGrams": 113.35,
           "fatGrams": 134.45,
           "residualAlcoholGrams": 0
@@ -1942,9 +1942,9 @@
         "servings": 6,
         "kcal": 245,
         "macros": [
-          13.8,
-          35.6,
-          50.6
+          13.758030507328138,
+          35.56770148088635,
+          50.67426801178551
         ],
         "ingredients": [
           {
@@ -1963,7 +1963,7 @@
             "unit": "ml"
           },
           {
-            "name": "pastillas de caldo",
+            "name": "pastilla de caldo",
             "quantity": 20,
             "unit": "g"
           },
@@ -2001,10 +2001,10 @@
           "Añada el Jerez. Vierta el contenido del vaso en cazuelitas individuales refractarias. Coloque en cada una de ellas una rebanada de pan tostado y espolvoree con los quesos rallados. Gratine en el horno unos minutos (hasta que el queso se funda) y sirva inmediatamente"
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
-          "assumptions": "Sin raciones: 6, una por rebanada. Rebanada de pan 30 g; pastillas de caldo 10 g/unidad; Jerez 5 ml. Tiempo 15 min del CSV contradice los 35 min de cocción: se adopta 45 min con gratinado.",
-          "proteinGrams": 50.5,
-          "carbGrams": 130.58,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. aceite de oliva virgen extra 50 g comestibles; cebolla 500 g comestibles; agua 1000 g comestibles; pastilla de caldo 20 g comestibles; vino de jerez 5 g comestibles; pan tostado 180 g comestibles; queso emmental 50 g comestibles; queso parmesano 50 g comestibles",
+          "proteinGrams": 50.49,
+          "carbGrams": 130.54,
           "fatGrams": 82.66,
           "residualAlcoholGrams": 0.1
         },
@@ -2027,11 +2027,11 @@
         ],
         "minutes": 20,
         "servings": 2.5,
-        "kcal": 500,
+        "kcal": 502,
         "macros": [
-          9.3,
-          45.9,
-          44.8
+          9.252099146478557,
+          45.87169851006212,
+          44.876202343459326
         ],
         "ingredients": [
           {
@@ -2086,8 +2086,8 @@
           },
           {
             "name": "brócoli",
-            "quantity": 100,
-            "unit": "g"
+            "quantity": 0.25,
+            "unit": "unidades"
           },
           {
             "name": "pollo o huevo (opcional, no incluido en nutrición)",
@@ -2104,11 +2104,11 @@
           "Sofreímos el ajo y el jengibre a baja temperatura, y cuando coja color, echamos la pasta de curry y la mantequilla de cacahuete. Cuando esté un poco deshecho y mezclado sofreímos un poco las verduras, que coja un poco de color. Tras ello echamos dos vasos de agua, la leche de coco y la pastilla de estarlux y lo dejamos que hierba. Cuando hierba echamos los fideos y también podemos echar pollo o si queremos incluso huevo para que queden como ebras de huevo. Así debería estar unos 3-4 minutos. Se puede echar picante al gusto."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
-          "assumptions": "2–3 raciones: 2.5. Fideos de arroz secos 150 g; coco 200 ml; cacahuetes 25 g; crema cacahuete 5 g; curry 5 g; jengibre 5 g; verduras 100 g cada una de judía, champiñón y brócoli. AOVE 10 g del sofrito. Pollo/huevo opcionales excluidos.",
-          "proteinGrams": 29.032,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. pasta de curry rojo 5 g comestibles; fideos de arroz secos 150 g comestibles; crema de cacahuete 5 g comestibles; leche de coco 200 g comestibles; cacahuetes 25 g comestibles; pastilla de caldo 10 g comestibles; jengibre 5 g comestibles; diente de ajo 3 g comestibles; judías verdes 100 g comestibles; champiñones 100 g comestibles; brócoli 100 g comestibles; aceite de oliva virgen extra 10 g comestibles",
+          "proteinGrams": 29.03,
           "carbGrams": 143.94,
-          "fatGrams": 62.585,
+          "fatGrams": 62.59,
           "residualAlcoholGrams": 0
         },
         "importSource": {
@@ -2128,11 +2128,11 @@
         ],
         "minutes": 30,
         "servings": 2,
-        "kcal": 200,
+        "kcal": 201,
         "macros": [
-          25,
-          22.9,
-          52.1
+          25.001121282947032,
+          22.904072998011593,
+          52.094805719041375
         ],
         "ingredients": [
           {
@@ -2172,11 +2172,11 @@
           "Fin."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
-          "assumptions": "Rebanada de pan 40 g; tacos de jamón 50 g; pimentón 2 g y AOVE 10 g para el sofrito indicado en pasos.",
-          "proteinGrams": 25.084,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. diente de ajo 6 g comestibles; pan 40 g comestibles; jamón serrano en tacos 50 g comestibles; huevo 50 g comestibles; pimentón 2 g comestibles; aceite de oliva virgen extra 10 g comestibles",
+          "proteinGrams": 25.08,
           "carbGrams": 22.98,
-          "fatGrams": 23.229999999999997,
+          "fatGrams": 23.23,
           "residualAlcoholGrams": 0
         },
         "importSource": {
@@ -2197,11 +2197,11 @@
         ],
         "minutes": 20,
         "servings": 2.5,
-        "kcal": 505,
+        "kcal": 508,
         "macros": [
-          15.7,
-          48.6,
-          35.7
+          15.74666639897869,
+          48.57780921799288,
+          35.67552438302843
         ],
         "ingredients": [
           {
@@ -2230,17 +2230,17 @@
             "unit": "unidades"
           },
           {
-            "name": "salmón (relleno elegido)",
+            "name": "salmón",
             "quantity": 150,
             "unit": "g"
           },
           {
-            "name": "aguacate (relleno elegido)",
-            "quantity": 100,
-            "unit": "g"
+            "name": "aguacate",
+            "quantity": 0.667,
+            "unit": "unidades"
           },
           {
-            "name": "queso crema (relleno elegido)",
+            "name": "queso crema",
             "quantity": 60,
             "unit": "g"
           },
@@ -2255,11 +2255,11 @@
           "Para pescado destinado a consumo crudo, usar producto previamente congelado apto para ese uso. En congelación doméstica, AESAN recomienda −20 °C o menos durante cinco días; las 48 horas del texto original se han corregido."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
-          "assumptions": "2–3 raciones: 2.5. Vaso de arroz seco 180 g; vinagre 30 ml; azúcar 6 g de media cucharada; nori 5 g. Rellenos alternativos, escenario elegido: salmón 150 g, aguacate 100 g y queso crema 60 g. No se suman todos los rellenos posibles.",
-          "proteinGrams": 49.7,
-          "carbGrams": 154,
-          "fatGrams": 50.309999999999995,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. arroz redondo seco 180 g comestibles; vinagre 30 g comestibles; azúcar 6 g comestibles; alga nori 6 g comestibles; salmón 150 g comestibles; aguacate 100 g comestibles; queso crema 60 g comestibles",
+          "proteinGrams": 50,
+          "carbGrams": 154.25,
+          "fatGrams": 50.35,
           "residualAlcoholGrams": 0
         },
         "importSource": {
@@ -2279,11 +2279,11 @@
         ],
         "minutes": 220,
         "servings": 8,
-        "kcal": 485,
+        "kcal": 483,
         "macros": [
-          7.8,
-          23.7,
-          68.5
+          7.794224200393335,
+          23.734603043163236,
+          68.47117275644344
         ],
         "ingredients": [
           {
@@ -2335,10 +2335,10 @@
           "Sacarla del horno y dejar enfriar 3 horas en un lugar fresco (si no hace muchísimo calor, mejor no meterlo a la nevera, porque ahí pierde esponjosidad)."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
-          "assumptions": "Queso fresco genérico; nata 35 %. Base sin cantidades: Oreo 150 g y mantequilla 60 g. Se mantienen 8 raciones y 220 min incluidos reposos.",
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. queso crema 400 g comestibles; queso fresco 100 g comestibles; nata 35 % 250 g comestibles; huevo 200 g comestibles; azúcar 90 g comestibles; harina de trigo 10 g comestibles; galletas oreo 150 g comestibles; mantequilla 60 g comestibles",
           "proteinGrams": 75.3,
-          "carbGrams": 229.29999999999998,
+          "carbGrams": 229.3,
           "fatGrams": 294,
           "residualAlcoholGrams": 0
         },
@@ -2361,9 +2361,9 @@
         "servings": 2,
         "kcal": 1050,
         "macros": [
-          13.2,
-          25.6,
-          61.2
+          13.163747110570657,
+          25.614168956537938,
+          61.222083932891415
         ],
         "ingredients": [
           {
@@ -2430,11 +2430,11 @@
           "Metemos en el horno precalentado y horneamos 20 minutos aproximadamente (hasta que veamos que están hechas)"
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
-          "assumptions": "Hojaldre 250 g; bandeja champiñones 250 g. Alternativas: se estima 1 ajo de 3 g y 100 g feta. AOVE 3 cucharadas = 41.4 g. Se conservan 2 raciones grandes.",
-          "proteinGrams": 69.092,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. hojaldre 250 g comestibles; espinacas 300 g comestibles; champiñones 250 g comestibles; cebolla 150 g comestibles; tomate frito 50 g comestibles; jamón serrano en tacos 50 g comestibles; diente de ajo 3 g comestibles; queso feta o queso en lonchas (estimado como feta) 100 g comestibles; huevo 50 g comestibles; aceite de oliva virgen extra 41 g comestibles",
+          "proteinGrams": 69.09,
           "carbGrams": 134.44,
-          "fatGrams": 142.815,
+          "fatGrams": 142.81,
           "residualAlcoholGrams": 0
         },
         "importSource": {
@@ -2455,11 +2455,11 @@
         ],
         "minutes": 50,
         "servings": 3.5,
-        "kcal": 425,
+        "kcal": 424,
         "macros": [
-          12,
-          36.7,
-          51.3
+          11.967816277847414,
+          36.65143735090769,
+          51.380746371244896
         ],
         "ingredients": [
           {
@@ -2492,10 +2492,10 @@
           "Se parten las patatas en cachos y se frien con fuego alto durante 4 minutos. Mientras tanto se parte la cebolla. Tras esos 4 minutos, se baja el fuego a medio y se echa la cebolla,y se frie todo unos 20 minutos más hasta que quede blando. Se seca todo a un bold donde tendremos los huevos ya batidos. Se mezcla bien el bold y se echa a una sarten a fuego alto que tenga un poco de aceite bien esparcido. Si queremos que este reyena de queso y jamón york, echamos solo la mitad, ponemos el queso y el jamón york, y luego echamos la otra mitad (como si fuera un sándwich de tortilla). Damos la vuelta y cuando esté con el punto que nos gusta la sacamos."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
-          "assumptions": "3–4 raciones: 3.5. Patatas 180 g/unidad; 4/5 huevos se interpreta como 4–5, base 4.5. AOVE retenido tras freír/escurrir 60 g, no todo el aceite de fritura. Queso/york opcionales excluidos.",
-          "proteinGrams": 44.400000000000006,
-          "carbGrams": 135.975,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. aceite de oliva virgen extra 60 g comestibles; cebolla 150 g comestibles; patata 720 g comestibles; huevo 225 g comestibles",
+          "proteinGrams": 44.4,
+          "carbGrams": 135.97,
           "fatGrams": 84.72,
           "residualAlcoholGrams": 0
         },
@@ -2516,11 +2516,11 @@
         ],
         "minutes": 35,
         "servings": 2,
-        "kcal": 320,
+        "kcal": 290,
         "macros": [
-          7.707707707707708,
-          69.26926926926926,
-          23.023023023023022
+          7.958197486367902,
+          59.06337341734514,
+          32.978429096286945
         ],
         "ingredients": [
           {
@@ -2549,11 +2549,11 @@
           "Añade la patata troceada y agua hasta cubrir. Cocina en olla a presión 12 minutos."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 12.4,
-          "carbGrams": 110.8,
-          "fatGrams": 16.4,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. puerro 200 g comestibles; zanahoria 150 g comestibles; patata 360 g comestibles; aceite de oliva virgen extra 20 g comestibles",
+          "proteinGrams": 11.54,
+          "carbGrams": 85.67,
+          "fatGrams": 21.26,
           "residualAlcoholGrams": 0
         }
       },
@@ -2565,11 +2565,11 @@
         ],
         "minutes": 20,
         "servings": 2,
-        "kcal": 200,
+        "kcal": 159,
         "macros": [
-          20.97902097902098,
-          23.776223776223777,
-          55.24475524475525
+          24.929178470254953,
+          23.79603399433427,
+          51.27478753541076
         ],
         "ingredients": [
           {
@@ -2598,11 +2598,11 @@
           "Rellena con hummus y requesón, cierra y cocina en la airfryer unos minutos."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 21,
-          "carbGrams": 23.8,
-          "fatGrams": 24.6,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. calabacín 300 g comestibles; hummus 60 g comestibles; requesón 100 g comestibles; aceite de oliva virgen extra 5 g comestibles",
+          "proteinGrams": 19.8,
+          "carbGrams": 18.9,
+          "fatGrams": 18.1,
           "residualAlcoholGrams": 0
         }
       },
@@ -2614,11 +2614,11 @@
         ],
         "minutes": 20,
         "servings": 2,
-        "kcal": 45,
+        "kcal": 60,
         "macros": [
-          12.899999999999999,
-          77.39999999999999,
-          9.699999999999998
+          14.9812734082397,
+          74.9063670411985,
+          10.112359550561797
         ],
         "ingredients": [
           {
@@ -2631,11 +2631,11 @@
           "Lava y corta los pimientos. Cocínalos en la airfryer a 190 °C unos 15 minutos."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 3,
-          "carbGrams": 18,
-          "fatGrams": 1,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. pimiento rojo 450 g comestibles",
+          "proteinGrams": 4.5,
+          "carbGrams": 22.5,
+          "fatGrams": 1.35,
           "residualAlcoholGrams": 0
         }
       },
@@ -2647,11 +2647,11 @@
         ],
         "minutes": 40,
         "servings": 2,
-        "kcal": 450,
+        "kcal": 399,
         "macros": [
-          20.120120120120124,
-          67.66766766766766,
-          12.212212212212213
+          21.922925062202694,
+          63.57522922555293,
+          14.501845712244371
         ],
         "ingredients": [
           {
@@ -2685,11 +2685,11 @@
           "Cuece unos 35 minutos a fuego suave, hasta que estén tiernas."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 45.2,
-          "carbGrams": 151.8,
-          "fatGrams": 12.2,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. lentejas pardinas secas 160 g comestibles; zanahoria 100 g comestibles; patata 180 g comestibles; cebolla 75 g comestibles; aceite de oliva virgen extra 10 g comestibles",
+          "proteinGrams": 43.73,
+          "carbGrams": 126.8,
+          "fatGrams": 12.86,
           "residualAlcoholGrams": 0
         }
       },
@@ -2700,12 +2700,12 @@
           "Verduras"
         ],
         "minutes": 35,
-        "servings": 2,
-        "kcal": 415,
+        "servings": 1,
+        "kcal": 377,
         "macros": [
-          20.4,
-          19.4,
-          60.2
+          21.44936542352572,
+          13.72966563259904,
+          64.82096894387524
         ],
         "ingredients": [
           {
@@ -2715,7 +2715,7 @@
           },
           {
             "name": "cebolla",
-            "quantity": 0.3333,
+            "quantity": 0.333,
             "unit": "unidades"
           },
           {
@@ -2750,11 +2750,11 @@
           "Incorpora la coliflor y el parmesano rallado; remueve y salpimienta."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 42.4,
-          "carbGrams": 40.2,
-          "fatGrams": 55.6,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. coliflor 248 g comestibles; cebolla 50 g comestibles; champiñones 50 g comestibles; queso parmesano 40 g comestibles; aceite de oliva virgen extra 15 g comestibles",
+          "proteinGrams": 20.21,
+          "carbGrams": 12.94,
+          "fatGrams": 27.14,
           "residualAlcoholGrams": 0
         }
       },
@@ -2766,11 +2766,11 @@
         ],
         "minutes": 25,
         "servings": 2,
-        "kcal": 60,
+        "kcal": 45,
         "macros": [
-          25.1,
-          66,
-          8.9
+          35.24229074889868,
+          52.863436123348016,
+          11.894273127753305
         ],
         "ingredients": [
           {
@@ -2783,10 +2783,10 @@
           "Separa la coliflor en ramilletes y cocínala en la airfryer a 190 °C durante 15–18 minutos."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 7.6,
-          "carbGrams": 20,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. coliflor 400 g comestibles",
+          "proteinGrams": 8,
+          "carbGrams": 12,
           "fatGrams": 1.2,
           "residualAlcoholGrams": 0
         }
@@ -2800,11 +2800,11 @@
         ],
         "minutes": 35,
         "servings": 2,
-        "kcal": 700,
+        "kcal": 530,
         "macros": [
-          31.33133133133133,
-          34.03403403403403,
-          34.63463463463463
+          27.26045629170954,
+          40.7207785465495,
+          32.018765161740966
         ],
         "ingredients": [
           {
@@ -2848,7 +2848,7 @@
             "unit": "cucharada"
           },
           {
-            "name": "jengibre fresco",
+            "name": "jengibre",
             "quantity": 10,
             "unit": "g"
           },
@@ -2874,11 +2874,11 @@
           "Agrega curry, jengibre, cúrcuma y leche de coco. Cocina suavemente 8–10 minutos y sirve con arroz."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 109.8,
-          "carbGrams": 119.4,
-          "fatGrams": 54,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. pechuga de pollo 250 g comestibles; pimiento rojo 150 g comestibles; calabacín 200 g comestibles; zanahoria 80 g comestibles; leche de coco ligera 200 g comestibles; arroz basmati seco 100 g comestibles; aceite de oliva virgen extra 15 g comestibles; curry en polvo 6 g comestibles; jengibre 10 g comestibles; cúrcuma 3 g comestibles",
+          "proteinGrams": 72.2,
+          "carbGrams": 107.85,
+          "fatGrams": 37.69,
           "residualAlcoholGrams": 0
         }
       },
@@ -2890,11 +2890,11 @@
         ],
         "minutes": 15,
         "servings": 2,
-        "kcal": 65,
+        "kcal": 49,
         "macros": [
-          9,
-          53,
-          38
+          14.76923076923077,
+          30.76923076923077,
+          54.46153846153846
         ],
         "ingredients": [
           {
@@ -2912,11 +2912,11 @@
           "Corta la berenjena en rodajas y cocínalas en una plancha caliente con el aceite, hasta que estén tiernas por ambos lados."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 3,
-          "carbGrams": 17.6,
-          "fatGrams": 5.6,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. berenjena 300 g comestibles; aceite de oliva virgen extra 5 g comestibles",
+          "proteinGrams": 3.6,
+          "carbGrams": 7.5,
+          "fatGrams": 5.9,
           "residualAlcoholGrams": 0
         }
       },
@@ -2930,11 +2930,11 @@
         ],
         "minutes": 40,
         "servings": 2,
-        "kcal": 690,
+        "kcal": 573,
         "macros": [
-          18.5,
-          36.3,
-          45.2
+          19.289464045904044,
+          39.5381690705827,
+          41.17236688351327
         ],
         "ingredients": [
           {
@@ -2978,7 +2978,7 @@
             "unit": "cucharada"
           },
           {
-            "name": "jengibre fresco",
+            "name": "jengibre",
             "quantity": 10,
             "unit": "g"
           },
@@ -3004,11 +3004,11 @@
           "Vierte la leche de coco y la soja, incorpora el tofu y cocina 5–7 minutos. Sirve con el arroz cocido."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 63.8,
-          "carbGrams": 125,
-          "fatGrams": 69.2,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. tofu 300 g comestibles; pimiento rojo 150 g comestibles; calabacín 200 g comestibles; zanahoria 80 g comestibles; leche de coco ligera 200 g comestibles; arroz basmati seco 100 g comestibles; aceite de oliva virgen extra 15 g comestibles; curry en polvo 6 g comestibles; jengibre 10 g comestibles; cúrcuma 3 g comestibles; salsa de soja 20 g comestibles",
+          "proteinGrams": 55.3,
+          "carbGrams": 113.35,
+          "fatGrams": 52.46,
           "residualAlcoholGrams": 0
         }
       },
@@ -3020,11 +3020,11 @@
         ],
         "minutes": 35,
         "servings": 2,
-        "kcal": 145,
+        "kcal": 121,
         "macros": [
-          9.3,
-          40.4,
-          50.3
+          11.572656209802386,
+          45.467047074073434,
+          42.96029671612417
         ],
         "ingredients": [
           {
@@ -3034,7 +3034,7 @@
           },
           {
             "name": "cebolla",
-            "quantity": 0.6667,
+            "quantity": 0.667,
             "unit": "unidades"
           },
           {
@@ -3058,11 +3058,11 @@
           "Añade calabacín y tomate y cocina a fuego medio-bajo unos 25 minutos."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 6.8,
-          "carbGrams": 29.6,
-          "fatGrams": 16.4,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. calabacín 200 g comestibles; cebolla 100 g comestibles; pimiento verde 150 g comestibles; tomate triturado 200 g comestibles; aceite de oliva virgen extra 10 g comestibles",
+          "proteinGrams": 7,
+          "carbGrams": 27.5,
+          "fatGrams": 11.55,
           "residualAlcoholGrams": 0
         }
       },
@@ -3075,11 +3075,11 @@
         ],
         "minutes": 40,
         "servings": 2,
-        "kcal": 415,
+        "kcal": 414,
         "macros": [
-          15.9,
-          38.2,
-          45.9
+          14.723202852074182,
+          34.78615026538721,
+          50.49064688253863
         ],
         "ingredients": [
           {
@@ -3094,7 +3094,7 @@
           },
           {
             "name": "cebolla",
-            "quantity": 0.6667,
+            "quantity": 0.667,
             "unit": "unidades"
           },
           {
@@ -3118,11 +3118,11 @@
           "Agrega las patatas troceadas, pimentón y agua hasta cubrir. Cuece hasta que estén tiernas."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 33.2,
-          "carbGrams": 79.6,
-          "fatGrams": 42.6,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. patata 360 g comestibles; chorizo 100 g comestibles; cebolla 100 g comestibles; diente de ajo 3 g comestibles; aceite de oliva virgen extra 10 g comestibles",
+          "proteinGrams": 30.49,
+          "carbGrams": 72.04,
+          "fatGrams": 46.48,
           "residualAlcoholGrams": 0
         }
       },
@@ -3135,11 +3135,11 @@
         ],
         "minutes": 35,
         "servings": 2,
-        "kcal": 410,
+        "kcal": 434,
         "macros": [
-          13.2,
-          66.5,
-          20.3
+          13.091461764756678,
+          64.8931209377033,
+          22.015417297540026
         ],
         "ingredients": [
           {
@@ -3179,11 +3179,11 @@
           "Termina con el parmesano."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 27.2,
-          "carbGrams": 137,
-          "fatGrams": 18.6,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. arroz redondo seco 160 g comestibles; champiñones 150 g comestibles; cebolla 75 g comestibles; caldo de verduras 400 g comestibles; queso parmesano 30 g comestibles; aceite de oliva virgen extra 10 g comestibles",
+          "proteinGrams": 28.42,
+          "carbGrams": 140.9,
+          "fatGrams": 21.25,
           "residualAlcoholGrams": 0
         }
       },
@@ -3195,11 +3195,11 @@
         ],
         "minutes": 20,
         "servings": 2,
-        "kcal": 405,
+        "kcal": 408,
         "macros": [
-          11.5,
-          58.2,
-          30.3
+          10.885020838440795,
+          56.680558960529545,
+          32.43442020102966
         ],
         "ingredients": [
           {
@@ -3222,11 +3222,11 @@
           "Cuece la pasta según el envase y escúrrela. Mézclala con el pesto."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 23.4,
-          "carbGrams": 118.2,
-          "fatGrams": 27.4,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. pasta seca 160 g comestibles; pesto 60 g comestibles",
+          "proteinGrams": 22.2,
+          "carbGrams": 115.6,
+          "fatGrams": 29.4,
           "residualAlcoholGrams": 0
         }
       },
@@ -3241,9 +3241,9 @@
         "servings": 2,
         "kcal": 390,
         "macros": [
-          8.8,
-          76.5,
-          14.7
+          9.01774603542436,
+          75.48161393721377,
+          15.50064002736187
         ],
         "ingredients": [
           {
@@ -3268,7 +3268,7 @@
           },
           {
             "name": "cebolla",
-            "quantity": 0.5333,
+            "quantity": 0.533,
             "unit": "unidades"
           },
           {
@@ -3286,11 +3286,11 @@
           "Sofríe las verduras troceadas con el aceite. Añade el arroz y el caldo y cuece hasta que el arroz esté tierno."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 17.2,
-          "carbGrams": 149.6,
-          "fatGrams": 12.8,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. arroz seco 150 g comestibles; caldo de verduras 400 g comestibles; calabacín 150 g comestibles; zanahoria 100 g comestibles; cebolla 80 g comestibles; pimiento rojo 150 g comestibles; aceite de oliva virgen extra 10 g comestibles",
+          "proteinGrams": 17.58,
+          "carbGrams": 147.15,
+          "fatGrams": 13.43,
           "residualAlcoholGrams": 0
         }
       },
@@ -3303,17 +3303,17 @@
         ],
         "minutes": 20,
         "servings": 2,
-        "kcal": 220,
+        "kcal": 187,
         "macros": [
-          25.4,
-          36.9,
-          37.7
+          30.162920642053365,
+          22.61791083899717,
+          47.21916851894946
         ],
         "ingredients": [
           {
             "name": "alcachofas cocidas escurridas",
-            "quantity": 400,
-            "unit": "g"
+            "quantity": 10,
+            "unit": "unidades"
           },
           {
             "name": "jamón serrano en tacos",
@@ -3335,11 +3335,11 @@
           "Sofríe el ajo picado con el aceite. Añade las alcachofas y el jamón y cocina 5–7 minutos."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 28.2,
-          "carbGrams": 41,
-          "fatGrams": 18.6,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. alcachofas cocidas escurridas 400 g comestibles; jamón serrano en tacos 60 g comestibles; diente de ajo 3 g comestibles; aceite de oliva virgen extra 10 g comestibles",
+          "proteinGrams": 28.19,
+          "carbGrams": 21.14,
+          "fatGrams": 19.62,
           "residualAlcoholGrams": 0
         }
       },
@@ -3352,11 +3352,11 @@
         ],
         "minutes": 10,
         "servings": 2,
-        "kcal": 245,
+        "kcal": 200,
         "macros": [
-          12.487512487512488,
-          38.76123876123876,
-          48.75124875124875
+          14.52485966319166,
+          42.80272654370489,
+          42.672413793103445
         ],
         "ingredients": [
           {
@@ -3384,11 +3384,11 @@
           "Lava y corta las verduras en bastones. Sírvelas con el hummus."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 15.2,
-          "carbGrams": 47.2,
-          "fatGrams": 26.4,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. hummus 150 g comestibles; zanahoria 160 g comestibles; pepino 150 g comestibles; pimiento rojo 150 g comestibles",
+          "proteinGrams": 14.49,
+          "carbGrams": 42.7,
+          "fatGrams": 18.92,
           "residualAlcoholGrams": 0
         }
       },
@@ -3401,11 +3401,11 @@
         ],
         "minutes": 25,
         "servings": 2,
-        "kcal": 365,
+        "kcal": 346,
         "macros": [
-          12.5,
-          72.4,
-          15.1
+          12.724039344626226,
+          69.42955090346332,
+          17.846409751910443
         ],
         "ingredients": [
           {
@@ -3435,7 +3435,7 @@
           },
           {
             "name": "cebolla",
-            "quantity": 0.3333,
+            "quantity": 0.333,
             "unit": "unidades"
           },
           {
@@ -3449,11 +3449,11 @@
           "Saltea las verduras troceadas con el aceite y mézclalas con el cuscús."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 22.6,
-          "carbGrams": 131.4,
-          "fatGrams": 12.2,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. cuscús seco 140 g comestibles; caldo de verduras 200 g comestibles; calabacín 120 g comestibles; zanahoria 80 g comestibles; pimiento rojo 150 g comestibles; cebolla 50 g comestibles; aceite de oliva virgen extra 10 g comestibles",
+          "proteinGrams": 22.01,
+          "carbGrams": 120.1,
+          "fatGrams": 13.72,
           "residualAlcoholGrams": 0
         }
       },
@@ -3466,11 +3466,11 @@
         ],
         "minutes": 10,
         "servings": 2,
-        "kcal": 115,
+        "kcal": 110,
         "macros": [
-          39.9,
-          26.8,
-          33.3
+          40,
+          22.363636363636363,
+          37.63636363636365
         ],
         "ingredients": [
           {
@@ -3488,11 +3488,11 @@
           "Calienta el cardo escurrido en una sartén y añade el jamón. Cocina unos minutos."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 23.2,
-          "carbGrams": 15.6,
-          "fatGrams": 8.6,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. cardo cocido escurrido 400 g comestibles; jamón serrano en tacos 60 g comestibles",
+          "proteinGrams": 22,
+          "carbGrams": 12.3,
+          "fatGrams": 9.2,
           "residualAlcoholGrams": 0
         }
       },
@@ -3504,11 +3504,11 @@
         ],
         "minutes": 25,
         "servings": 2,
-        "kcal": 570,
+        "kcal": 590,
         "macros": [
-          20,
-          41.4,
-          38.6
+          17.94741306191688,
+          38.23579304495335,
+          43.81679389312977
         ],
         "ingredients": [
           {
@@ -3537,7 +3537,7 @@
             "unit": "al gusto"
           },
           {
-            "name": "pimienta negra",
+            "name": "pimienta",
             "quantity": null,
             "unit": "al gusto"
           }
@@ -3547,11 +3547,11 @@
           "Mezcla huevo y parmesano, añade la pasta caliente y la panceta, removiendo fuera del fuego."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 57,
-          "carbGrams": 117.6,
-          "fatGrams": 48.8,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. pasta seca 160 g comestibles; panceta 80 g comestibles; huevo 100 g comestibles; queso parmesano 30 g comestibles",
+          "proteinGrams": 52.9,
+          "carbGrams": 112.7,
+          "fatGrams": 57.4,
           "residualAlcoholGrams": 0
         }
       },
@@ -3564,11 +3564,11 @@
         ],
         "minutes": 15,
         "servings": 2,
-        "kcal": 215,
+        "kcal": 217,
         "macros": [
-          28.9,
-          8.9,
-          62.2
+          28.757464914039684,
+          4.831018086354448,
+          66.41151699960587
         ],
         "ingredients": [
           {
@@ -3597,11 +3597,11 @@
           "Añade los huevos batidos y remueve hasta que cuajen."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 31.2,
-          "carbGrams": 9.6,
-          "fatGrams": 29.8,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. espinacas 200 g comestibles; huevo 200 g comestibles; diente de ajo 3 g comestibles; aceite de oliva virgen extra 10 g comestibles",
+          "proteinGrams": 31.19,
+          "carbGrams": 5.24,
+          "fatGrams": 32.02,
           "residualAlcoholGrams": 0
         }
       },
@@ -3614,11 +3614,11 @@
         ],
         "minutes": 30,
         "servings": 2,
-        "kcal": 170,
+        "kcal": 164,
         "macros": [
-          12.4,
-          55.5,
-          32.1
+          12.641049019086955,
+          52.79074621307904,
+          34.56820476783401
         ],
         "ingredients": [
           {
@@ -3633,7 +3633,7 @@
           },
           {
             "name": "cebolla",
-            "quantity": 0.5333,
+            "quantity": 0.533,
             "unit": "unidades"
           },
           {
@@ -3651,11 +3651,11 @@
           "Cuece las verduras troceadas con el caldo hasta que estén tiernas. Tritura con el aceite."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 10.6,
-          "carbGrams": 47.4,
-          "fatGrams": 12.2,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. calabacín 400 g comestibles; patata 135 g comestibles; cebolla 80 g comestibles; caldo de verduras 400 g comestibles; aceite de oliva virgen extra 10 g comestibles",
+          "proteinGrams": 10.38,
+          "carbGrams": 43.35,
+          "fatGrams": 12.61,
           "residualAlcoholGrams": 0
         }
       },
@@ -3668,11 +3668,11 @@
         ],
         "minutes": 25,
         "servings": 2,
-        "kcal": 375,
+        "kcal": 365,
         "macros": [
-          13,
-          71,
-          16
+          12.733404622851033,
+          70.65887965781032,
+          16.607715719338657
         ],
         "ingredients": [
           {
@@ -3705,11 +3705,11 @@
           "Cuece la pasta. Saltea las verduras cortadas con el aceite y mezcla con la pasta."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 24.4,
-          "carbGrams": 133.6,
-          "fatGrams": 13.4,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. pasta seca 160 g comestibles; calabacín 150 g comestibles; pimiento rojo 150 g comestibles; zanahoria 80 g comestibles; aceite de oliva virgen extra 10 g comestibles",
+          "proteinGrams": 23.22,
+          "carbGrams": 128.85,
+          "fatGrams": 13.46,
           "residualAlcoholGrams": 0
         }
       },
@@ -3723,11 +3723,11 @@
         ],
         "minutes": 30,
         "servings": 2,
-        "kcal": 605,
+        "kcal": 528,
         "macros": [
-          31.3,
-          43.5,
-          25.2
+          27.8972803942007,
+          49.161375912062915,
+          22.94134369373638
         ],
         "ingredients": [
           {
@@ -3756,11 +3756,11 @@
           "Mezcla el pollo con el arroz y el hummus."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 94.4,
-          "carbGrams": 131.4,
-          "fatGrams": 33.8,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. arroz seco 150 g comestibles; pechuga de pollo 250 g comestibles; hummus 80 g comestibles; aceite de oliva virgen extra 10 g comestibles",
+          "proteinGrams": 73.6,
+          "carbGrams": 129.7,
+          "fatGrams": 26.9,
           "residualAlcoholGrams": 0
         }
       },
@@ -3773,11 +3773,11 @@
         ],
         "minutes": 35,
         "servings": 2,
-        "kcal": 275,
+        "kcal": 256,
         "macros": [
-          10.7,
-          66.6,
-          22.7
+          10.858986309057002,
+          64.07368755725423,
+          25.06732613368877
         ],
         "ingredients": [
           {
@@ -3792,7 +3792,7 @@
           },
           {
             "name": "cebolla",
-            "quantity": 0.5333,
+            "quantity": 0.533,
             "unit": "unidades"
           },
           {
@@ -3810,11 +3810,11 @@
           "Cuece las verduras troceadas hasta que estén tiernas. Escurre y tritura con la leche y mantequilla."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 14.8,
-          "carbGrams": 92.2,
-          "fatGrams": 14,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. patata 360 g comestibles; zanahoria 100 g comestibles; cebolla 80 g comestibles; leche entera 150 g comestibles; mantequilla 10 g comestibles",
+          "proteinGrams": 13.88,
+          "carbGrams": 81.9,
+          "fatGrams": 14.24,
           "residualAlcoholGrams": 0
         }
       },
@@ -3986,16 +3986,16 @@
         ],
         "minutes": 10,
         "servings": 2,
-        "kcal": 71,
+        "kcal": 70,
         "macros": [
-          6.2,
-          27.7,
-          66.1
+          7.169383678147572,
+          25.092842873516506,
+          67.73777344833591
         ],
         "ingredients": [
           {
             "name": "tomate",
-            "quantity": 1.6667,
+            "quantity": 1.667,
             "unit": "unidades"
           },
           {
@@ -4013,11 +4013,11 @@
           "Lava y corta el tomate. Aliña con aceite y sal."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 2.2,
-          "carbGrams": 9.8,
-          "fatGrams": 10.4,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. tomate 250 g comestibles; aceite de oliva virgen extra 10 g comestibles",
+          "proteinGrams": 2.5,
+          "carbGrams": 8.75,
+          "fatGrams": 10.5,
           "residualAlcoholGrams": 0
         }
       },
@@ -4030,11 +4030,11 @@
         ],
         "minutes": 30,
         "servings": 2,
-        "kcal": 287,
+        "kcal": 415,
         "macros": [
-          44.8,
-          18.1,
-          37.1
+          33.49801180865164,
+          39.064947584046266,
+          27.43704060730208
         ],
         "ingredients": [
           {
@@ -4063,11 +4063,11 @@
           "Mezcla el atún escurrido con el tomate y calienta. Ponlo sobre el puré, cubre con queso y gratina a 200 °C unos 10 minutos."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 64.2,
-          "carbGrams": 26,
-          "fatGrams": 23.6,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. copos de puré de patata 100 g comestibles; atún al natural escurrido 160 g comestibles; tomate triturado 150 g comestibles; queso rallado 80 g comestibles",
+          "proteinGrams": 69.5,
+          "carbGrams": 81.05,
+          "fatGrams": 25.3,
           "residualAlcoholGrams": 0
         }
       },
@@ -4080,11 +4080,11 @@
         ],
         "minutes": 10,
         "servings": 2,
-        "kcal": 140,
+        "kcal": 147,
         "macros": [
-          37,
-          19.8,
-          43.2
+          35.30215529237522,
+          17.65087397951541,
+          47.046970728109365
         ],
         "ingredients": [
           {
@@ -4107,11 +4107,11 @@
           "Lava y parte los tomates. Sírvelos con requesón y aceite."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 25.8,
-          "carbGrams": 13.8,
-          "fatGrams": 13.4,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. tomates cherry 200 g comestibles; requesón 200 g comestibles; aceite de oliva virgen extra 5 g comestibles",
+          "proteinGrams": 26,
+          "carbGrams": 13,
+          "fatGrams": 15.4,
           "residualAlcoholGrams": 0
         }
       },
@@ -4126,9 +4126,9 @@
         "servings": 2,
         "kcal": 408,
         "macros": [
-          36.5,
-          37.7,
-          25.8
+          36.44613403642161,
+          37.6724507940401,
+          25.881415169538293
         ],
         "ingredients": [
           {
@@ -4157,11 +4157,11 @@
           "Cocina el pollo en dados con el aceite y mézclalo con la quinoa."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 74.4,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. quinoa 120 g comestibles; pechuga de pollo 250 g comestibles; aceite de oliva virgen extra 10 g comestibles",
+          "proteinGrams": 74.3,
           "carbGrams": 76.8,
-          "fatGrams": 23.4,
+          "fatGrams": 23.45,
           "residualAlcoholGrams": 0
         }
       },
@@ -4174,11 +4174,11 @@
         ],
         "minutes": 30,
         "servings": 2,
-        "kcal": 315,
+        "kcal": 316,
         "macros": [
-          12.8,
-          61.5,
-          25.7
+          13.529653385573004,
+          59.93870264463332,
+          26.531643969793674
         ],
         "ingredients": [
           {
@@ -4216,11 +4216,11 @@
           "Saltea las verduras troceadas con el aceite. Añade quinoa enjuagada y caldo; cocina unos 15 minutos."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 20.2,
-          "carbGrams": 97,
-          "fatGrams": 18,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. quinoa 120 g comestibles; calabacín 150 g comestibles; zanahoria 100 g comestibles; cebolla 60 g comestibles; caldo de verduras 250 g comestibles; aceite de oliva virgen extra 10 g comestibles",
+          "proteinGrams": 21.41,
+          "carbGrams": 94.85,
+          "fatGrams": 18.66,
           "residualAlcoholGrams": 0
         }
       },
@@ -4234,11 +4234,11 @@
         ],
         "minutes": 30,
         "servings": 2,
-        "kcal": 364,
+        "kcal": 360,
         "macros": [
-          20.5,
-          62.9,
-          16.6
+          20.703244248327923,
+          62.637027169539046,
+          16.65972858213305
         ],
         "ingredients": [
           {
@@ -4271,11 +4271,11 @@
           "Cuece y enfría el arroz. Mézclalo con atún, maíz y tomate cortado; aliña."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 37.4,
-          "carbGrams": 114.6,
-          "fatGrams": 13.4,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. arroz seco 120 g comestibles; atún al natural escurrido 100 g comestibles; maíz 80 g comestibles; tomate 150 g comestibles; aceite de oliva virgen extra 10 g comestibles",
+          "proteinGrams": 37.3,
+          "carbGrams": 112.85,
+          "fatGrams": 13.34,
           "residualAlcoholGrams": 0
         }
       },
@@ -4289,11 +4289,11 @@
         ],
         "minutes": 25,
         "servings": 2,
-        "kcal": 404,
+        "kcal": 389,
         "macros": [
-          23.400000000000002,
-          60.30000000000001,
-          16.3
+          23.484069886947587,
+          59.635149023638235,
+          16.880781089414185
         ],
         "ingredients": [
           {
@@ -4326,10 +4326,10 @@
           "Cuece y enfría la pasta. Mézclala con atún, tomate y maíz; aliña."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 47.2,
-          "carbGrams": 121.8,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. pasta seca 140 g comestibles; atún al natural escurrido 100 g comestibles; tomate 150 g comestibles; maíz 80 g comestibles; aceite de oliva virgen extra 10 g comestibles",
+          "proteinGrams": 45.7,
+          "carbGrams": 116.05,
           "fatGrams": 14.6,
           "residualAlcoholGrams": 0
         }
@@ -4343,11 +4343,11 @@
         ],
         "minutes": 10,
         "servings": 2,
-        "kcal": 84,
+        "kcal": 76,
         "macros": [
-          9.90990990990991,
-          32.63263263263263,
-          57.45745745745745
+          10.985099441849567,
+          25.277933499814353,
+          63.736967058336084
         ],
         "ingredients": [
           {
@@ -4362,7 +4362,7 @@
           },
           {
             "name": "pepino",
-            "quantity": 0.3333,
+            "quantity": 0.333,
             "unit": "unidades"
           },
           {
@@ -4380,11 +4380,11 @@
           "Lava y corta las verduras. Aliña con aceite y vinagre."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 4.2,
-          "carbGrams": 13.8,
-          "fatGrams": 10.8,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. lechuga 150 g comestibles; tomate 150 g comestibles; pepino 100 g comestibles; aceite de oliva virgen extra 10 g comestibles; vinagre 10 g comestibles",
+          "proteinGrams": 4.15,
+          "carbGrams": 9.55,
+          "fatGrams": 10.7,
           "residualAlcoholGrams": 0
         }
       },
@@ -4398,11 +4398,11 @@
         ],
         "minutes": 10,
         "servings": 2,
-        "kcal": 418,
+        "kcal": 328,
         "macros": [
-          18.3,
-          59.3,
-          22.4
+          18.742962055464204,
+          53.21023227512312,
+          28.046805669412674
         ],
         "ingredients": [
           {
@@ -4417,12 +4417,12 @@
           },
           {
             "name": "pepino",
-            "quantity": 0.3333,
+            "quantity": 0.333,
             "unit": "unidades"
           },
           {
             "name": "cebolla roja",
-            "quantity": 0.3333,
+            "quantity": 0.333,
             "unit": "unidades"
           },
           {
@@ -4440,11 +4440,11 @@
           "Enjuaga los garbanzos y mézclalos con las verduras picadas. Aliña."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 38.2,
-          "carbGrams": 123.8,
-          "fatGrams": 20.8,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. garbanzos cocidos escurridos 400 g comestibles; tomate 150 g comestibles; pepino 100 g comestibles; cebolla roja 50 g comestibles; aceite de oliva virgen extra 10 g comestibles; vinagre 10 g comestibles",
+          "proteinGrams": 30.75,
+          "carbGrams": 87.29,
+          "fatGrams": 20.45,
           "residualAlcoholGrams": 0
         }
       },
@@ -4457,11 +4457,11 @@
         ],
         "minutes": 25,
         "servings": 2,
-        "kcal": 150,
+        "kcal": 296,
         "macros": [
-          27.8,
-          1.3,
-          70.9
+          30.80089062816274,
+          1.5518521017475202,
+          67.64725727008974
         ],
         "ingredients": [
           {
@@ -4490,11 +4490,11 @@
           "Mezcla las yemas con atún, pepinillo picado y mayonesa; rellena las claras."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 20.8,
-          "carbGrams": 1,
-          "fatGrams": 23.6,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. huevo 200 g comestibles; atún al natural escurrido 80 g comestibles; pepinillos 30 g comestibles; mayonesa 30 g comestibles",
+          "proteinGrams": 45.65,
+          "carbGrams": 2.3,
+          "fatGrams": 44.56,
           "residualAlcoholGrams": 0
         }
       },
@@ -4506,11 +4506,11 @@
         ],
         "minutes": 25,
         "servings": 2,
-        "kcal": 171,
+        "kcal": 200,
         "macros": [
-          10.08991008991009,
-          47.752247752247754,
-          42.15784215784216
+          13.329992483086945,
+          38.636933099473815,
+          48.03307441743924
         ],
         "ingredients": [
           {
@@ -4539,11 +4539,11 @@
           "Fríelo hasta dorar y escúrrelo."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 8.6,
-          "carbGrams": 40.8,
-          "fatGrams": 16,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. cardo cocido escurrido 300 g comestibles; harina de trigo 40 g comestibles; huevo 50 g comestibles; aceite de oliva virgen extra 15 g comestibles",
+          "proteinGrams": 13.3,
+          "carbGrams": 38.55,
+          "fatGrams": 21.3,
           "residualAlcoholGrams": 0
         }
       },
@@ -4556,16 +4556,16 @@
         ],
         "minutes": 10,
         "servings": 2,
-        "kcal": 230,
+        "kcal": 223,
         "macros": [
-          21.4,
-          9.2,
-          69.4
+          22.22774441432634,
+          8.782152733227406,
+          68.99010285244626
         ],
         "ingredients": [
           {
             "name": "tomate",
-            "quantity": 1.3333,
+            "quantity": 1.333,
             "unit": "unidades"
           },
           {
@@ -4588,11 +4588,11 @@
           "Corta tomate y mozzarella en rodajas, alterna con albahaca y aliña."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 24.6,
-          "carbGrams": 10.6,
-          "fatGrams": 35.4,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. tomate 200 g comestibles; mozzarella 125 g comestibles; albahaca fresca 10 g comestibles; aceite de oliva virgen extra 10 g comestibles",
+          "proteinGrams": 24.8,
+          "carbGrams": 9.8,
+          "fatGrams": 34.21,
           "residualAlcoholGrams": 0
         }
       },
@@ -4606,26 +4606,26 @@
         "servings": 2,
         "kcal": 23,
         "macros": [
-          48.7,
-          43.5,
-          7.8
+          47.31182795698925,
+          43.01075268817204,
+          9.67741935483871
         ],
         "ingredients": [
           {
             "name": "espárragos blancos en conserva escurridos",
-            "quantity": 250,
-            "unit": "g"
+            "quantity": 10,
+            "unit": "unidades"
           }
         ],
         "steps": [
           "Abre el bote, escurre y sirve."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 5.6,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. espárragos blancos en conserva escurridos 250 g comestibles",
+          "proteinGrams": 5.5,
           "carbGrams": 5,
-          "fatGrams": 0.4,
+          "fatGrams": 0.5,
           "residualAlcoholGrams": 0
         }
       },
@@ -4639,9 +4639,9 @@
         "servings": 2,
         "kcal": 131,
         "macros": [
-          7.3,
-          91.3,
-          1.4
+          7.331042382588775,
+          91.63802978235968,
+          1.0309278350515465
         ],
         "ingredients": [
           {
@@ -4654,11 +4654,11 @@
           "Corta el boniato en dados y cocínalo en airfryer a 190 °C durante 18–22 minutos."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. boniato 300 g comestibles",
           "proteinGrams": 4.8,
           "carbGrams": 60,
-          "fatGrams": 0.4,
+          "fatGrams": 0.3,
           "residualAlcoholGrams": 0
         }
       },
@@ -4698,9 +4698,9 @@
         "servings": 2,
         "kcal": 172,
         "macros": [
-          80.1,
+          80.34934497816595,
           0,
-          19.9
+          19.650655021834062
         ],
         "ingredients": [
           {
@@ -4713,11 +4713,11 @@
           "Cocina las pechugas en plancha caliente 5–7 minutos por lado, hasta que estén hechas."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. pechuga de pollo 300 g comestibles",
           "proteinGrams": 69,
           "carbGrams": 0,
-          "fatGrams": 7.6,
+          "fatGrams": 7.5,
           "residualAlcoholGrams": 0
         }
       },
@@ -4729,11 +4729,11 @@
         ],
         "minutes": 30,
         "servings": 2,
-        "kcal": 242,
+        "kcal": 217,
         "macros": [
-          33.96603396603397,
-          7.092907092907093,
-          58.94105894105894
+          38.04898950224951,
+          7.454623778775516,
+          54.49638671897496
         ],
         "ingredients": [
           {
@@ -4767,11 +4767,11 @@
           "Dóralo en sartén con aceite 8–10 minutos."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 41.2,
-          "carbGrams": 8.6,
-          "fatGrams": 31.8,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. tofu 300 g comestibles; salsa de soja 20 g comestibles; diente de ajo 3 g comestibles; pimentón 5 g comestibles; aceite de oliva virgen extra 5 g comestibles",
+          "proteinGrams": 41.29,
+          "carbGrams": 8.09,
+          "fatGrams": 26.29,
           "residualAlcoholGrams": 0
         }
       },
@@ -4783,11 +4783,11 @@
         ],
         "minutes": 15,
         "servings": 2,
-        "kcal": 283,
+        "kcal": 289,
         "macros": [
-          35.1,
-          2.8,
-          62.1
+          34.3609282992726,
+          2.3553862140630413,
+          63.28368548666436
         ],
         "ingredients": [
           {
@@ -4815,11 +4815,11 @@
           "Bate huevos y mezcla con jamón y queso. Cuaja en sartén con aceite."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. huevo 200 g comestibles; jamón york 80 g comestibles; queso 40 g comestibles; aceite de oliva virgen extra 5 g comestibles",
           "proteinGrams": 49.6,
-          "carbGrams": 4,
-          "fatGrams": 39,
+          "carbGrams": 3.4,
+          "fatGrams": 40.6,
           "residualAlcoholGrams": 0
         }
       },
@@ -4831,11 +4831,11 @@
         ],
         "minutes": 25,
         "servings": 2,
-        "kcal": 438,
+        "kcal": 432,
         "macros": [
-          20.1,
-          1.8,
-          78.1
+          20.696142991533396,
+          3.1044214487300095,
+          76.1994355597366
         ],
         "ingredients": [
           {
@@ -4853,12 +4853,12 @@
           "Corta el chorizo y cuécelo con el vino a fuego medio-bajo unos 15 minutos, hasta reducir."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. chorizo 200 g comestibles; vino tinto 100 g comestibles",
           "proteinGrams": 44,
-          "carbGrams": 4,
-          "fatGrams": 76,
-          "residualAlcoholGrams": 0
+          "carbGrams": 6.6,
+          "fatGrams": 72,
+          "residualAlcoholGrams": 2
         }
       },
       {
@@ -4895,11 +4895,11 @@
         ],
         "minutes": 25,
         "servings": 2,
-        "kcal": 357,
+        "kcal": 356,
         "macros": [
-          26.1,
-          26.7,
-          47.2
+          25.92436384085477,
+          25.615070996766484,
+          48.46056516237875
         ],
         "ingredients": [
           {
@@ -4938,11 +4938,11 @@
           "Dora en sartén con aceite y escurre."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 46.6,
-          "carbGrams": 47.6,
-          "fatGrams": 37.4,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. jamón york 100 g comestibles; queso 60 g comestibles; harina de trigo 20 g comestibles; huevo 50 g comestibles; pan rallado 40 g comestibles; aceite de oliva virgen extra 10 g comestibles",
+          "proteinGrams": 46.1,
+          "carbGrams": 45.55,
+          "fatGrams": 38.3,
           "residualAlcoholGrams": 0
         }
       },
@@ -4956,11 +4956,11 @@
         ],
         "minutes": 30,
         "servings": 2,
-        "kcal": 468,
+        "kcal": 448,
         "macros": [
-          16.3,
-          30.1,
-          53.6
+          16.688233456784616,
+          28.334300120476556,
+          54.97746642273883
         ],
         "ingredients": [
           {
@@ -4988,11 +4988,11 @@
           "Fríe las patatas cortadas. Cocina el chorizo y fríe los huevos. Sirve juntos y rompe las yemas."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 38.2,
-          "carbGrams": 70.4,
-          "fatGrams": 55.8,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. patata 360 g comestibles; huevo 100 g comestibles; chorizo 80 g comestibles; aceite de oliva virgen extra 15 g comestibles",
+          "proteinGrams": 37.4,
+          "carbGrams": 63.5,
+          "fatGrams": 54.76,
           "residualAlcoholGrams": 0
         }
       },
@@ -5005,11 +5005,11 @@
         ],
         "minutes": 40,
         "servings": 2,
-        "kcal": 409,
+        "kcal": 396,
         "macros": [
-          16.7,
-          38.6,
-          44.7
+          16.93318193969321,
+          35.68748506129301,
+          47.379332999013776
         ],
         "ingredients": [
           {
@@ -5019,7 +5019,7 @@
           },
           {
             "name": "cebolla",
-            "quantity": 0.6667,
+            "quantity": 0.667,
             "unit": "unidades"
           },
           {
@@ -5043,11 +5043,11 @@
           "Mezcla con huevo batido y cuaja la tortilla por ambos lados."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 34.2,
-          "carbGrams": 79,
-          "fatGrams": 40.6,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. patata 360 g comestibles; cebolla 100 g comestibles; huevo 200 g comestibles; aceite de oliva virgen extra 20 g comestibles",
+          "proteinGrams": 33.5,
+          "carbGrams": 70.6,
+          "fatGrams": 41.66,
           "residualAlcoholGrams": 0
         }
       },
@@ -5059,11 +5059,11 @@
         ],
         "minutes": 10,
         "servings": 2,
-        "kcal": 117,
+        "kcal": 119,
         "macros": [
-          21.57842157842158,
-          1.3986013986013988,
-          77.02297702297702
+          21.123218776194467,
+          1.173512154233026,
+          77.70326906957251
         ],
         "ingredients": [
           {
@@ -5081,11 +5081,11 @@
           "Fríe los huevos en aceite caliente hasta que cuaje la clara."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. huevo 100 g comestibles; aceite de oliva virgen extra 10 g comestibles",
           "proteinGrams": 12.6,
-          "carbGrams": 0.8,
-          "fatGrams": 20,
+          "carbGrams": 0.7,
+          "fatGrams": 20.6,
           "residualAlcoholGrams": 0
         }
       },
@@ -5097,11 +5097,11 @@
         ],
         "minutes": 25,
         "servings": 2,
-        "kcal": 183,
+        "kcal": 171,
         "macros": [
-          6.506506506506506,
-          55.65565565565565,
-          37.83783783783783
+          6.304176516942475,
+          53.585500394011035,
+          40.110323089046496
         ],
         "ingredients": [
           {
@@ -5119,11 +5119,11 @@
           "Corta la patata en bastones y fríela hasta dorada; escurre."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 6,
-          "carbGrams": 51,
-          "fatGrams": 15.4,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. patata 270 g comestibles; aceite de oliva virgen extra 15 g comestibles",
+          "proteinGrams": 5.4,
+          "carbGrams": 45.9,
+          "fatGrams": 15.27,
           "residualAlcoholGrams": 0
         }
       },
@@ -5135,11 +5135,11 @@
         ],
         "minutes": 20,
         "servings": 2,
-        "kcal": 497,
+        "kcal": 490,
         "macros": [
-          28,
-          23.9,
-          48.1
+          28.411062353301354,
+          24.65557709970405,
+          46.93336054699459
         ],
         "ingredients": [
           {
@@ -5167,11 +5167,11 @@
           "Forma dos hamburguesas y cocínalas en sartén o plancha. Sirve con pan y queso."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. carne picada de ternera 250 g comestibles; pan de hamburguesa 120 g comestibles; queso 40 g comestibles",
           "proteinGrams": 69.6,
-          "carbGrams": 59.6,
-          "fatGrams": 53.2,
+          "carbGrams": 60.4,
+          "fatGrams": 51.1,
           "residualAlcoholGrams": 0
         }
       },
@@ -5184,11 +5184,11 @@
         ],
         "minutes": 15,
         "servings": 2,
-        "kcal": 181,
+        "kcal": 183,
         "macros": [
-          27.8,
-          8.6,
-          63.6
+          27.19082719082719,
+          7.698607698607699,
+          65.1105651105651
         ],
         "ingredients": [
           {
@@ -5216,11 +5216,11 @@
           "Saltea las setas con aceite hasta que pierdan agua. Añade huevos batidos y remueve hasta cuajar."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 25.2,
-          "carbGrams": 7.8,
-          "fatGrams": 25.6,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. setas 200 g comestibles; huevo 150 g comestibles; aceite de oliva virgen extra 10 g comestibles",
+          "proteinGrams": 24.9,
+          "carbGrams": 7.05,
+          "fatGrams": 26.5,
           "residualAlcoholGrams": 0
         }
       },
@@ -5233,11 +5233,11 @@
         ],
         "minutes": 25,
         "servings": 2,
-        "kcal": 218,
+        "kcal": 220,
         "macros": [
-          26.4,
-          10.1,
-          63.5
+          26.199681601091655,
+          8.096429383670685,
+          65.70388901523765
         ],
         "ingredients": [
           {
@@ -5265,11 +5265,11 @@
           "Cocina el calabacín en dados con aceite hasta tierno. Mézclalo con huevo batido y cuaja la tortilla."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. calabacín 300 g comestibles; huevo 200 g comestibles; aceite de oliva virgen extra 10 g comestibles",
           "proteinGrams": 28.8,
-          "carbGrams": 11,
-          "fatGrams": 30.8,
+          "carbGrams": 8.9,
+          "fatGrams": 32.1,
           "residualAlcoholGrams": 0
         }
       },
@@ -5281,11 +5281,11 @@
         ],
         "minutes": 15,
         "servings": 2,
-        "kcal": 52,
+        "kcal": 49,
         "macros": [
-          13.6,
-          35.5,
-          50.9
+          14.76923076923077,
+          30.76923076923077,
+          54.46153846153846
         ],
         "ingredients": [
           {
@@ -5308,11 +5308,11 @@
           "Corta el calabacín en rodajas y dóralas en plancha con aceite."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. calabacín 300 g comestibles; aceite de oliva virgen extra 5 g comestibles",
           "proteinGrams": 3.6,
-          "carbGrams": 9.4,
-          "fatGrams": 6,
+          "carbGrams": 7.5,
+          "fatGrams": 5.9,
           "residualAlcoholGrams": 0
         }
       },
@@ -5326,9 +5326,9 @@
         "servings": 2,
         "kcal": 67,
         "macros": [
-          26.8,
-          62.5,
-          10.7
+          26.96629213483146,
+          62.92134831460674,
+          10.112359550561798
         ],
         "ingredients": [
           {
@@ -5341,11 +5341,11 @@
           "Cuece la menestra según el envase y escúrrela."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. menestra de verduras congelada 300 g comestibles",
           "proteinGrams": 9,
           "carbGrams": 21,
-          "fatGrams": 1.6,
+          "fatGrams": 1.5,
           "residualAlcoholGrams": 0
         }
       },
@@ -5359,11 +5359,11 @@
         ],
         "minutes": 20,
         "servings": 2,
-        "kcal": 198,
+        "kcal": 200,
         "macros": [
-          43.65634365634365,
-          7.692307692307692,
-          48.65134865134865
+          43.175557225144004,
+          6.561482594540446,
+          50.26296018031555
         ],
         "ingredients": [
           {
@@ -5396,11 +5396,11 @@
           "Saltea champiñones y calabacín cortado con aceite. Añade atún y huevos batidos; remueve hasta cuajar."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 43.2,
-          "carbGrams": 7.6,
-          "fatGrams": 21.4,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. huevo 150 g comestibles; atún al natural escurrido 80 g comestibles; champiñones 100 g comestibles; calabacín 100 g comestibles; aceite de oliva virgen extra 5 g comestibles",
+          "proteinGrams": 43.1,
+          "carbGrams": 6.55,
+          "fatGrams": 22.3,
           "residualAlcoholGrams": 0
         }
       },
@@ -5414,9 +5414,9 @@
         "servings": 2,
         "kcal": 172,
         "macros": [
-          80.1,
+          80.34934497816595,
           0,
-          19.9
+          19.650655021834062
         ],
         "ingredients": [
           {
@@ -5429,11 +5429,11 @@
           "Cocina pechuga de pollo en una plancha caliente hasta que esté hecho, sin aceite ni guarnición."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "300 g de carne para dos raciones.",
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. pechuga de pollo 300 g comestibles",
           "proteinGrams": 69,
           "carbGrams": 0,
-          "fatGrams": 7.6,
+          "fatGrams": 7.5,
           "residualAlcoholGrams": 0
         }
       },
@@ -5447,9 +5447,9 @@
         "servings": 2,
         "kcal": 227,
         "macros": [
-          58.3,
+          58.27814569536424,
           0,
-          41.7
+          41.72185430463576
         ],
         "ingredients": [
           {
@@ -5462,8 +5462,8 @@
           "Cocina lomo de cerdo en una plancha caliente hasta que esté hecho, sin aceite ni guarnición."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "300 g de carne para dos raciones.",
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. lomo de cerdo 300 g comestibles",
           "proteinGrams": 66,
           "carbGrams": 0,
           "fatGrams": 21,
@@ -5478,11 +5478,11 @@
         ],
         "minutes": 15,
         "servings": 2,
-        "kcal": 285,
+        "kcal": 267,
         "macros": [
-          52.6,
+          49.438202247191015,
           0,
-          47.4
+          50.561797752808985
         ],
         "ingredients": [
           {
@@ -5495,9 +5495,9 @@
           "Cocina filetes de ternera en una plancha caliente hasta que esté hecho, sin aceite ni guarnición."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "300 g de carne para dos raciones.",
-          "proteinGrams": 75,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. filetes de ternera 300 g comestibles",
+          "proteinGrams": 66,
           "carbGrams": 0,
           "fatGrams": 30,
           "residualAlcoholGrams": 0
@@ -5511,11 +5511,11 @@
         ],
         "minutes": 15,
         "servings": 2,
-        "kcal": 262,
+        "kcal": 260,
         "macros": [
-          13.1,
-          81.4,
-          5.5
+          10.982658959537572,
+          78.61271676300578,
+          10.404624277456648
         ],
         "ingredients": [
           {
@@ -5533,11 +5533,11 @@
           "Cuece los gnocchi según el envase y mézclalos con salsa de tomate caliente."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 17.2,
-          "carbGrams": 106.6,
-          "fatGrams": 3.2,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. gnocchi 300 g comestibles; salsa de tomate 150 g comestibles",
+          "proteinGrams": 14.25,
+          "carbGrams": 102,
+          "fatGrams": 6,
           "residualAlcoholGrams": 0
         }
       },
@@ -5549,11 +5549,11 @@
         ],
         "minutes": 10,
         "servings": 2,
-        "kcal": 284,
+        "kcal": 279,
         "macros": [
-          27.4,
-          43.4,
-          29.2
+          26.93409742120344,
+          44.69914040114613,
+          28.366762177650433
         ],
         "ingredients": [
           {
@@ -5576,11 +5576,11 @@
           "Coloca jamón y queso entre el pan. Tuesta si se desea caliente."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 38.8,
-          "carbGrams": 61.6,
-          "fatGrams": 18.4,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. pan de molde 120 g comestibles; jamón york 100 g comestibles; queso 40 g comestibles",
+          "proteinGrams": 37.6,
+          "carbGrams": 62.4,
+          "fatGrams": 17.6,
           "residualAlcoholGrams": 0
         }
       },
@@ -5725,11 +5725,11 @@
         ],
         "minutes": 15,
         "servings": 2,
-        "kcal": 234,
+        "kcal": 191,
         "macros": [
-          61.5,
+          59.84251968503937,
           0,
-          38.5
+          40.15748031496063
         ],
         "ingredients": [
           {
@@ -5752,11 +5752,11 @@
           "Cocina la lubina en una plancha caliente 3–4 minutos por lado, hasta que esté hecha."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 72,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. lubina 300 g comestibles; aceite de oliva virgen extra 5 g comestibles",
+          "proteinGrams": 57,
           "carbGrams": 0,
-          "fatGrams": 20,
+          "fatGrams": 17,
           "residualAlcoholGrams": 0
         }
       },
@@ -5768,11 +5768,11 @@
         ],
         "minutes": 15,
         "servings": 2,
-        "kcal": 258,
+        "kcal": 227,
         "macros": [
-          69.8,
-          2.3,
-          27.9
+          66.00660066006601,
+          5.2805280528052805,
+          28.712871287128714
         ],
         "ingredients": [
           {
@@ -5795,11 +5795,11 @@
           "Seca el pulpo cocido. Dóralo en plancha muy caliente 2–3 minutos por lado con aceite y sal."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 90,
-          "carbGrams": 3,
-          "fatGrams": 16,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. pulpo cocido 300 g comestibles; aceite de oliva virgen extra 10 g comestibles",
+          "proteinGrams": 75,
+          "carbGrams": 6,
+          "fatGrams": 14.5,
           "residualAlcoholGrams": 0
         }
       },
@@ -5811,11 +5811,11 @@
         ],
         "minutes": 20,
         "servings": 2,
-        "kcal": 160,
+        "kcal": 106,
         "macros": [
-          60,
-          17.5,
-          22.5
+          56.80473372781065,
+          16.568047337278106,
+          26.62721893491124
         ],
         "ingredients": [
           {
@@ -5833,11 +5833,11 @@
           "Limpia los mejillones. Tápalos en una olla con agua y cocina 5–7 minutos hasta que se abran; desecha los cerrados."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 48,
-          "carbGrams": 14,
-          "fatGrams": 8,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. mejillones frescos 250 g comestibles; agua 150 g comestibles",
+          "proteinGrams": 30,
+          "carbGrams": 8.75,
+          "fatGrams": 6.25,
           "residualAlcoholGrams": 0
         }
       },
@@ -5849,11 +5849,11 @@
         ],
         "minutes": 15,
         "servings": 2,
-        "kcal": 155,
+        "kcal": 161,
         "macros": [
-          62.1,
-          0,
-          37.9
+          59.81308411214953,
+          3.7383177570093458,
+          36.44859813084112
         ],
         "ingredients": [
           {
@@ -5876,10 +5876,10 @@
           "Seca la sepia y dóralo en plancha muy caliente 2–3 minutos por lado con aceite y sal."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. sepia limpia 300 g comestibles; aceite de oliva virgen extra 10 g comestibles",
           "proteinGrams": 48,
-          "carbGrams": 0,
+          "carbGrams": 3,
           "fatGrams": 13,
           "residualAlcoholGrams": 0
         }
@@ -5892,11 +5892,11 @@
         ],
         "minutes": 25,
         "servings": 2,
-        "kcal": 368,
+        "kcal": 322,
         "macros": [
-          41.04104104104104,
-          0.3003003003003003,
-          58.65865865865865
+          33.876221498371336,
+          0.3722661703117729,
+          65.75151233131689
         ],
         "ingredients": [
           {
@@ -5915,11 +5915,11 @@
           "Cúbrelo con mayonesa y gratina 2–3 minutos hasta dorar."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 75.6,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. lomos de bacalao 300 g comestibles; mayonesa 60 g comestibles",
+          "proteinGrams": 54.6,
           "carbGrams": 0.6,
-          "fatGrams": 48,
+          "fatGrams": 47.1,
           "residualAlcoholGrams": 0
         }
       },
@@ -5933,9 +5933,9 @@
         "servings": 2,
         "kcal": 318,
         "macros": [
-          37.7,
+          37.735849056603776,
           0,
-          62.3
+          62.264150943396224
         ],
         "ingredients": [
           {
@@ -5958,8 +5958,8 @@
           "Cocina el salmón en plancha caliente 3–5 minutos por lado según grosor."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. salmón 300 g comestibles; aceite de oliva virgen extra 5 g comestibles",
           "proteinGrams": 60,
           "carbGrams": 0,
           "fatGrams": 44,
@@ -5974,11 +5974,11 @@
         ],
         "minutes": 25,
         "servings": 2,
-        "kcal": 180,
+        "kcal": 167,
         "macros": [
-          60,
+          60.98654708520179,
           0,
-          40
+          39.01345291479821
         ],
         "ingredients": [
           {
@@ -6001,11 +6001,11 @@
           "Hornea la merluza con aceite y sal a 200 °C durante 12–15 minutos."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 54,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. filetes de merluza 300 g comestibles; aceite de oliva virgen extra 10 g comestibles",
+          "proteinGrams": 51,
           "carbGrams": 0,
-          "fatGrams": 16,
+          "fatGrams": 14.5,
           "residualAlcoholGrams": 0
         }
       },
@@ -6017,28 +6017,28 @@
         ],
         "minutes": 5,
         "servings": 2,
-        "kcal": 92,
+        "kcal": 78,
         "macros": [
-          4.704704704704705,
-          90.49049049049049,
-          4.804804804804805
+          3.861003861003861,
+          92.66409266409266,
+          3.4749034749034746
         ],
         "ingredients": [
           {
             "name": "fruta variada",
-            "quantity": 300,
-            "unit": "g"
+            "quantity": 2,
+            "unit": "unidades"
           }
         ],
         "steps": [
           "Lava y corta la fruta antes de servir."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 2.2,
-          "carbGrams": 42,
-          "fatGrams": 1,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. fruta variada 300 g comestibles",
+          "proteinGrams": 1.5,
+          "carbGrams": 36,
+          "fatGrams": 0.6,
           "residualAlcoholGrams": 0
         }
       },
@@ -6050,11 +6050,11 @@
         ],
         "minutes": 2,
         "servings": 2,
-        "kcal": 69,
+        "kcal": 84,
         "macros": [
-          22.1,
-          32,
-          45.9
+          23.703703703703702,
+          29.62962962962963,
+          46.666666666666664
         ],
         "ingredients": [
           {
@@ -6067,11 +6067,11 @@
           "Sirve un yogur natural por persona."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
-          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
-          "proteinGrams": 7.6,
-          "carbGrams": 11,
-          "fatGrams": 7,
+          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. yogur natural 250 g comestibles",
+          "proteinGrams": 10,
+          "carbGrams": 12.5,
+          "fatGrams": 8.75,
           "residualAlcoholGrams": 0
         }
       }

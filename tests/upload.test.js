@@ -39,7 +39,7 @@ function fixture(t) {
  writeFileSync(resolve(app,'src/app.js'),'export const ejemplo = true;\n');
  copyFileSync(fileURLToPath(new URL('../scripts/subir-github.mjs',import.meta.url)),resolve(app,'scripts/subir-github.mjs'));
  copyFileSync(fileURLToPath(new URL('../scripts/preparar-recipebox.mjs',import.meta.url)),resolve(app,'scripts/preparar-recipebox.mjs'));
- for(const name of ['recipes','shared-state','menu','shopping'])copyFileSync(fileURLToPath(new URL(`../src/${name}.js`,import.meta.url)),resolve(app,`src/${name}.js`));
+ for(const name of ['recipes','shared-state','menu','shopping','github'])copyFileSync(fileURLToPath(new URL(`../src/${name}.js`,import.meta.url)),resolve(app,`src/${name}.js`));
  const run=(...args)=>spawnSync(process.execPath,['scripts/subir-github.mjs',...args],{cwd:app,env,encoding:'utf8'});
  return {app,remote,seed,parent,shared,git,run};
 }
@@ -95,10 +95,11 @@ test('La subida detiene conflictos de JSON por defecto y --preferir-local conser
  const local=JSON.parse(f.shared);local.recipes.recipes[0].kcal=777;
  writeFileSync(resolve(f.app,'data/shared.json'),JSON.stringify(local));
  const remote=JSON.parse(f.shared);remote.menu.defaultPeople=4;
+ remote.recipes.recipes[0].kcal=888;
  f.git(f.seed,'fetch',f.remote,'main');f.git(f.seed,'reset','--hard','FETCH_HEAD');
  writeFileSync(resolve(f.seed,'data/shared.json'),JSON.stringify(remote));
  f.git(f.seed,'add','data/shared.json');f.git(f.seed,'commit','-m','Cambio de móvil');f.git(f.seed,'push',f.remote,'main');
- const result=f.run();assert.equal(result.status,1);assert.match(result.stderr,/cambios locales y remotos/);
+ const result=f.run();assert.equal(result.status,1);assert.match(result.stderr,/versiones incompatibles/);
  assert.equal(JSON.parse(readFileSync(resolve(f.app,'data/shared.json'),'utf8')).recipes.recipes[0].kcal,777);
  assert.deepEqual(JSON.parse(f.git(f.seed,'--git-dir',f.remote,'show','main:data/shared.json')),remote);
  assert.equal(f.git(f.app,'rev-parse','HEAD'),before);
@@ -110,6 +111,35 @@ test('La subida detiene conflictos de JSON por defecto y --preferir-local conser
  assert.equal(published.menu.defaultPeople,2);
  assert.equal(JSON.parse(readFileSync(resolve(f.app,'data/shared.json'),'utf8')).menu.defaultPeople,2);
  assert.equal(f.git(f.app,'merge-base','--is-ancestor',before,'HEAD'),'');
+});
+
+test('La subida normal combina recetas locales con cambios remotos de menú y --comprobar conserva el archivo',t=>{
+ const f=fixture(t);
+ assert.equal(f.run().status,0);
+ f.git(f.app,'config','core.autocrlf','true');
+ const before=f.git(f.app,'rev-parse','HEAD');
+ const local=JSON.parse(f.shared);
+ local.recipes.recipes[0].kcal=650;
+ const localText=JSON.stringify(local);
+ writeFileSync(resolve(f.app,'data/shared.json'),localText);
+ f.git(f.seed,'fetch',f.remote,'main');
+ f.git(f.seed,'reset','--hard','FETCH_HEAD');
+ const remote=JSON.parse(f.shared);
+ remote.menu.defaultPeople=5;
+ writeFileSync(resolve(f.seed,'data/shared.json'),JSON.stringify(remote));
+ f.git(f.seed,'add','data/shared.json');
+ f.git(f.seed,'commit','-m','Menú editado en móvil');
+ f.git(f.seed,'push',f.remote,'main');
+ const check=f.run('--comprobar');
+ assert.equal(check.status,0,check.stderr);
+ assert.equal(readFileSync(resolve(f.app,'data/shared.json'),'utf8'),localText);
+ assert.equal(f.git(f.app,'rev-parse','HEAD'),before);
+ const result=f.run();
+ assert.equal(result.status,0,result.stderr);
+ const published=JSON.parse(f.git(f.seed,'--git-dir',f.remote,'show','main:data/shared.json'));
+ assert.equal(published.recipes.recipes[0].kcal,650);
+ assert.equal(published.menu.defaultPeople,5);
+ assert.deepEqual(JSON.parse(readFileSync(resolve(f.app,'data/shared.json'),'utf8')),published);
 });
 
 test('La opción de categorías es explícita y una subida normal conserva las recetas editadas',t=>{
