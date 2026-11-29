@@ -10,7 +10,7 @@ Para añadir o editar recetas directamente en el archivo compartido, sigue el [t
 
 Fase 5 validada y aprobada al solicitar la siguiente fase. Lectura/escritura real en GitHub, intercambio entre navegadores, conflictos y recuperación ante errores comprobados con el usuario; el plugin confirma el código y los datos publicados.
 
-Fase 6 aprobada. Fase 7 en curso: despliegue de Pages preparado, pendiente de confirmar subida, publicación HTTPS y pruebas en los dos Android. Sigue [docs/PUBLICAR.md](docs/PUBLICAR.md) para publicar, conectar e instalar. Consulta [docs/PWA.md](docs/PWA.md) para actualizaciones, caché y pruebas realizadas.
+Fase 6 aprobada. Fase 7 en curso: código subido y apertura de **https://vicrg33.github.io/comidApp/** confirmada por el usuario; pruebas en los dos Android pendientes. Sigue [docs/PUBLICAR.md](docs/PUBLICAR.md) para conectar e instalar. Consulta [docs/PWA.md](docs/PWA.md) para actualizaciones, caché y pruebas realizadas.
 
 Los datos siguen en `data/shared.json`, dentro de **vicrg33/comidApp**, con una escritura conjunta y SHA esperado. El PAT se introduce exclusivamente desde Ajustes. El service worker no almacena JSON ni peticiones de GitHub.
 

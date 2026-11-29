@@ -2,7 +2,7 @@
 
 ## Estado
 
-La fase 6 está aprobada. La fase 7 está en curso, con el despliegue preparado y pendiente de confirmar publicación e instalación en los dos Android. Sigue [PUBLICAR.md](PUBLICAR.md) para activar Pages y subir el código. URL prevista: **https://vicrg33.github.io/comidApp/**; todavía no se afirma que esté publicada.
+La fase 6 está aprobada. El usuario confirma la subida y apertura de **https://vicrg33.github.io/comidApp/**; el plugin verifica el manifiesto, worker y workflow en GitHub. La fase 7 está en curso, pendiente de validar instalación y funcionamiento en los dos Android. Sigue [PUBLICAR.md](PUBLICAR.md) para conectar e instalar.
 
 La aplicación mantiene el diseño claro, las tres pestañas y el mismo modelo de sincronización de GitHub. No se han añadido dependencias de producción.
 
@@ -28,7 +28,7 @@ Al abrir o volver a la aplicación, el navegador puede detectar una nueva versi�
 - La activación desde otra pestaña no fuerza la recarga de un formulario que estés usando.
 - Si no elegiste recordar el token, una recarga puede pedirlo de nuevo. Se introduce exclusivamente desde Ajustes.
 
-El frontend se solicita a la red. Al publicar una nueva versión de código, actualiza también `VERSION` en `sw.js` para que se pueda ofrecer el aviso de actualización. Actualmente es `v2`. Los cambios exclusivos de recetas o menús en `data/shared.json` no necesitan cambiar esta versión ni volver a desplegar Pages.
+El frontend se solicita a la red. Al publicar una nueva versión de código, actualiza también `VERSION` en `sw.js` para que se pueda ofrecer el aviso de actualización. La actualización que muestra las notas en el menú prepara `v3` (pendiente de subir). Los cambios exclusivos de recetas o menús en `data/shared.json` no necesitan cambiar esta versión ni volver a desplegar Pages.
 
 ## Qué se almacena en caché
 

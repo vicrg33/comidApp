@@ -2,7 +2,7 @@
 
 ## Estado
 
-La fase 6 está aprobada. La fase 7 prepara la publicación de la PWA; todavía hay que confirmar el despliegue remoto y las pruebas físicas. La dirección prevista es **https://vicrg33.github.io/comidApp/**. No confundir una dirección prevista con una publicación ya comprobada.
+La fase 6 está aprobada. El usuario confirma la subida y apertura de **https://vicrg33.github.io/comidApp/**. El plugin verifica el workflow, manifiesto y worker publicados en main; el código corresponde al commit `bde28ed`. La fase 7 sigue pendiente de pruebas físicas en ambos Android. La herramienta web del agente no ha podido inspeccionar directamente el sitio HTTPS.
 
 ## Primera publicación
 

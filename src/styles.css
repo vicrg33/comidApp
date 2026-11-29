@@ -189,6 +189,7 @@ dialog::backdrop { background: #24341c66; }
 .servings { white-space: nowrap; }
 .recipe-form { margin-top: 20px; }
 .book-grid { margin-top: 20px; }
+.meal-note { margin: 8px 0 0; font-size: .8rem; line-height: 1.5; white-space: pre-wrap; overflow-wrap: anywhere; }
 .meal-options { font-size: .65rem; display: block; }
 .dish small { font-size: .65rem; color: var(--muted); }
 .selector-item > label:first-child { display: flex; align-items: center; gap: 8px; flex: 1; min-width: 0; }

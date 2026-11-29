@@ -262,3 +262,15 @@ Preparados `.github/workflows/pages.yml`, `scripts/build-pages.mjs` y `docs/PUBL
 Pruebas nuevas: empaquetado real con recursos enlazados e iconos, ausencia de datos/secretos y residuos anteriores, rechazo de datos introducidos accidentalmente en src. La prueba de subida verifica que el workflow llega al remoto temporal y se conserva el JSON.
 
 El plugin confirma acceso de lectura al repositorio; las escrituras siguen documentadas con 403 y no se repiten sin cambios de acceso. El control nativo de Chrome falla dos veces con «failed to activate captured window» tras refrescar el inventario, por lo que no se configura Pages desde la interfaz. Se pide al usuario seleccionar GitHub Actions en Settings → Pages y ejecutar la subida desde su PowerShell habitual. No se modifica ninguna credencial ni se usa force. Estado: publicación remota e instalación física pendientes; no se da por cerrada la fase 7.
+
+### Confirmación de publicación
+
+El usuario confirma «Si aparece, y la web abre desde ese enlace». Git local muestra `bde28ed` (Actualizar comidApp y preparar publicación PWA), con árbol limpio antes de esta actualización documental. El plugin verifica en main el workflow Pages, el manifiesto y el worker v2. Apertura de https://vicrg33.github.io/comidApp/ acreditada por el usuario; el acceso directo desde la herramienta web devuelve Internal Error, por lo que no se afirma inspección propia de la página HTTPS ni de la ejecución de Actions.
+
+Se pide comprobar la primera conexión en Android usando los datos ya compartidos en GitHub, instalación y apertura desde el icono. Pendientes respuesta, segundo dispositivo, sincronización entre móviles y actualización en el sitio definitivo. La fase 7 continúa abierta.
+
+### Primer Android y notas visibles
+
+El usuario responde «Si funciona» a la comprobación de conexión, importación, instalación y apertura en el primer Android. Indica que de momento no dispone del segundo móvil. Su validación queda pendiente hasta que esté disponible, sin bloquear los cambios solicitados en la web. La fase 7 no se declara completamente validada en ambos dispositivos.
+
+Solicita mostrar las notas de cada comida directamente en el menú con «Nota: [texto]», y Opciones debajo. Se sustituye el indicador «Nota · Opciones» por el texto completo, escapado como contenido y respetando saltos de línea y palabras largas; Opciones conserva la edición. Se prepara worker v3 para ofrecer la actualización sin reinstalar ni borrar datos. Cambio local, pendiente de subida y revisión en el móvil. Comprobación de sintaxis, 58 pruebas y build satisfactorios.

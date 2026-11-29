@@ -2,11 +2,13 @@
 
 ## Punto actual
 
-**Fase 6 aprobada; fase 7 en curso, publicación pendiente de la terminal del usuario.** El usuario autoriza: «Si, subelo porque hasta que no esté subida no puedo comprobar el PWA con el movil». La subida y Pages están autorizados; no pedir de nuevo esa aprobación.
+**Fase 6 aprobada; fase 7 en curso, primer Android confirmado; segundo móvil no disponible.** El usuario confirma «Si funciona» a conexión/importación/instalación/apertura en el primer Android. No tiene el segundo de momento y pide continuar con cambios de la web. No bloquear esos cambios por la prueba pendiente. La subida y Pages están autorizados; no pedir de nuevo esa aprobación.
+
+Cambio actual solicitado: notas completas visibles en cada comida como «Nota: [texto]», con Opciones debajo. Implementado en `src/menu-ui.js`, estilos de saltos de línea y palabras largas en `src/styles.css`; worker v3 preparado y prueba de limpieza de caché actualizada. Falta subir y validar en el móvil la nueva versión. No se necesita reinstalar: publicar, abrir o volver a la app y pulsar Actualizar aplicación cuando aparezca. Se conservan datos y conexión según consentimiento de recordar token.
 
 Proyecto: `D:\comidApp\nuestro_menu`. Repositorio público único: `vicrg33/comidApp`, rama `main`, remoto HTTPS configurado. La fase 5 quedó validada por el usuario: lectura/escritura reales, segundo navegador, cambio recibido sin conflicto, conflicto deliberado y elección de versión, token inválido conservando la conexión previa y recuperación Offline → No throttling. Código final de fase 5 subido, commit `6b28690`; el plugin verifica `GitHubError.name`. Datos compartidos en `data/shared.json`, cuyo historial y contenido deben conservarse.
 
-Los cambios de fases 6–7 aún están sin subir al preparar esta actualización. También se conserva el tutorial `docs/EDITAR_RECETAS_JSON.md` y su enlace en README, solicitados antes de iniciar la fase 6. No borrar ese trabajo ni incluir tokens en archivos, comandos, capturas, URLs o chat.
+El usuario confirma «Si aparece, y la web abre desde ese enlace». Git local muestra el commit `bde28ed` y árbol limpio antes de este registro. El plugin verifica realmente en main `.github/workflows/pages.yml`, `manifest.webmanifest` y `sw.js` v2. También está incluido el tutorial `docs/EDITAR_RECETAS_JSON.md`. No borrar ese trabajo ni incluir tokens en archivos, comandos, capturas, URLs o chat. Esta actualización documental queda local hasta una próxima subida.
 
 ## Publicación preparada y petición pendiente
 
@@ -24,7 +26,9 @@ git pull --ff-only origin main
 if ($LASTEXITCODE -eq 0) { node scripts/subir-github.mjs }
 ```
 
-Esperar el resultado de esa petición, sin repetir autorización ni forzar la rama. Tras «Código subido», verificar con el plugin el workflow y los recursos y comprobar despliegue en Actions/HTTPS. La URL prevista es https://vicrg33.github.io/comidApp/; todavía no se afirma que esté disponible. Después guiar la primera conexión/importación e instalación en ambos Android y validar sincronización/actualización. Fase 7 sigue sin cerrar.
+La petición de subida ya está resuelta: el usuario confirma Código subido y apertura en https://vicrg33.github.io/comidApp/. El plugin confirma los archivos indicados arriba. La herramienta web no puede acceder directamente a esa URL (Internal Error); no se ha inspeccionado la ejecución de Actions ni el comportamiento HTTPS con navegador del agente. No interpretar esa limitación como fallo del sitio, cuya apertura confirma el usuario.
+
+Petición del primer Android resuelta favorablemente por el usuario. El segundo móvil no está disponible. Continuar con la actualización de notas solicitada y su publicación; cuando haya segundo móvil, comprobar instalación y sincronización entre ambos. Falta además validar actualización en el sitio definitivo. Fase 7 sigue sin cerrar por esas pruebas físicas.
 
 ## Acuerdos vigentes
 
