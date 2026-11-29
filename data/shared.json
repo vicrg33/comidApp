@@ -4,83 +4,133 @@
     "schemaVersion": 1,
     "recipes": [
       {
-        "id": "5315f576-151d-434e-b776-814d5c13b805",
-        "name": "habas",
-        "minutes": 200,
-        "servings": 4,
-        "kcal": 200,
-        "macros": [
-          80,
-          10,
-          10
-        ],
+        "id": "recipebox-20261129-f49178ce8931",
+        "name": "Alubias con setas",
         "categories": [
-          "Carnes"
+          "Primero"
+        ],
+        "minutes": 30,
+        "servings": 2,
+        "kcal": 335,
+        "macros": [
+          22.6,
+          46.4,
+          31
         ],
         "ingredients": [
           {
-            "name": "chiken",
+            "name": "alubias cocidas escurridas",
             "quantity": 400,
-            "unit": "g"
-          }
-        ],
-        "steps": [
-          "frie"
-        ]
-      },
-      {
-        "id": "ejemplo-inicial-v1-lentejas",
-        "name": "Lentejas con verduras",
-        "categories": [
-          "Legumbres",
-          "Verduras"
-        ],
-        "minutes": 50,
-        "servings": 4,
-        "kcal": 430,
-        "macros": [
-          24,
-          56,
-          20
-        ],
-        "ingredients": [
-          {
-            "name": "lentejas",
-            "quantity": 400,
-            "unit": "g"
-          },
-          {
-            "name": "zanahoria",
-            "quantity": 200,
             "unit": "g"
           },
           {
             "name": "cebolla",
-            "quantity": 150,
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "diente de ajo",
+            "quantity": 2,
+            "unit": "unidades"
+          },
+          {
+            "name": "setas",
+            "quantity": 250,
             "unit": "g"
           },
           {
-            "name": "pimiento rojo",
-            "quantity": 150,
-            "unit": "g"
+            "name": "pimentón",
+            "quantity": null,
+            "unit": "al gusto"
           },
           {
-            "name": "tomate triturado",
-            "quantity": 200,
-            "unit": "g"
+            "name": "pimienta",
+            "quantity": null,
+            "unit": "al gusto"
           },
           {
-            "name": "aceite de oliva",
+            "name": "cayena (opcional)",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
             "quantity": 20,
-            "unit": "ml"
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Hacemos un sofrito con la cebolla picada en una cama de AOVE. Cuando este dorada añadimos el ajo y las setas. Cuando esté hecho añadimos las especias y sofreimos unos segundos. Después, añadimos las alubias con el caldo del bote, añadimos agua (opcional, al gusto) y cuando se caliente y empiece a hervir (unos 5 minutos), apagamos, dejamos reposar un rato y listo"
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
+          "assumptions": "Bote: 400 g escurridos; cebolla 150 g; ajo 3 g/diente; setas 250 g y AOVE 20 g asumidos.",
+          "proteinGrams": 37.534,
+          "carbGrams": 77.18,
+          "fatGrams": 22.93,
+          "residualAlcoholGrams": 0
+        },
+        "importSource": {
+          "file": "export_myrecipebox_csv_2026-11-29.csv",
+          "originalServings": "2 raciones",
+          "originalMinutes": "30",
+          "originalIngredients": "- 1 bote de alubias (blancas o pintas)\n- 1 cebolla\n- 2 dientes de ajo\n- Setas\n- Pimentón\n- Pimienta\n- Cayena (opcional)\n- AOVE",
+          "notes": "",
+          "source": ""
+        }
+      },
+      {
+        "id": "recipebox-20261129-83adbc7d221a",
+        "name": "Alubias verdes en salsa",
+        "categories": [
+          "Primero"
+        ],
+        "minutes": 20,
+        "servings": 2,
+        "kcal": 470,
+        "macros": [
+          10,
+          52.3,
+          37.7
+        ],
+        "ingredients": [
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 20,
+            "unit": "g"
           },
           {
-            "name": "agua",
-            "quantity": 1200,
-            "unit": "ml"
+            "name": "diente de ajo",
+            "quantity": 2,
+            "unit": "unidades"
           },
           {
-            "name": "sal",
+            "name": "cebolla",
+            "quantity": 0.5,
+            "unit": "unidades"
+          },
+          {
+            "name": "judías verdes",
+            "quantity": 250,
+            "unit": "g"
+          },
+          {
+            "name": "hueso de jamón o panceta (estimado como panceta)",
+            "quantity": 40,
+            "unit": "g"
+          },
+          {
+            "name": "patata",
+            "quantity": 3,
+            "unit": "unidades"
+          },
+          {
+            "name": "zanahoria",
+            "quantity": 2,
+            "unit": "unidades"
+          },
+          {
+            "name": "pimienta",
             "quantity": null,
             "unit": "al gusto"
           },
@@ -88,328 +138,599 @@
             "name": "pimentón",
             "quantity": null,
             "unit": "al gusto"
-          }
-        ],
-        "steps": [
-          "Lavar las lentejas y cortar las verduras en trozos pequeños.",
-          "Calentar el aceite en una olla y rehogar cebolla, zanahoria y pimiento.",
-          "Añadir tomate y pimentón; remover unos minutos.",
-          "Incorporar lentejas y agua. Cocer a fuego suave hasta que estén tiernas, añadiendo agua si hace falta.",
-          "Ajustar de sal y repartir en cuatro raciones."
-        ],
-        "isExample": true
-      },
-      {
-        "id": "ejemplo-inicial-v1-pollo",
-        "name": "Pollo al curry con arroz",
-        "categories": [
-          "Carnes",
-          "Arroces"
-        ],
-        "minutes": 30,
-        "servings": 2,
-        "kcal": 590,
-        "macros": [
-          32,
-          43,
-          25
-        ],
-        "ingredients": [
-          {
-            "name": "pechuga de pollo",
-            "quantity": 300,
-            "unit": "g"
           },
           {
-            "name": "arroz",
-            "quantity": 150,
-            "unit": "g"
-          },
-          {
-            "name": "leche de coco",
-            "quantity": 150,
-            "unit": "ml"
-          },
-          {
-            "name": "cebolla",
-            "quantity": 100,
-            "unit": "g"
-          },
-          {
-            "name": "aceite de oliva",
-            "quantity": 10,
-            "unit": "ml"
-          },
-          {
-            "name": "curry",
-            "quantity": 5,
-            "unit": "g"
-          },
-          {
-            "name": "sal",
+            "name": "cayena",
             "quantity": null,
             "unit": "al gusto"
           }
         ],
         "steps": [
-          "Cocer el arroz en agua siguiendo las indicaciones del envase y escurrir.",
-          "Cortar el pollo en dados y picar la cebolla.",
-          "Rehogar la cebolla con aceite, añadir el pollo y dorar.",
-          "Agregar curry y leche de coco; cocinar hasta que el pollo esté completamente hecho.",
-          "Servir con el arroz y repartir en dos raciones."
+          "Se sofrie el ajo con la cebolla en la cazuela bien picados. Se lavan, quitan las puntas y cortan en cachos las alubias verdes y se echan a rehogar con el ajo y la cebolla. Se cachelan las patatas y tambien a rehogar. Lo mismo con las zanahorias, que también estarán en cachitos. Cuando se haya rehogado un poco, echamos un poco de sal, pimentón, pimienta, una cayena y el hueso de jamon, llenamos de agua hasta que cubra y a cocer en la olla express unos 15 minutos. Al abrir la olla se tira el hueso."
         ],
-        "isExample": true
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
+          "assumptions": "Patata 180 g/unidad; zanahoria 80 g/unidad; AOVE 20 g. Se estima panceta 40 g como alternativa al hueso retirado: con hueso solo, la energía real puede ser menor.",
+          "proteinGrams": 23.549000000000003,
+          "carbGrams": 123.17999999999999,
+          "fatGrams": 39.465,
+          "residualAlcoholGrams": 0
+        },
+        "importSource": {
+          "file": "export_myrecipebox_csv_2026-11-29.csv",
+          "originalServings": "2 raciones",
+          "originalMinutes": "20",
+          "originalIngredients": "-AOVE\n-2 ajo\n-0,5 cebolla\n-250g alubias verdes\n-Hueso de jamón/tocino/panceta\n-3 patatas\n-2 zanahorias \n-Pimienta\n-Pimentón \n-Cayena",
+          "notes": "",
+          "source": ""
+        }
       },
       {
-        "id": "ejemplo-inicial-v1-crema",
-        "name": "Crema de calabacín y patata",
+        "id": "recipebox-20261129-f7202aa69c65",
+        "name": "Arroz con tofu",
         "categories": [
-          "Verduras",
-          "Sopas y cremas"
+          "Primero",
+          "Segundo"
         ],
-        "minutes": 35,
+        "minutes": 90,
         "servings": 4,
-        "kcal": 220,
+        "kcal": 465,
         "macros": [
-          12,
-          53,
-          35
+          17.6,
+          59.9,
+          22.5
         ],
         "ingredients": [
           {
-            "name": "calabacín",
-            "quantity": 800,
-            "unit": "g"
-          },
-          {
-            "name": "patata",
-            "quantity": 400,
-            "unit": "g"
-          },
-          {
-            "name": "cebolla",
-            "quantity": 150,
-            "unit": "g"
-          },
-          {
-            "name": "aceite de oliva",
-            "quantity": 30,
-            "unit": "ml"
-          },
-          {
-            "name": "agua",
-            "quantity": 700,
-            "unit": "ml"
-          },
-          {
-            "name": "sal",
-            "quantity": null,
-            "unit": "al gusto"
-          },
-          {
-            "name": "pimienta",
-            "quantity": null,
-            "unit": "al gusto"
-          }
-        ],
-        "steps": [
-          "Lavar el calabacín, pelar la patata y trocear junto con la cebolla.",
-          "Rehogar la cebolla en el aceite y añadir el resto de verduras.",
-          "Cubrir con el agua y cocer hasta que la patata esté tierna.",
-          "Triturar, ajustar de sal y pimienta y añadir agua si se desea más ligera."
-        ],
-        "isExample": true
-      },
-      {
-        "id": "ejemplo-inicial-v1-pasta",
-        "name": "Pasta con tomate y atún",
-        "categories": [
-          "Pastas",
-          "Pescados"
-        ],
-        "minutes": 25,
-        "servings": 2,
-        "kcal": 560,
-        "macros": [
-          27,
-          54,
-          19
-        ],
-        "ingredients": [
-          {
-            "name": "pasta",
-            "quantity": 180,
-            "unit": "g"
-          },
-          {
-            "name": "atún al natural escurrido",
-            "quantity": 160,
-            "unit": "g"
-          },
-          {
-            "name": "tomate triturado",
-            "quantity": 300,
-            "unit": "g"
-          },
-          {
-            "name": "cebolla",
-            "quantity": 100,
-            "unit": "g"
-          },
-          {
-            "name": "aceite de oliva",
-            "quantity": 15,
-            "unit": "ml"
-          },
-          {
-            "name": "orégano",
-            "quantity": null,
-            "unit": "al gusto"
-          },
-          {
-            "name": "sal",
-            "quantity": null,
-            "unit": "al gusto"
-          }
-        ],
-        "steps": [
-          "Picar la cebolla y rehogarla en el aceite.",
-          "Añadir el tomate y cocinar a fuego suave durante unos 15 minutos.",
-          "Cocer la pasta según el envase y reservar un poco del agua de cocción.",
-          "Mezclar la salsa con el atún escurrido y el orégano.",
-          "Incorporar la pasta y, si hace falta, un poco del agua reservada."
-        ],
-        "isExample": true
-      },
-      {
-        "id": "ejemplo-inicial-v1-salmon",
-        "name": "Salmón al horno con patata",
-        "categories": [
-          "Pescados",
-          "Verduras"
-        ],
-        "minutes": 45,
-        "servings": 2,
-        "kcal": 610,
-        "macros": [
-          30,
-          28,
-          42
-        ],
-        "ingredients": [
-          {
-            "name": "salmón",
-            "quantity": 350,
-            "unit": "g"
-          },
-          {
-            "name": "patata",
-            "quantity": 400,
-            "unit": "g"
-          },
-          {
-            "name": "calabacín",
-            "quantity": 300,
-            "unit": "g"
-          },
-          {
-            "name": "aceite de oliva",
-            "quantity": 15,
-            "unit": "ml"
-          },
-          {
-            "name": "limón",
+            "name": "pimiento verde",
             "quantity": 1,
             "unit": "unidades"
           },
           {
-            "name": "sal",
+            "name": "pimiento rojo",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "pimiento amarillo",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "cebolla",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "tofu",
+            "quantity": 400,
+            "unit": "g"
+          },
+          {
+            "name": "arroz seco",
+            "quantity": 300,
+            "unit": "g"
+          },
+          {
+            "name": "salsa de soja",
+            "quantity": 40,
+            "unit": "ml"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 15,
+            "unit": "g"
+          },
+          {
+            "name": "agua",
             "quantity": null,
             "unit": "al gusto"
           },
           {
-            "name": "pimienta",
+            "name": "vinagre",
             "quantity": null,
             "unit": "al gusto"
           }
         ],
         "steps": [
-          "Precalentar el horno a 200 °C y cortar patata y calabacín en rodajas finas.",
-          "Colocar las verduras en una fuente con el aceite, sal y pimienta. Hornear unos 25 minutos.",
-          "Añadir el salmón y zumo de limón.",
-          "Hornear hasta que el pescado esté hecho y las patatas tiernas; el tiempo depende del grosor."
+          "Pones a marinar el tofu en cubitos en la salsa de soja (rebajada con agua y vinagre) mínimo 1 hora",
+          "Salteas el pimiento con la cebolla, cuando estén medio hechos echamos el tofu a saltear.",
+          "Paralelamente cocemos el arroz, mezclamos todo y a comer"
         ],
-        "isExample": true
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
+          "assumptions": "Faltan raciones/tiempo: 4 raciones y 90 min incluyendo 1 h de marinado. Pimientos 150 g cada uno, tofu 2 packs de 200 g, arroz seco 300 g, soja 40 ml. AOVE 15 g añadido por el salteado; agua/vinagre de marinado al gusto.",
+          "proteinGrams": 82.35000000000001,
+          "carbGrams": 279.5,
+          "fatGrams": 46.64,
+          "residualAlcoholGrams": 0
+        },
+        "importSource": {
+          "file": "export_myrecipebox_csv_2026-11-29.csv",
+          "originalServings": "",
+          "originalMinutes": "",
+          "originalIngredients": "- Un pimiento verde, uno rojo y uno amarillo\n- Una cebolla\n- Dos packs de tofu\n- Arroz\n- Salsa de soja",
+          "notes": "",
+          "source": ""
+        }
       },
       {
-        "id": "ejemplo-inicial-v1-tortilla",
-        "name": "Tortilla de espinacas",
+        "id": "recipebox-20261129-508b25d6673a",
+        "name": "Arroz meloso de verduras",
         "categories": [
-          "Huevos",
-          "Verduras"
+          "Primero",
+          "Segundo"
         ],
-        "minutes": 20,
+        "minutes": 25,
         "servings": 2,
-        "kcal": 290,
+        "kcal": 450,
         "macros": [
-          30,
-          10,
-          60
+          11,
+          69.9,
+          19.1
         ],
         "ingredients": [
           {
-            "name": "huevo",
-            "quantity": 4,
+            "name": "arroz seco",
+            "quantity": 160,
+            "unit": "g"
+          },
+          {
+            "name": "caldo de verduras",
+            "quantity": 400,
+            "unit": "ml"
+          },
+          {
+            "name": "cebolla",
+            "quantity": 0.5,
             "unit": "unidades"
           },
           {
-            "name": "espinacas",
-            "quantity": 250,
+            "name": "pimiento rojo o verde",
+            "quantity": 0.5,
+            "unit": "unidades"
+          },
+          {
+            "name": "zanahoria",
+            "quantity": 60,
+            "unit": "g"
+          },
+          {
+            "name": "calabacín",
+            "quantity": 200,
+            "unit": "g"
+          },
+          {
+            "name": "espárragos trigueros",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "name": "champiñones",
+            "quantity": 150,
+            "unit": "g"
+          },
+          {
+            "name": "tomate triturado",
+            "quantity": 45,
+            "unit": "g"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 15,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Saltear en una olla la cebolla y el pimiento en cuadraditos con un poco de aceite. Echas el tomate y dejas que reduzca el agua. Echas la zanahoria, el calabacín, y el arroz. Añadimos las especias, y cuando el arroz tiene ya unas vueltas, añadimos el caldo. Antes de cerrar la olla, cuando está caliente ya el caldo, echamos los trigueros congelados y los champiñones cortados en 4. Cerramos la olla, y una vez suba la válvula 6 minutos. Cuando pasen, enfrias la olla bajo el agua, y la abres"
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
+          "assumptions": "Medida de arroz: 160 g secos. Caldo 400 ml; media cebolla 75 g; medio pimiento 75 g; zanahoria pequeña 60 g; calabacín pequeño 200 g; espárragos 100 g; champiñones 150 g; tomate 3 cucharadas de 15 g. AOVE 15 g del sofrito añadido.",
+          "proteinGrams": 24.864999999999995,
+          "carbGrams": 157.42499999999998,
+          "fatGrams": 19.080000000000002,
+          "residualAlcoholGrams": 0
+        },
+        "importSource": {
+          "file": "export_myrecipebox_csv_2026-11-29.csv",
+          "originalServings": "2 raciones",
+          "originalMinutes": "25",
+          "originalIngredients": "- Una medida de arroz\n- Dos medidas y media de caldo de verduras\n- Media cebolla morada\n- Medio pimiento rojo o verde\n- Una zanahoria pequeña \n- Un calabacín pequeño \n- Trigueros (Cortarlos por la mitad cortando el troncho, y congelarlos antes de hacer la receta) \n- Champiñones \n- Tres cucharadas de tomate natural triturado",
+          "notes": "",
+          "source": ""
+        }
+      },
+      {
+        "id": "recipebox-20261129-e5dc3d135689",
+        "name": "Bizcocho de cacao",
+        "categories": [
+          "Postre"
+        ],
+        "minutes": 55,
+        "servings": 6,
+        "kcal": 345,
+        "macros": [
+          9.9,
+          53,
+          37.1
+        ],
+        "ingredients": [
+          {
+            "name": "yogur natural",
+            "quantity": 125,
+            "unit": "g"
+          },
+          {
+            "name": "aceite de girasol",
+            "quantity": 57.5,
+            "unit": "g"
+          },
+          {
+            "name": "azúcar",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "name": "harina de trigo",
+            "quantity": 225,
+            "unit": "g"
+          },
+          {
+            "name": "huevo",
+            "quantity": 3,
+            "unit": "unidades"
+          },
+          {
+            "name": "levadura química",
+            "quantity": 16,
+            "unit": "g"
+          },
+          {
+            "name": "cacao puro o colacao (estimado como cacao puro)",
+            "quantity": 25,
+            "unit": "g"
+          },
+          {
+            "name": "limón (opcional)",
+            "quantity": null,
+            "unit": "al gusto"
+          }
+        ],
+        "steps": [
+          "Se bate bien todo, se echa a un molde y se mete al horno. El horno deberá eatar precalentado a 180°. Se deja en el horno 45 minutos, se apaga el horno y se comprueba con un cuchillo si está hecho: se pincha y si sale limpio, está hecho y se saca, sino, dejarlo un rato en el horno (aunque esté apagado, aún conserva calor y se termina de hacer). Si quieres que quede extra crujiente espolvorear azúcar por encima al meterlo al horno."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
+          "assumptions": "Yogur/vaso de 125 ml: yogur 125 g; aceite medio vaso 57.5 g; azúcar un vaso 100 g; harina tres vasos 225 g sin compactar; cacao puro 25 g. Levadura 16 g sin aporte significativo; limón opcional excluido.",
+          "proteinGrams": 51.4,
+          "carbGrams": 275.3,
+          "fatGrams": 85.525,
+          "residualAlcoholGrams": 0
+        },
+        "importSource": {
+          "file": "export_myrecipebox_csv_2026-11-29.csv",
+          "originalServings": "6 raciones",
+          "originalMinutes": "55",
+          "originalIngredients": "-1 yogur (que será nuestra medida) \n-1/2 medida de aceite de girasol o un aceite suave\n-1 medida de azúcar \n-3 medidas de harina (sin aplastar) \n-3 huevos\n-1 sobre de levadura o 2 de gasificante\n-Cacao puro o colacao al gusto\n-Un chorrito de limón (opcional) ",
+          "notes": "",
+          "source": ""
+        }
+      },
+      {
+        "id": "recipebox-20261129-09bbcc1349d8",
+        "name": "Carne guisada",
+        "categories": [
+          "Segundo"
+        ],
+        "minutes": 40,
+        "servings": 2,
+        "kcal": 1290,
+        "macros": [
+          31.3,
+          6.7,
+          62
+        ],
+        "ingredients": [
+          {
+            "name": "champiñones",
+            "quantity": 125,
+            "unit": "g"
+          },
+          {
+            "name": "aguja de cerdo",
+            "quantity": 1000,
             "unit": "g"
           },
           {
             "name": "cebolla",
-            "quantity": 80,
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "zanahoria",
+            "quantity": 2,
+            "unit": "unidades"
+          },
+          {
+            "name": "diente de ajo",
+            "quantity": 4,
+            "unit": "unidades"
+          },
+          {
+            "name": "caldo de pollo",
+            "quantity": 250,
+            "unit": "ml"
+          },
+          {
+            "name": "cerveza negra",
+            "quantity": 330,
+            "unit": "ml"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 15,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Rehogamos la carne cortada en tacos de bocao, y luego la cocemos con caldo de pollo en la olla exprés 5-10 minutillos, para que quede bien blanda al final del proceso de receta. Retiramos el caldo de pollo.",
+          "Hacemos un sofrito con la carne, el ajo (picado), la zanahoria (en medias rodajas), y después incorporamos la cebolla (picada) y al final, una vez las otras verduras están un poco pegadas, los champis (en rodajas). Es importante que las verduras se cocinen bastante bien, incluso que se quemen un poco porque eso va hacer que al añadirle la cerveza y despegarlo del fondo de nuestra olla le dé bastante sabor.",
+          "Incorporamos la Guinness y dejamos reducir hasta que se evapore el alcohol mientras removemos bien para que se despegue el jugo del fondo de la olla. Le añadimos caldo de pollo hasta que cubra toda y dejamos reducir todo. Ya estaría rico rico"
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
+          "assumptions": "Se respetan 1 kg de cerdo y 2 raciones aunque resulten abundantes. Media bandeja de champiñones 125 g; cerveza 330 ml; caldo retenido 250 ml; AOVE 15 g del sofrito añadido. Alcohol retenido aproximado de cerveza: 0.8 g/100 g.",
+          "proteinGrams": 200.508,
+          "carbGrams": 42.71,
+          "fatGrams": 176.655,
+          "residualAlcoholGrams": 2.64
+        },
+        "importSource": {
+          "file": "export_myrecipebox_csv_2026-11-29.csv",
+          "originalServings": "2 raciones",
+          "originalMinutes": "40",
+          "originalIngredients": "- Media bandeja de champis\n- 1 kg de aguja de cerdo u otra carne magra \n- 1 cebolla\n- 2 zanahorias\n- 4 dientes de ajo\n- Caldo de pollo\n- 1 cerveza Guinness",
+          "notes": "",
+          "source": ""
+        }
+      },
+      {
+        "id": "recipebox-20261129-1488af356f1b",
+        "name": "Champiñones en salsa",
+        "categories": [
+          "Primero",
+          "Segundo"
+        ],
+        "minutes": 30,
+        "servings": 2,
+        "kcal": 155,
+        "macros": [
+          18.2,
+          32,
+          49.8
+        ],
+        "ingredients": [
+          {
+            "name": "vino blanco o vinagre o limón (estimado como vino)",
+            "quantity": 100,
+            "unit": "ml"
+          },
+          {
+            "name": "champiñones",
+            "quantity": 400,
             "unit": "g"
           },
           {
-            "name": "aceite de oliva",
+            "name": "diente de ajo",
+            "quantity": 2,
+            "unit": "unidades"
+          },
+          {
+            "name": "cayena",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "harina de trigo",
+            "quantity": 10,
+            "unit": "g"
+          },
+          {
+            "name": "perejil",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "agua",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
             "quantity": 15,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Se lavan y se cortan los champiñones. En una cazuela se sofríen 2 ajos bien picados y se echa una cayena, que no se dore mucho el ajo. Añadimos los champis. Añadimos la cucharada de harina y que se haga bien. Añadimos un vasito de vino blanco/vinagre/limón, perejil picado, y un poco de agua. Dejamos cocinar todo 20 o 25 minutos, y listo."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
+          "assumptions": "Champiñones 400 g; vasito 100 ml: se calcula la alternativa vino blanco, con alcohol residual aproximado. Harina cucharada 10 g; AOVE 15 g por sofrito. Vinagre/limón quedan como alternativa escrita.",
+          "proteinGrams": 13.384,
+          "carbGrams": 23.580000000000002,
+          "fatGrams": 16.33,
+          "residualAlcoholGrams": 2
+        },
+        "importSource": {
+          "file": "export_myrecipebox_csv_2026-11-29.csv",
+          "originalServings": "2 raciones",
+          "originalMinutes": "30",
+          "originalIngredients": "- Vino blanco/vinagre/limón \n- Champiñones\n- 2 Ajos\n- 1 cayena\n- 1 cucharada de harina\n- Perejil\n- Agua",
+          "notes": "",
+          "source": ""
+        }
+      },
+      {
+        "id": "recipebox-20261129-8194e5e903b8",
+        "name": "Chorizos al vino",
+        "categories": [
+          "Segundo"
+        ],
+        "minutes": 30,
+        "servings": 1.5,
+        "kcal": 795,
+        "macros": [
+          19,
+          3.5,
+          77.5
+        ],
+        "ingredients": [
+          {
+            "name": "chorizo de cocer",
+            "quantity": 250,
+            "unit": "g"
+          },
+          {
+            "name": "vino blanco",
+            "quantity": 200,
             "unit": "ml"
           },
+          {
+            "name": "laurel",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 10,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Cortamos los chorizos en lonchas gordas y los freímos un poco.",
+          "Cuando estén dorados echamos el vaso de vino y 1/4 de vaso de agua a la sartén.",
+          "Llevamos a ebulliciónel vino, bajamos el fuego a intensidad baja y tapamos la cazuela. Dejamos hacer unos 20 minutos y estaría."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
+          "assumptions": "Se respetan 1.5 raciones. Vaso de vino 200 ml; AOVE 10 g; alcohol residual del vino 2 g/100 g, aproximado.",
+          "proteinGrams": 55,
+          "carbGrams": 10.2,
+          "fatGrams": 100,
+          "residualAlcoholGrams": 4
+        },
+        "importSource": {
+          "file": "export_myrecipebox_csv_2026-11-29.csv",
+          "originalServings": "1.5 raciones",
+          "originalMinutes": "30",
+          "originalIngredients": "-250g de chorizos de cocer\n-1 vaso de vino blanco\n-1 hoja de laurel\n-AOVE",
+          "notes": "",
+          "source": ""
+        }
+      },
+      {
+        "id": "recipebox-20261129-11b5ed47062d",
+        "name": "Ensaladilla rusa",
+        "categories": [
+          "Primero"
+        ],
+        "minutes": 90,
+        "servings": 4,
+        "kcal": 185,
+        "macros": [
+          19.6,
+          62.6,
+          17.8
+        ],
+        "ingredients": [
           {
             "name": "sal",
             "quantity": null,
             "unit": "al gusto"
           },
           {
-            "name": "pimienta",
+            "name": "patata",
+            "quantity": 3,
+            "unit": "unidades"
+          },
+          {
+            "name": "zanahoria",
+            "quantity": 2,
+            "unit": "unidades"
+          },
+          {
+            "name": "huevo",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "atún al natural escurrido",
+            "quantity": 60,
+            "unit": "g"
+          },
+          {
+            "name": "cebolla",
+            "quantity": 0.5,
+            "unit": "unidades"
+          },
+          {
+            "name": "tomate",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "aceitunas",
+            "quantity": 50,
+            "unit": "g"
+          },
+          {
+            "name": "pepinillos o cebolletas en vinagre",
+            "quantity": 50,
+            "unit": "g"
+          },
+          {
+            "name": "mayonesa o aliño (opcional, no incluido en nutrición)",
             "quantity": null,
             "unit": "al gusto"
           }
         ],
         "steps": [
-          "Picar la cebolla y rehogar con el aceite.",
-          "Añadir las espinacas y cocinar hasta que pierdan volumen y se evapore el exceso de agua.",
-          "Batir los huevos y mezclar con las verduras, sal y pimienta.",
-          "Cuajar la tortilla por ambos lados hasta que el huevo esté hecho."
+          "Cocemos el huevo (10-12 minutos). Mientras se hace, cocemos en la olla express las patatas y las zanahorias previamente troceadas unos 6 minutos en una olla express.",
+          "Pelamos el huevo, lo picamos, juntamos todos los ingredientes (incluyendo las patatas y las zanahorias) en un bold, y removemos.",
+          "Se puede echar, a la hora de comer, mayonesa o aceite y vinagre"
         ],
-        "isExample": true
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
+          "assumptions": "Patatas 180 g/unidad, zanahorias 80 g; lata de atún 60 g escurridos; tomate 150 g; aceitunas y encurtidos 50 g cada uno. Mayonesa/aliño opcional no incluidos.",
+          "proteinGrams": 36.615,
+          "carbGrams": 116.6,
+          "fatGrams": 14.735,
+          "residualAlcoholGrams": 0
+        },
+        "importSource": {
+          "file": "export_myrecipebox_csv_2026-11-29.csv",
+          "originalServings": "4",
+          "originalMinutes": "90",
+          "originalIngredients": "-Sal\n-3 patatas\n-2 zanahorias\n-1 huevo cocido\n-1 lata de atún\n-1/2 cebolla\n-1 tomate\n-Aceitunas\n-Pepinillos y/o cebolletas\n",
+          "notes": "",
+          "source": ""
+        }
       },
       {
-        "id": "ejemplo-inicial-v1-garbanzos",
-        "name": "Garbanzos salteados con espinacas",
+        "id": "recipebox-20261129-f8bcb62fb815",
+        "name": "Garbanzos con callos",
         "categories": [
-          "Legumbres",
-          "Verduras"
+          "Primero"
         ],
-        "minutes": 20,
+        "minutes": 10,
         "servings": 2,
-        "kcal": 420,
+        "kcal": 430,
         "macros": [
-          23,
-          49,
-          28
+          26.900000000000002,
+          40.800000000000004,
+          32.3
         ],
         "ingredients": [
           {
@@ -418,215 +739,832 @@
             "unit": "g"
           },
           {
-            "name": "espinacas",
-            "quantity": 250,
+            "name": "callos precocinados",
+            "quantity": 300,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Ponemos en una olla un bote de garbanzos y callos precocinados al gusto. También echamos medio vasito de agua para que queden más líquidos. Calentamos a fuego medio la olla. Cuando esté bien caliente y se haya deshecho el \"bloque\" de callos, dejamos 5 minutillos más en la olla y listo."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
+          "assumptions": "Bote de garbanzos 400 g escurridos; bloque de callos precocinados 300 g. Composición de callos genérica: cambia bastante por marca.",
+          "proteinGrams": 58,
+          "carbGrams": 88,
+          "fatGrams": 31,
+          "residualAlcoholGrams": 0
+        },
+        "importSource": {
+          "file": "export_myrecipebox_csv_2026-11-29.csv",
+          "originalServings": "2 raciones ",
+          "originalMinutes": "10",
+          "originalIngredients": "- 1 bote de garbanzos\n- Callos precocinados",
+          "notes": "",
+          "source": ""
+        }
+      },
+      {
+        "id": "recipebox-20261129-e6affe6b5426",
+        "name": "Mejillones a la marinera",
+        "categories": [
+          "Primero",
+          "Segundo"
+        ],
+        "minutes": 25,
+        "servings": 4,
+        "kcal": 170,
+        "macros": [
+          24.6,
+          31.5,
+          43.9
+        ],
+        "ingredients": [
+          {
+            "name": "mejillones con concha",
+            "quantity": 1000,
             "unit": "g"
           },
           {
-            "name": "cebolla",
-            "quantity": 100,
-            "unit": "g"
-          },
-          {
-            "name": "ajo",
-            "quantity": 2,
-            "unit": "unidades"
-          },
-          {
-            "name": "aceite de oliva",
-            "quantity": 20,
+            "name": "vino blanco",
+            "quantity": 400,
             "unit": "ml"
           },
           {
+            "name": "cebolla",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "harina de trigo",
+            "quantity": 10,
+            "unit": "g"
+          },
+          {
             "name": "pimentón",
+            "quantity": 2,
+            "unit": "g"
+          },
+          {
+            "name": "laurel",
             "quantity": null,
             "unit": "al gusto"
           },
           {
-            "name": "comino",
-            "quantity": null,
-            "unit": "al gusto"
+            "name": "caldo de cocción de mejillones",
+            "quantity": 200,
+            "unit": "ml"
+          },
+          {
+            "name": "perejil",
+            "quantity": 10,
+            "unit": "g"
           },
           {
             "name": "sal",
             "quantity": null,
             "unit": "al gusto"
+          },
+          {
+            "name": "pimienta",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 20,
+            "unit": "g"
           }
         ],
         "steps": [
-          "Enjuagar y escurrir los garbanzos cocidos.",
-          "Picar cebolla y ajo y rehogar en el aceite.",
-          "Añadir espinacas y cocinar hasta que estén tiernas.",
-          "Incorporar los garbanzos, pimentón y comino; saltear unos minutos y ajustar de sal."
+          "Limpiamos los mejillones y los ponemos en una cacerola con la mitad del vino blanco. Tapamos y llevamos a ebullición. Dejamos cocinar hasta que los mejillones se abran (alrededor de 1 minuto) y retiramos del fuego.",
+          "Separamos las conchas, pasamos las que tienen mejillón a una olla y desechamos las conchas vacías. Colamos el agua de la cocción y reservamos.",
+          "Para la salsa, ponemos un poco de aceite en una sartén al fuego. Picamos la cebolla y la añadimos a la sartén. Añadimos una pizca de sal y removemos.",
+          "Cuando la cebolla esté dorada, añadimos el laurel y el pimentón y removemos. Agregamos la harina y el resto de vino blanco, removemos y dejamos que se cocine.",
+          "Colamos y vertemos el caldo de la cocción de los mejillones. Añadimos sal y pimienta al gusto. Mezclamos todo bien y dejamos cocer 5 minutos, removiendo de vez en cuando con las varillas.",
+          "Añadimos los mejillones a la cacerola, agregamos el perejil picado y movemos la cacerola en forma de círculos.",
+          "Dejamos reposar unos minutos y servimos los. Los podemos presentar en una cazuela de barro o en la misma cazuela."
         ],
-        "isExample": true
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
+          "assumptions": "1 kg de mejillones con concha: 250 g comestibles estimados; se conserva 1 kg en compra. Harina 10 g, pimentón 2 g, perejil 10 g, vaso de caldo 200 ml, AOVE 20 g. Vino: alcohol residual 4 g/100 g por cocción breve.",
+          "proteinGrams": 34.85,
+          "carbGrams": 44.65,
+          "fatGrams": 27.7,
+          "residualAlcoholGrams": 16
+        },
+        "importSource": {
+          "file": "export_myrecipebox_csv_2026-11-29.csv",
+          "originalServings": "4 raciones",
+          "originalMinutes": "25",
+          "originalIngredients": "-1 kg de mejillones\n-400 ml de vino blanco (que sea un vino un poco decente) \n-1 cebolla\n-1 cucharada de harina\n-1 cucharadita de pimentón\n-2 hojas de laurel\n-1 vaso de caldo de cocción de mejillones\n-1 manojo de perejil\n-Sal\n-Pimienta\n-AOVE",
+          "notes": "",
+          "source": ""
+        }
       },
       {
-        "id": "ejemplo-inicial-v1-arroz",
-        "name": "Arroz con verduras y huevo",
+        "id": "recipebox-20261129-39fc5726f79c",
+        "name": "Noodles con verduras",
         "categories": [
-          "Arroces",
-          "Verduras",
-          "Huevos"
+          "Primero",
+          "Segundo"
         ],
         "minutes": 30,
-        "servings": 2,
-        "kcal": 510,
+        "servings": 4,
+        "kcal": 490,
         "macros": [
-          18,
-          57,
-          25
+          11.1,
+          47.2,
+          41.7
         ],
         "ingredients": [
           {
-            "name": "arroz",
-            "quantity": 160,
+            "name": "noodles secos",
+            "quantity": 175,
             "unit": "g"
           },
           {
-            "name": "huevo",
+            "name": "aceite de oliva virgen extra",
+            "quantity": 4.6,
+            "unit": "g"
+          },
+          {
+            "name": "chalota",
             "quantity": 2,
+            "unit": "unidades"
+          },
+          {
+            "name": "diente de ajo",
+            "quantity": 1,
             "unit": "unidades"
           },
           {
             "name": "zanahoria",
-            "quantity": 150,
-            "unit": "g"
-          },
-          {
-            "name": "guisantes",
-            "quantity": 150,
-            "unit": "g"
+            "quantity": 2,
+            "unit": "unidades"
           },
           {
             "name": "pimiento rojo",
+            "quantity": 2,
+            "unit": "unidades"
+          },
+          {
+            "name": "repollo rojo",
+            "quantity": 200,
+            "unit": "g"
+          },
+          {
+            "name": "anacardos tostados",
             "quantity": 100,
             "unit": "g"
           },
           {
-            "name": "aceite de oliva",
-            "quantity": 20,
+            "name": "cilantro fresco",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "crema de cacahuete",
+            "quantity": 32,
+            "unit": "g"
+          },
+          {
+            "name": "salsa de soja",
+            "quantity": 22.5,
             "unit": "ml"
           },
           {
-            "name": "sal",
-            "quantity": null,
-            "unit": "al gusto"
+            "name": "aceite de sésamo",
+            "quantity": 22.5,
+            "unit": "ml"
+          },
+          {
+            "name": "salsa teriyaki",
+            "quantity": 15,
+            "unit": "ml"
+          },
+          {
+            "name": "vinagre",
+            "quantity": 22.5,
+            "unit": "ml"
+          },
+          {
+            "name": "azúcar",
+            "quantity": 4,
+            "unit": "g"
+          },
+          {
+            "name": "miel",
+            "quantity": 31.5,
+            "unit": "g"
+          },
+          {
+            "name": "zumo de lima",
+            "quantity": 30,
+            "unit": "g"
           }
         ],
         "steps": [
-          "Cocer el arroz según el envase y escurrir.",
-          "Cortar zanahoria y pimiento en dados y saltear con el aceite.",
-          "Añadir guisantes y cocinar hasta que todas las verduras estén tiernas.",
-          "Agregar los huevos batidos y remover hasta que estén cuajados.",
-          "Incorporar el arroz, mezclar bien y ajustar de sal."
+          "Hacemos los noodles en una cazuela grande hasta dejarlos al dente.",
+          "Echamos aceite en una sarten grande y a fuego medio-alto hacemos las chalotas y los ajos 2 minutos o hasta que se doren. Echar un poquito de agua para desglasar la sartén.",
+          "Echar las zanahorias, pimientos y repollo y cocinar 2 minutos más, hasta que este brillante y caliente pero crujiente. Añadir más agua si se necesita.",
+          "Juntar todos los ingredientes de la salsa en un recipiente y mezclarlos bien.",
+          "Cuando las verduras estén hechas, añadir a la sartén los noodles y la salsa y remover bien.",
+          "Servir con los anacardos tostados, el cilantro y los gajos de lima por encima."
         ],
-        "isExample": true
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
+          "assumptions": "Chalotas 30 g/unidad; ajo 3 g; repollo: 25 % de una pieza de 800 g = 200 g. Cucharada: 15 ml líquidos, 16 g crema de cacahuete, 21 g miel; cucharadita azúcar 4 g, aceite 4.6 g. Lima: 30 g de zumo.",
+          "proteinGrams": 53.961999999999996,
+          "carbGrams": 230.0375,
+          "fatGrams": 90.5475,
+          "residualAlcoholGrams": 0
+        },
+        "importSource": {
+          "file": "export_myrecipebox_csv_2026-11-29.csv",
+          "originalServings": "4 raciones",
+          "originalMinutes": "30",
+          "originalIngredients": "Noodles\n-175 gr de noodles\n-1 cucharadita de AOVE\n-2 chalototas picadas\n-1 dientes de ajo picados\n-2 zanahorias cortadas en palitos\n-2 pimientos rojos en juliana\n-25% de repollo rojo rallado\n-100 gr de anacardos tostados\n-1 cucharada de cilantro fresco\n\nSalsa\n-2 cucharadas de crema de cacahuete \n-1.5 cucharadas de salsa de soja\n-1.5 cucharadas de aceite de sesamo\n-1 cucharada de salsa teriyaki \n-1.5 cucharada de vinagre\n-1 cucharadita de azúcar\n-1.5 cucharada de miel\n-Zumo de una lima",
+          "notes": "",
+          "source": ""
+        }
       },
       {
-        "id": "ejemplo-inicial-v1-merluza",
-        "name": "Merluza con tomate y guisantes",
+        "id": "recipebox-20261129-c32b79021f7d",
+        "name": "Pizza Burrata",
         "categories": [
-          "Pescados",
-          "Verduras"
+          "Segundo"
         ],
         "minutes": 30,
         "servings": 2,
-        "kcal": 330,
+        "kcal": 765,
         "macros": [
-          42,
-          25,
-          33
+          16.6,
+          34.4,
+          49
         ],
         "ingredients": [
           {
-            "name": "merluza",
-            "quantity": 350,
-            "unit": "g"
-          },
-          {
-            "name": "tomate triturado",
-            "quantity": 300,
-            "unit": "g"
-          },
-          {
-            "name": "guisantes",
-            "quantity": 150,
-            "unit": "g"
-          },
-          {
-            "name": "cebolla",
-            "quantity": 100,
-            "unit": "g"
-          },
-          {
-            "name": "aceite de oliva",
-            "quantity": 20,
-            "unit": "ml"
-          },
-          {
-            "name": "agua",
-            "quantity": 100,
-            "unit": "ml"
-          },
-          {
-            "name": "sal",
-            "quantity": null,
-            "unit": "al gusto"
-          },
-          {
-            "name": "perejil",
-            "quantity": null,
-            "unit": "al gusto"
-          }
-        ],
-        "steps": [
-          "Picar la cebolla y rehogar en el aceite.",
-          "Añadir tomate, agua y guisantes. Cocinar a fuego suave unos 15 minutos.",
-          "Colocar la merluza sobre la salsa y tapar.",
-          "Cocinar hasta que el pescado esté hecho; ajustar de sal y terminar con perejil."
-        ],
-        "isExample": true
-      },
-      {
-        "id": "ejemplo-inicial-v1-ensalada",
-        "name": "Ensalada de alubias blancas",
-        "categories": [
-          "Legumbres",
-          "Ensaladas"
-        ],
-        "minutes": 15,
-        "servings": 2,
-        "kcal": 400,
-        "macros": [
-          21,
-          48,
-          31
-        ],
-        "ingredients": [
-          {
-            "name": "alubias blancas cocidas escurridas",
-            "quantity": 400,
-            "unit": "g"
-          },
-          {
-            "name": "tomate",
+            "name": "masa de pizza de espelta",
             "quantity": 250,
             "unit": "g"
           },
           {
-            "name": "pepino",
+            "name": "champiñones",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "name": "tomate triturado",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "name": "queso rallado",
+            "quantity": 80,
+            "unit": "g"
+          },
+          {
+            "name": "burrata con trufa",
+            "quantity": 125,
+            "unit": "g"
+          },
+          {
+            "name": "orégano",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "nueces",
+            "quantity": 30,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Preparamos la masa y la horneamos el tiempo que toque con todos los ingredientes menos la burrata y las nueces. Al acabar ponemos la burrata en el medio y al horno 6 mins A 170°. Si ha quedado agua, quitar con un papel de cocina. Al sacar añadir nueces, abrir la burrata y a comeeeeeeer."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
+          "assumptions": "Masa de pizza espelta 250 g; champiñones 100 g, tomate 100 g, rallado 80 g, burrata 125 g y nueces 30 g. Productos genéricos, no etiqueta de Carrefour.",
+          "proteinGrams": 63.5,
+          "carbGrams": 131.9,
+          "fatGrams": 83.65,
+          "residualAlcoholGrams": 0
+        },
+        "importSource": {
+          "file": "export_myrecipebox_csv_2026-11-29.csv",
+          "originalServings": "2 raciones",
+          "originalMinutes": "30",
+          "originalIngredients": "-Masa espelta congelada (Carrefour, comprar el día antes y ver preparación) \n-Champis\n-Tomate triturado \n-Queso rallado\n-Burrata con trufa (Sacar del bote y secar con un papel de cocina) \n-Orégano \n-Nueces",
+          "notes": "",
+          "source": ""
+        }
+      },
+      {
+        "id": "recipebox-20261129-eef26657be22",
+        "name": "Pollo asado al romero",
+        "categories": [
+          "Segundo"
+        ],
+        "minutes": 780,
+        "servings": 3,
+        "kcal": 405,
+        "macros": [
+          40.9,
+          1.3,
+          57.8
+        ],
+        "ingredients": [
+          {
+            "name": "sal",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "pimienta",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "diente de ajo",
+            "quantity": 4,
+            "unit": "unidades"
+          },
+          {
+            "name": "vinagre",
+            "quantity": 100,
+            "unit": "ml"
+          },
+          {
+            "name": "romero",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "tomillo",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "laurel",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "pollo con hueso",
+            "quantity": 1000,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Juntamos todos los ingredientes menos el pollo en una fuente y removemos bien. Echamos el pollo ya partido en la fuente procurando que quede cubierto.",
+          "Lo tapamos bien y dejamos reposar hasta el día siguiente en el frigo. Durante ese tiempo le damos un par de veces la vuelta para que el pollo quede macerado por todas las esquinas.",
+          "Cuando haya pasado el tiempo indicado, se pone el pollo en una bandeja de horno y la salsa del macerado encima. Hornear a 190° 40-45 minutos, y para dorar 15-20 minutos a 230° en la balda de arriba del horno"
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
+          "assumptions": "Se conserva el tiempo total 780 min, incluido macerado. Pollo 1 kg bruto con hueso/piel: 650 g comestibles estimados; vinagre 100 ml. No se añade aceite no indicado.",
+          "proteinGrams": 124.268,
+          "carbGrams": 3.86,
+          "fatGrams": 78.06,
+          "residualAlcoholGrams": 0
+        },
+        "importSource": {
+          "file": "export_myrecipebox_csv_2026-11-29.csv",
+          "originalServings": "3 raciones",
+          "originalMinutes": "780",
+          "originalIngredients": "-Sal\n-Pimienta\n-4 dientes de ajo laminados\n-Medio vaso de vinagre (terminando de llenar el vaso con agua para que se cubra el pollo)\n-Romero\n-Tomillo\n-1 hoja de laurel\n-1 Kilo de pollo",
+          "notes": "",
+          "source": ""
+        }
+      },
+      {
+        "id": "recipebox-20261129-fc36c282bc80",
+        "name": "Porrusalda",
+        "categories": [
+          "Primero"
+        ],
+        "minutes": 20,
+        "servings": 2.5,
+        "kcal": 300,
+        "macros": [
+          8.5,
+          65.5,
+          26
+        ],
+        "ingredients": [
+          {
+            "name": "puerro",
+            "quantity": 200,
+            "unit": "g"
+          },
+          {
+            "name": "patata",
+            "quantity": 3,
+            "unit": "unidades"
+          },
+          {
+            "name": "zanahoria",
+            "quantity": 3,
+            "unit": "unidades"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 20,
+            "unit": "g"
+          },
+          {
+            "name": "pimienta",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "cayena",
+            "quantity": null,
+            "unit": "al gusto"
+          }
+        ],
+        "steps": [
+          "Se cachelan las patatas, se parten las zanahorias en cachitos y los puerros se cortan en cachos de 1 cm aprox. Se echa todo a sofreir en la olla express. Cuando esté sofrito, echamos agua (hasta cubrir y 1 cm más), sal, pimienta y una cayena. Se cuece 8-10 minutos, se remueve bien todo al abrir la olla, y a comer."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
+          "assumptions": "2–3 raciones se convierte en base de 2.5. Puerro grande 200 g; patatas 180 g/unidad; zanahorias 80 g/unidad; AOVE 20 g.",
+          "proteinGrams": 15.96,
+          "carbGrams": 122.6,
+          "fatGrams": 21.62,
+          "residualAlcoholGrams": 0
+        },
+        "importSource": {
+          "file": "export_myrecipebox_csv_2026-11-29.csv",
+          "originalServings": "2-3 raciones",
+          "originalMinutes": "20",
+          "originalIngredients": "-1 puerro gordo\n-3 patatas\n-3 zanahorias\n-AOVE\n-Pimienta \n-Cayena",
+          "notes": "",
+          "source": ""
+        }
+      },
+      {
+        "id": "recipebox-20261129-2358be45b31b",
+        "name": "Pulled pork",
+        "categories": [
+          "Segundo"
+        ],
+        "minutes": 140,
+        "servings": 4.5,
+        "kcal": 595,
+        "macros": [
+          30,
+          14.7,
+          55.3
+        ],
+        "ingredients": [
+          {
+            "name": "aguja de cerdo",
+            "quantity": 1000,
+            "unit": "g"
+          },
+          {
+            "name": "laurel",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "cebolla",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "diente de ajo",
+            "quantity": 8,
+            "unit": "unidades"
+          },
+          {
+            "name": "vinagre",
+            "quantity": 180,
+            "unit": "ml"
+          },
+          {
+            "name": "azúcar",
+            "quantity": 50,
+            "unit": "g"
+          },
+          {
+            "name": "pimentón dulce",
+            "quantity": 2,
+            "unit": "g"
+          },
+          {
+            "name": "pimentón picante",
+            "quantity": 2,
+            "unit": "g"
+          },
+          {
+            "name": "comino",
+            "quantity": 2,
+            "unit": "g"
+          },
+          {
+            "name": "cayena",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "mostaza",
+            "quantity": 45,
+            "unit": "g"
+          },
+          {
+            "name": "tomate frito",
+            "quantity": 30,
+            "unit": "g"
+          },
+          {
+            "name": "ketchup",
+            "quantity": 80,
+            "unit": "ml"
+          },
+          {
+            "name": "concentrado de carne bovril",
+            "quantity": 10,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Bates todo menos el cerdo y el laurel. Pones la salsa, el laurel y 950 ml de agua en una olla y pones a hervir 5 minutos, bajas el fuego a bajo y lo dejas haciéndose 2 horas tapado y removiendo de vez en cuando. Cuando la carne se deshaga, quitas la carne y la deshebras. Subes la salsa y que se reduzca a 1/3 de lo que está. Cuando haya reducido echas la carne, remueves y lo pones sobre cualquier pan"
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
+          "assumptions": "4–5 raciones: base 4.5. Cucharada mostaza/tomate 15 g; Bovril 2 cucharaditas = 10 g. Se cuenta toda la salsa reducida; el agua evaporada no cambia energía. Pan de servicio no incluido.",
+          "proteinGrams": 201.16599999999997,
+          "carbGrams": 98.16000000000001,
+          "fatGrams": 164.546,
+          "residualAlcoholGrams": 0
+        },
+        "importSource": {
+          "file": "export_myrecipebox_csv_2026-11-29.csv",
+          "originalServings": "4-5 raciones ",
+          "originalMinutes": "140",
+          "originalIngredients": "-1 kg de aguja de cerdo\n-1 hoja de laurel\n-1 cebolla picada\n-8 dientes de ajo\n-180 ml de vinagre\n-50 gr de azucar\n-1 cucharadita de pimenton dulce\n-1 cucharadita de pimenton picante\n-1 cucharadita de comino\n-2 cayenas\n-3 cucharadas de mostaza\n-2 cucharadas de tomate frito\n-80 ml de ketchup\n-2 cucharaditas de bovril",
+          "notes": "",
+          "source": ""
+        }
+      },
+      {
+        "id": "recipebox-20261129-2c482b7648f4",
+        "name": "Quiche vegetal",
+        "categories": [
+          "Primero",
+          "Segundo"
+        ],
+        "minutes": 45,
+        "servings": 2.5,
+        "kcal": 840,
+        "macros": [
+          14.9,
+          22.7,
+          62.4
+        ],
+        "ingredients": [
+          {
+            "name": "huevo",
+            "quantity": 4,
+            "unit": "unidades"
+          },
+          {
+            "name": "queso gouda",
+            "quantity": 40,
+            "unit": "g"
+          },
+          {
+            "name": "mozzarella",
+            "quantity": 125,
+            "unit": "g"
+          },
+          {
+            "name": "calabacín",
             "quantity": 150,
             "unit": "g"
           },
           {
             "name": "cebolla",
-            "quantity": 60,
+            "quantity": 0.2,
+            "unit": "unidades"
+          },
+          {
+            "name": "champiñones",
+            "quantity": 120,
             "unit": "g"
           },
           {
-            "name": "aceite de oliva",
+            "name": "nata líquida",
+            "quantity": 50,
+            "unit": "ml"
+          },
+          {
+            "name": "masa quebrada",
+            "quantity": 230,
+            "unit": "g"
+          },
+          {
+            "name": "pimienta negra",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "nuez moscada",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "sal",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 10,
+            "unit": "g"
+          },
+          {
+            "name": "mantequilla",
+            "quantity": 5,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Untas una fuente en mantequilla y pones la masa sobre ella. La metes al horno a 200º unos 15 minutos hasta que se empiece a dorar y la sacas.",
+          "Mientras se dora la masa, mezclas en un bold: los huevos, el gouda, la sal, la pimienta y la nuez moscada.",
+          "Pasas por la sarten con un poco de aceite la cebolla, el calabacín y los champiñones hasta que estén casi hechos y cuando ya estén lo echas todo al bold con los huevos.",
+          "Echas la mezcla del bold en la base ya dorada de la quiche y lo metes al horno unos 20 min. Cuando esté casi casi hecho, pones la Mozzarela partida en lonchas sobre la quiche y lo horneas otro poco hasta que esta se derrita."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
+          "assumptions": "2–3 raciones: 2.5. Gouda 2 lonchas de 20 g; mozzarella 125 g; medio calabacín 150 g; 6 champiñones 120 g; nata 50 ml; masa 230 g. AOVE 10 g y mantequilla 5 g indicados en preparación.",
+          "proteinGrams": 78.28,
+          "carbGrams": 119.5,
+          "fatGrams": 145.69,
+          "residualAlcoholGrams": 0
+        },
+        "importSource": {
+          "file": "export_myrecipebox_csv_2026-11-29.csv",
+          "originalServings": "2-3 raciones",
+          "originalMinutes": "45",
+          "originalIngredients": "-4 huevos\n-2 lonchas de queso Gouda\n-1 bola de Mozzarela\n-Medio Calabacín\n-1/5 Cebolla\n-6 Champiñones\n-Un chorrito de nata líquida\n-Una masa quebrada\n-Pimienta negra\n-Nuez moscada\n-Sal",
+          "notes": "",
+          "source": ""
+        }
+      },
+      {
+        "id": "recipebox-20261129-8930b1916b28",
+        "name": "Ramen",
+        "categories": [
+          "Primero"
+        ],
+        "minutes": 40,
+        "servings": 4,
+        "kcal": 425,
+        "macros": [
+          16.4,
+          59,
+          24.6
+        ],
+        "ingredients": [
+          {
+            "name": "cebolla",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "diente de ajo",
+            "quantity": 2,
+            "unit": "unidades"
+          },
+          {
+            "name": "cebolleta",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "caldo de verduras",
+            "quantity": 1000,
+            "unit": "ml"
+          },
+          {
+            "name": "sopa de miso",
             "quantity": 20,
+            "unit": "g"
+          },
+          {
+            "name": "sriracha o guindilla (opcional)",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "bebida de avena",
+            "quantity": 500,
+            "unit": "ml"
+          },
+          {
+            "name": "fideos secos",
+            "quantity": 240,
+            "unit": "g"
+          },
+          {
+            "name": "tofu (topping elegido)",
+            "quantity": 200,
+            "unit": "g"
+          },
+          {
+            "name": "puerro (topping elegido)",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "name": "zanahoria",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "espinacas (topping elegido)",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "name": "otros toppings opcionales: nueces, brotes de soja, calabacín o setas",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 15,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Trituras el ajo, la cebolla y las cebolletas y lo sofries un poco. Cuando se empiece a dorar añades caldo de verdura y sopa de miso y lo cueces hasta que esté todo blandito. Si quieres que esté picante puedes añadir Sriracha o guindilla. Lo bates y añades leche de avena.",
+          "Luego añades los fideos (ya cocidos) y toppings (ya cocinados) que prefieras."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
+          "assumptions": "Sin raciones: 4 por el volumen de caldo. Miso sobre 20 g; fideos secos 240 g; cebolleta 50 g; AOVE 15 g para sofrito. Toppings son alternativas: escenario tofu 200 g, puerro 100 g, zanahoria 80 g y espinacas 100 g; otros excluidos.",
+          "proteinGrams": 70.10400000000001,
+          "carbGrams": 251.78,
+          "fatGrams": 46.59,
+          "residualAlcoholGrams": 0
+        },
+        "importSource": {
+          "file": "export_myrecipebox_csv_2026-11-29.csv",
+          "originalServings": "",
+          "originalMinutes": "40",
+          "originalIngredients": "- 1 cebolla\n- 2 ajos\n- 1 cebolletas\n- 1 litro de caldo de verdura\n- 1 sobre de sopa de miso\n- Sriracha o guindilla para darle picante (opcional) \n- 0.5 litros de leche de avena\n- Fideos\n- Toppings: puerro, tofu (marinado en Sriracha, a la plancha...), nueces, zanahoria, espinacas, brotes de soja, calabacín, champiñones o setas",
+          "notes": "",
+          "source": ""
+        }
+      },
+      {
+        "id": "recipebox-20261129-628427738e72",
+        "name": "Red velvet",
+        "categories": [
+          "Postre"
+        ],
+        "minutes": 90,
+        "servings": 6,
+        "kcal": 1300,
+        "macros": [
+          4.4,
+          50.4,
+          45.2
+        ],
+        "ingredients": [
+          {
+            "name": "harina de trigo",
+            "quantity": 330,
+            "unit": "g"
+          },
+          {
+            "name": "cacao puro",
+            "quantity": 30,
+            "unit": "g"
+          },
+          {
+            "name": "azúcar",
+            "quantity": 300,
+            "unit": "g"
+          },
+          {
+            "name": "huevo",
+            "quantity": 3,
+            "unit": "unidades"
+          },
+          {
+            "name": "aceite de girasol",
+            "quantity": 200,
+            "unit": "ml"
+          },
+          {
+            "name": "leche entera",
+            "quantity": 250,
             "unit": "ml"
           },
           {
@@ -635,23 +1573,1042 @@
             "unit": "ml"
           },
           {
+            "name": "bicarbonato",
+            "quantity": 7,
+            "unit": "g"
+          },
+          {
+            "name": "levadura química",
+            "quantity": 5,
+            "unit": "g"
+          },
+          {
+            "name": "colorante rojo",
+            "quantity": 22.5,
+            "unit": "ml"
+          },
+          {
             "name": "sal",
             "quantity": null,
             "unit": "al gusto"
           },
           {
-            "name": "perejil",
+            "name": "filipinos blancos",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "name": "queso crema",
+            "quantity": 225,
+            "unit": "g"
+          },
+          {
+            "name": "mantequilla",
+            "quantity": 115,
+            "unit": "g"
+          },
+          {
+            "name": "azúcar glas",
+            "quantity": 350,
+            "unit": "g"
+          },
+          {
+            "name": "vainilla",
             "quantity": null,
             "unit": "al gusto"
           }
         ],
         "steps": [
-          "Enjuagar y escurrir bien las alubias cocidas.",
-          "Lavar tomate y pepino, y cortar en dados junto con la cebolla.",
-          "Mezclar aceite, vinagre y sal para el aliño.",
-          "Juntar alubias y verduras, aliñar y terminar con perejil picado."
+          "Agregar el vinagre a la leche para hacer la \"buttermilk\" (suero de la leche).",
+          "En un bol, añadir todos los ingredientes secos: harina (tamizada), cacao, impulsor, bicarbonato, sal y azúcar. Mezclar bien.",
+          "En otro bol, añadir los ingredientes líquidos: buttermilk, huevos, aceite, vainilla. Mezclar hasta integrar. Añadir colorante rojo. Mezclar de nuevo.",
+          "Unir los ingredientes líquidos a los secos. Mezclar.",
+          "Engrasar y colocar papel de horno en dos moldes iguales (uno para cada capa del bizcocho).",
+          "Dividir la masa a partes iguales en los dos moldes.",
+          "Hornear en horno precalentado a 180º durante 30 minutos. Comprobar si está cocinado introduciendo un palillo en el bizcocho, si sale limpio, está horneado.",
+          "Enfríar y desmoldar.",
+          "Hacer la crema: batir el queso crema 5 min. Agregar mantequilla empomada y vainilla. Batir hasta que sea una crema. Añadir azúcar glass, mezclar.",
+          "Echar la crema entre los dos bizcochos (uno por cada molde) y por encima del bizcocho superior.",
+          "Para acabar, echar los filipinos blancos en cachitos por encima de la tarta."
         ],
-        "isExample": true
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
+          "assumptions": "Se respetan 6 raciones grandes. Leche entera; aceite 0.92 g/ml; colorante 1.5 cucharadas; Filipinos blancos 100 g asumidos. Incluye todo el frosting y decoración. Valores altos esperables por tamaño y azúcar.",
+          "proteinGrams": 85.55000000000001,
+          "carbGrams": 984.675,
+          "fatGrams": 392.1,
+          "residualAlcoholGrams": 0
+        },
+        "importSource": {
+          "file": "export_myrecipebox_csv_2026-11-29.csv",
+          "originalServings": "6 raciones",
+          "originalMinutes": "90",
+          "originalIngredients": "Bizcocho\n- 330 gr harina\n- 30 gr cacao\n- 300 gr azúcar\n- 3 huevos\n- 200 ml aceite girasol\n- 250 ml leche\n- 1 cucharada de vinagre\n- 1/2 cucharada bicarbonato\n- 1/2 cucharada impulsor (levadura) 5 gr\n- 1 o 2 cucharadas colorante rojo\n- 1/2 cucharada sal\n- Filipinos blancos\n\nCrema de queso (frosting) \n- 225 gr queso crema\n- 115 gr mantequilla\n- 350 gr azúcar glass\n- Vainilla",
+          "notes": "",
+          "source": ""
+        }
+      },
+      {
+        "id": "recipebox-20261129-007ec31fa0f1",
+        "name": "Salmorejo",
+        "categories": [
+          "Primero"
+        ],
+        "minutes": 10,
+        "servings": 4,
+        "kcal": 410,
+        "macros": [
+          11.8,
+          21.1,
+          67.1
+        ],
+        "ingredients": [
+          {
+            "name": "tomate",
+            "quantity": 1000,
+            "unit": "g"
+          },
+          {
+            "name": "diente de ajo",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "pan",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "name": "huevo",
+            "quantity": 2,
+            "unit": "unidades"
+          },
+          {
+            "name": "jamón serrano en tacos",
+            "quantity": 60,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Cortamos los tomates en 4 trozos cada uno y los batimos bien. Añadimos el pan y el aceite y batimos.",
+          "Antes de servir echar (al gusto) el huevo cocido y los tacos de jamón por encima."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
+          "assumptions": "Guarnición estimada: 2 huevos y 60 g de jamón para el total. Se conserva el aceite indicado: 100 g.",
+          "proteinGrams": 48.792,
+          "carbGrams": 86.84,
+          "fatGrams": 123.015,
+          "residualAlcoholGrams": 0
+        },
+        "importSource": {
+          "file": "export_myrecipebox_csv_2026-11-29.csv",
+          "originalServings": "4 raciones",
+          "originalMinutes": "10",
+          "originalIngredients": "- 1 kg. de tomates\n- 1 diente de ajo\n- 100 gr. de pan del día anterior\n- 100 gr. de aceite\n- Huevos cocidos\n- Taquitos de jamón",
+          "notes": "",
+          "source": ""
+        }
+      },
+      {
+        "id": "recipebox-20261129-1269ce9bfd24",
+        "name": "Salsa chimichurri",
+        "categories": [
+          "Otros"
+        ],
+        "minutes": 10,
+        "servings": 10,
+        "kcal": 110,
+        "macros": [
+          1.2,
+          4.6,
+          94.2
+        ],
+        "ingredients": [
+          {
+            "name": "diente de ajo",
+            "quantity": 4,
+            "unit": "unidades"
+          },
+          {
+            "name": "cayena molida",
+            "quantity": 6,
+            "unit": "g"
+          },
+          {
+            "name": "orégano",
+            "quantity": 6,
+            "unit": "g"
+          },
+          {
+            "name": "tomillo",
+            "quantity": 1,
+            "unit": "g"
+          },
+          {
+            "name": "comino",
+            "quantity": 2,
+            "unit": "g"
+          },
+          {
+            "name": "perejil",
+            "quantity": 4,
+            "unit": "g"
+          },
+          {
+            "name": "pimentón dulce",
+            "quantity": 6,
+            "unit": "g"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 125,
+            "unit": "ml"
+          },
+          {
+            "name": "vinagre",
+            "quantity": 125,
+            "unit": "ml"
+          },
+          {
+            "name": "sal",
+            "quantity": null,
+            "unit": "al gusto"
+          }
+        ],
+        "steps": [
+          "En una sartén dora el tomillo, orégano, comino y guindilla cayena triturada para que coja sabor. Añade unas gotas de aceite y calienta para que suelten los aromas (sin llegar a cocinar). Pica los dientes de ajo.",
+          "Pasa las especias calientes a un mortero, añade el pimentón y perejil picado y maja con el mortero.",
+          "Una vez majadas, añade el vinagre y el aceite. Pon a punto de sal y sigue majando.",
+          "Retira a un bol y añade los ajos picados en crudo"
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
+          "assumptions": "Sin raciones: 10 raciones de salsa, unas 28 g cada una. AOVE 125 ml = 115 g. Hierbas/especias secas aproximadas: cayena 6 g, orégano 6 g, tomillo 1 g, comino 2 g, perejil 4 g, pimentón 6 g.",
+          "proteinGrams": 3.2680000000000002,
+          "carbGrams": 12.735,
+          "fatGrams": 116.31,
+          "residualAlcoholGrams": 0
+        },
+        "importSource": {
+          "file": "export_myrecipebox_csv_2026-11-29.csv",
+          "originalServings": "",
+          "originalMinutes": "10",
+          "originalIngredients": "- 4 dientes de ajo\n- 1 cucharada de guindilla cayena (polvo)\n- 2 cucharadas de orégano\n- 1 cucharadita de tomillo\n- 1 cucharadita de comino\n- 1 cucharada de perejil picado\n- 1 cucharada de pimentón dulce\n- 125 ml de aceite de oliva virgen extra\n- 125 ml de vinagre\n- Sal\n",
+          "notes": "",
+          "source": ""
+        }
+      },
+      {
+        "id": "recipebox-20261129-6885187869f8",
+        "name": "Salsa Tzatziki",
+        "categories": [
+          "Otros"
+        ],
+        "minutes": 45,
+        "servings": 8,
+        "kcal": 60,
+        "macros": [
+          11.5,
+          17.9,
+          70.6
+        ],
+        "ingredients": [
+          {
+            "name": "yogur natural",
+            "quantity": 300,
+            "unit": "g"
+          },
+          {
+            "name": "pepino",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "diente de ajo",
+            "quantity": 2,
+            "unit": "unidades"
+          },
+          {
+            "name": "vinagre de vino",
+            "quantity": 45,
+            "unit": "ml"
+          },
+          {
+            "name": "eneldo (opcional)",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 30,
+            "unit": "ml"
+          },
+          {
+            "name": "sal",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "pimienta",
+            "quantity": null,
+            "unit": "al gusto"
+          }
+        ],
+        "steps": [
+          "Pelamos el pepino y lo rallamos (si podemos, que sea ralladura grande). Lo echamos a un bol y echamos una pizca de sal y una cacharada de vinagre y mezclamos. Reservamos para que suelte el líquido.",
+          "Mientras, mezclamos el yogur con el ajo picado, el vinagre que queda y el AOVE. Mezclamos hasta que esté combinado y cremoso.",
+          "Estrujamos el pepino con las manos hasta que suelte el líquido. Tiramos el líquido y echamos el pepino a la mezla anterior. Revolvemos y echamos sal y pimienta. Echamos el eneldo y refrigeramos media horita."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
+          "assumptions": "Sin raciones: 8 de salsa, unas 70 g antes de escurrir pepino. Yogur natural entero, pepino 250 g, ajo 1–3 = 2 dientes; vinagre 45 ml; AOVE 30 ml = 27.6 g.",
+          "proteinGrams": 14.134,
+          "carbGrams": 21.905,
+          "fatGrams": 38.38,
+          "residualAlcoholGrams": 0
+        },
+        "importSource": {
+          "file": "export_myrecipebox_csv_2026-11-29.csv",
+          "originalServings": "",
+          "originalMinutes": "45",
+          "originalIngredients": "- 300 gr de yogur\n- 1 pepino\n- 1-3 dientes de ajo\n- 3 cucharadas de vinagre de vino\n- Eneldo (opcional)\n- 2 cucharadas de AOVE\n- Sal\n- Pimienta",
+          "notes": "",
+          "source": ""
+        }
+      },
+      {
+        "id": "recipebox-20261129-3d9bbb668e19",
+        "name": "Sepia al ajillo",
+        "categories": [
+          "Primero",
+          "Segundo"
+        ],
+        "minutes": 15,
+        "servings": 1.5,
+        "kcal": 365,
+        "macros": [
+          47.3,
+          4.7,
+          48
+        ],
+        "ingredients": [
+          {
+            "name": "sepia limpia",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "diente de ajo",
+            "quantity": 2,
+            "unit": "unidades"
+          },
+          {
+            "name": "perejil",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "zumo de limón",
+            "quantity": 20,
+            "unit": "g"
+          },
+          {
+            "name": "vinagre",
+            "quantity": 15,
+            "unit": "ml"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 25,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Necesitamos la sartén muy caliente, por lo que la ponemos ya al fuego, a nivel bajo. Mientras se calienta sofreímos un poquititin los ajos y hacemos un majado con los ajos, su aceite, perejil, sal, limón y vinagre. Partimos la sepia en cachos (ojo que en la sartén encogen), y los secamos bien con papel. Ponemos la sarten a fuego alto, añadimos aceite y cuando esté bien caliente echamos la sepia y la hacemos un minuto/minuto y medio removiendo bien. Sacamos la sepia y la secamos, secando también la plancha o sartén. Echamos de nuevo aceite a la plancha y también un poco de sal, la ponemos a fuego alto y esperamos que se caliente. Echamos la sepia a la plancha y la hacemos durante dos minutos para que se dore. Tras esto, echamos el majado a la plancha, lo salteamos 15-30 segundos, y listo, a comer."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
+          "assumptions": "1–2 raciones: 1.5. Sepia limpia 400 g; limón 20 g de zumo; vinagre 15 ml y AOVE 25 g retenido para todos los usos de la preparación.",
+          "proteinGrams": 64.464,
+          "carbGrams": 6.3549999999999995,
+          "fatGrams": 29.05,
+          "residualAlcoholGrams": 0
+        },
+        "importSource": {
+          "file": "export_myrecipebox_csv_2026-11-29.csv",
+          "originalServings": "1-2 raciones",
+          "originalMinutes": "15",
+          "originalIngredients": "-1 sepia\n-2 dientes de ajo (sin los corazones para que no repitan) \n-Perejil\n-Limón \n-Vinagre\n-AOVE\n",
+          "notes": "",
+          "source": ""
+        }
+      },
+      {
+        "id": "recipebox-20261129-51090be32e82",
+        "name": "Solomillo Wellington",
+        "categories": [
+          "Segundo"
+        ],
+        "minutes": 40,
+        "servings": 3.5,
+        "kcal": 705,
+        "macros": [
+          32.8,
+          18.3,
+          48.9
+        ],
+        "ingredients": [
+          {
+            "name": "solomillo de cerdo",
+            "quantity": 600,
+            "unit": "g"
+          },
+          {
+            "name": "hojaldre",
+            "quantity": 250,
+            "unit": "g"
+          },
+          {
+            "name": "queso",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "name": "jamón york",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "name": "cebolla",
+            "quantity": 0.3333333333333333,
+            "unit": "unidades"
+          },
+          {
+            "name": "sal",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "pimienta",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "champiñones",
+            "quantity": 200,
+            "unit": "g"
+          },
+          {
+            "name": "huevo",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 10,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Quitamos lo blanco del solomillo y lo freimos un poco para que se dore y sellarlo. Salpimentamos. En la sarten donde hemos frito el solomillo, pochamos la cebolla y cuando este hecha echamos los champis que hemos picado muy pequeños hasta q se haga todo junto.",
+          "Sobre el hojaldre SIN ESPACHURRAR, ponemos cebolla, champis, queso y york debajo de lo que sería el solomillo, y encima del solomillo pues igual, cebolla, champis, queso y york. Cerramos el hojaldre, ponemos huevo por encima y horneamos a 200° durante 20 minutos (ojo que quizá haya que dejarlo más tiempo, abrir el solomillo y comprobar que la carne por dentro no está rosa)"
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
+          "assumptions": "3–4 raciones: 3.5. Solomillo 600 g, hojaldre 250 g, queso 100 g, york 100 g. Se añaden de la preparación champiñones 200 g, 1 huevo para pintar y AOVE 10 g para sellar.",
+          "proteinGrams": 202.85000000000002,
+          "carbGrams": 113.35,
+          "fatGrams": 134.45,
+          "residualAlcoholGrams": 0
+        },
+        "importSource": {
+          "file": "export_myrecipebox_csv_2026-11-29.csv",
+          "originalServings": "3-4 raciones",
+          "originalMinutes": "40",
+          "originalIngredients": "-Solomillo de cerdo\n-Hojaldre\n-Queso\n-Jamon york\n-1/3 de cebolla mediana\n-Sal y pimienta",
+          "notes": "",
+          "source": ""
+        }
+      },
+      {
+        "id": "recipebox-20261129-9c01f8692b7b",
+        "name": "Sopa de cebolla",
+        "categories": [
+          "Primero"
+        ],
+        "minutes": 45,
+        "servings": 6,
+        "kcal": 245,
+        "macros": [
+          13.8,
+          35.6,
+          50.6
+        ],
+        "ingredients": [
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 50,
+            "unit": "g"
+          },
+          {
+            "name": "cebolla",
+            "quantity": 500,
+            "unit": "g"
+          },
+          {
+            "name": "agua",
+            "quantity": 1000,
+            "unit": "ml"
+          },
+          {
+            "name": "pastillas de caldo",
+            "quantity": 20,
+            "unit": "g"
+          },
+          {
+            "name": "pimienta blanca",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "vino de jerez",
+            "quantity": 5,
+            "unit": "ml"
+          },
+          {
+            "name": "pan tostado",
+            "quantity": 180,
+            "unit": "g"
+          },
+          {
+            "name": "queso emmental",
+            "quantity": 50,
+            "unit": "g"
+          },
+          {
+            "name": "queso parmesano",
+            "quantity": 50,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Ponga en el vaso el aceite y programe 5 minutos, temperatura 120, velocidad 1.",
+          "Añada la cebolla y trocee programando 3 segundos, velocidad 4 (también puede poner la cebolla en aros finos).",
+          "Con la espátula, baje los restos de cebolla de la tapa y del interior del vaso hacia las cuchillas y programe 10 minutos, temperatura 120, giro a la izquierda, velocidad 1 marcha atrás.",
+          "Agregue el agua, las pastillas de caldo y la pimienta. Programe 20 minutos, 100º, giro a la izquierda, velocidad 1 marcha atrás.",
+          "Añada el Jerez. Vierta el contenido del vaso en cazuelitas individuales refractarias. Coloque en cada una de ellas una rebanada de pan tostado y espolvoree con los quesos rallados. Gratine en el horno unos minutos (hasta que el queso se funda) y sirva inmediatamente"
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
+          "assumptions": "Sin raciones: 6, una por rebanada. Rebanada de pan 30 g; pastillas de caldo 10 g/unidad; Jerez 5 ml. Tiempo 15 min del CSV contradice los 35 min de cocción: se adopta 45 min con gratinado.",
+          "proteinGrams": 50.5,
+          "carbGrams": 130.58,
+          "fatGrams": 82.66,
+          "residualAlcoholGrams": 0.1
+        },
+        "importSource": {
+          "file": "export_myrecipebox_csv_2026-11-29.csv",
+          "originalServings": "",
+          "originalMinutes": "15",
+          "originalIngredients": "50 gr de AOVE\n500 gr de cebollas en cuartos\n1 litro de agua\n2 pastillas de caldo\nPimienta blanca\n1 cucharadita de Jerez\n6 rebanadas de pan tostado\n50 gr de queso Emmental rallado\n50 gr de queso Parmesano rallado",
+          "notes": "",
+          "source": ""
+        }
+      },
+      {
+        "id": "recipebox-20261129-2a2a690df0b9",
+        "name": "Sopa de fideos china",
+        "categories": [
+          "Primero",
+          "Segundo"
+        ],
+        "minutes": 20,
+        "servings": 2.5,
+        "kcal": 500,
+        "macros": [
+          9.3,
+          45.9,
+          44.8
+        ],
+        "ingredients": [
+          {
+            "name": "pasta de curry rojo",
+            "quantity": 5,
+            "unit": "g"
+          },
+          {
+            "name": "fideos de arroz secos",
+            "quantity": 150,
+            "unit": "g"
+          },
+          {
+            "name": "crema de cacahuete",
+            "quantity": 5,
+            "unit": "g"
+          },
+          {
+            "name": "leche de coco",
+            "quantity": 200,
+            "unit": "ml"
+          },
+          {
+            "name": "cacahuetes",
+            "quantity": 25,
+            "unit": "g"
+          },
+          {
+            "name": "pastilla de caldo",
+            "quantity": 10,
+            "unit": "g"
+          },
+          {
+            "name": "jengibre",
+            "quantity": 5,
+            "unit": "g"
+          },
+          {
+            "name": "diente de ajo",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "judías verdes",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "name": "champiñones",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "name": "brócoli",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "name": "pollo o huevo (opcional, no incluido en nutrición)",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 10,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Sofreímos el ajo y el jengibre a baja temperatura, y cuando coja color, echamos la pasta de curry y la mantequilla de cacahuete. Cuando esté un poco deshecho y mezclado sofreímos un poco las verduras, que coja un poco de color. Tras ello echamos dos vasos de agua, la leche de coco y la pastilla de estarlux y lo dejamos que hierba. Cuando hierba echamos los fideos y también podemos echar pollo o si queremos incluso huevo para que queden como ebras de huevo. Así debería estar unos 3-4 minutos. Se puede echar picante al gusto."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
+          "assumptions": "2–3 raciones: 2.5. Fideos de arroz secos 150 g; coco 200 ml; cacahuetes 25 g; crema cacahuete 5 g; curry 5 g; jengibre 5 g; verduras 100 g cada una de judía, champiñón y brócoli. AOVE 10 g del sofrito. Pollo/huevo opcionales excluidos.",
+          "proteinGrams": 29.032,
+          "carbGrams": 143.94,
+          "fatGrams": 62.585,
+          "residualAlcoholGrams": 0
+        },
+        "importSource": {
+          "file": "export_myrecipebox_csv_2026-11-29.csv",
+          "originalServings": "2-3 raciones ",
+          "originalMinutes": "20",
+          "originalIngredients": "-1 cucharadita de pasta de curry rojo\n-Fideos de arroz\n-1 cucharadita de mantequilla de cacahuete\n-Un poco de leche de coco\n-Un puñadito de cacahuetes\n-1 pastilla de estarlux\n-Un poco de jengibre rallado\n-1 diente de Ajo\n-Verduras: Alubias verdes, champiñones, brócoli...",
+          "notes": "",
+          "source": ""
+        }
+      },
+      {
+        "id": "recipebox-20261129-ac56bbd17546",
+        "name": "Sopas de Ajo Diego",
+        "categories": [
+          "Primero"
+        ],
+        "minutes": 30,
+        "servings": 2,
+        "kcal": 200,
+        "macros": [
+          25,
+          22.9,
+          52.1
+        ],
+        "ingredients": [
+          {
+            "name": "diente de ajo",
+            "quantity": 2,
+            "unit": "unidades"
+          },
+          {
+            "name": "pan",
+            "quantity": 40,
+            "unit": "g"
+          },
+          {
+            "name": "jamón serrano en tacos",
+            "quantity": 50,
+            "unit": "g"
+          },
+          {
+            "name": "huevo",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "pimentón",
+            "quantity": 2,
+            "unit": "g"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 10,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Picamos el ajo y sofreimos en una cazuela. Echamos el pan y el jamón a sofreír. Echamos una cucharadita de pimentón y removemos un poco. Echamos agua hasta cubrir y un par de dedos más.",
+          "Subimos el fuego y removemos de vez en cuando. Cuando todo esté blandito y deshecho, echamos el huevo y removemos para que quede como a hilos.",
+          "Fin."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
+          "assumptions": "Rebanada de pan 40 g; tacos de jamón 50 g; pimentón 2 g y AOVE 10 g para el sofrito indicado en pasos.",
+          "proteinGrams": 25.084,
+          "carbGrams": 22.98,
+          "fatGrams": 23.229999999999997,
+          "residualAlcoholGrams": 0
+        },
+        "importSource": {
+          "file": "export_myrecipebox_csv_2026-11-29.csv",
+          "originalServings": "2 raciones",
+          "originalMinutes": "30",
+          "originalIngredients": "- 2 ajos\n- 1 rebanada de pan\n- Tacos de jamón\n- 1 huevo\n- 1 cucharadita de pimentón \n",
+          "notes": "",
+          "source": ""
+        }
+      },
+      {
+        "id": "recipebox-20261129-670bd9ced0c6",
+        "name": "Sushi",
+        "categories": [
+          "Segundo"
+        ],
+        "minutes": 20,
+        "servings": 2.5,
+        "kcal": 505,
+        "macros": [
+          15.7,
+          48.6,
+          35.7
+        ],
+        "ingredients": [
+          {
+            "name": "arroz redondo seco",
+            "quantity": 180,
+            "unit": "g"
+          },
+          {
+            "name": "vinagre",
+            "quantity": 30,
+            "unit": "ml"
+          },
+          {
+            "name": "sal",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "azúcar",
+            "quantity": 6,
+            "unit": "g"
+          },
+          {
+            "name": "alga nori",
+            "quantity": 2,
+            "unit": "unidades"
+          },
+          {
+            "name": "salmón (relleno elegido)",
+            "quantity": 150,
+            "unit": "g"
+          },
+          {
+            "name": "aguacate (relleno elegido)",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "name": "queso crema (relleno elegido)",
+            "quantity": 60,
+            "unit": "g"
+          },
+          {
+            "name": "otros rellenos opcionales: atún, bacalao, surimi o gambas",
+            "quantity": null,
+            "unit": "al gusto"
+          }
+        ],
+        "steps": [
+          "Limpias bien el arroz hasta que quede transparente. Pones a cocer dos partes de agua por cada parte de arroz, llevas a ebullición durante 1 minuto , y lo pones al 3 durante 15 minutos. Lo separas en un bold y echas dos cucharadas de vinagre, media de sal y media de azucar. Mezclas bien. Pones una alga Nori con las rayas coincidiendo con las de los palitos de la esterilla, echas arroz en 3 cuartas partes del alga, echas el relleno y enrollas, easy.",
+          "Para pescado destinado a consumo crudo, usar producto previamente congelado apto para ese uso. En congelación doméstica, AESAN recomienda −20 °C o menos durante cinco días; las 48 horas del texto original se han corregido."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
+          "assumptions": "2–3 raciones: 2.5. Vaso de arroz seco 180 g; vinagre 30 ml; azúcar 6 g de media cucharada; nori 5 g. Rellenos alternativos, escenario elegido: salmón 150 g, aguacate 100 g y queso crema 60 g. No se suman todos los rellenos posibles.",
+          "proteinGrams": 49.7,
+          "carbGrams": 154,
+          "fatGrams": 50.309999999999995,
+          "residualAlcoholGrams": 0
+        },
+        "importSource": {
+          "file": "export_myrecipebox_csv_2026-11-29.csv",
+          "originalServings": "2-3 raciones",
+          "originalMinutes": "20",
+          "originalIngredients": "- Un vaso de arroz redondo\n- Vinagre\n- Sal\n- Azúcar \n- 2 algas Nori\n- Relleno: salmón marinado, salmón sin marinar, atún rojo, atún normal, lata de atún, queso filadelfia, bacalao, aguacate, surimi, gambas ",
+          "notes": "",
+          "source": ""
+        }
+      },
+      {
+        "id": "recipebox-20261129-79de2a935198",
+        "name": "Tarta de queso",
+        "categories": [
+          "Postre"
+        ],
+        "minutes": 220,
+        "servings": 8,
+        "kcal": 485,
+        "macros": [
+          7.8,
+          23.7,
+          68.5
+        ],
+        "ingredients": [
+          {
+            "name": "queso crema",
+            "quantity": 400,
+            "unit": "g"
+          },
+          {
+            "name": "queso fresco",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "name": "nata 35 %",
+            "quantity": 250,
+            "unit": "g"
+          },
+          {
+            "name": "huevo",
+            "quantity": 4,
+            "unit": "unidades"
+          },
+          {
+            "name": "azúcar",
+            "quantity": 90,
+            "unit": "g"
+          },
+          {
+            "name": "harina de trigo",
+            "quantity": 10,
+            "unit": "g"
+          },
+          {
+            "name": "galletas oreo",
+            "quantity": 150,
+            "unit": "g"
+          },
+          {
+            "name": "mantequilla",
+            "quantity": 60,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Trituramos las galletas hasta hacerlas polvo (en la Monsieur Cuisine al turbo) y vamos mezclando poco a poco con la mantequilla hasta que se haga una pasta.",
+          "Mezclamos todo bien mezclado (menos las galletas y la mantequilla) en la Monsieur Cuisine (velocidad 5, 2 minutos).",
+          "Ponemos una base de galletas en el molde (previamente le hemos echado mantequilla/aceite para que no se pegue, o forrado de papel de horno mejor) y echamos la mezcla de queso.",
+          "Horneamos unos 20-30 minutos a 175° en la freidora de aire. Cuando pinchemos con un cuchillo y salga casi limpio (no totalmente limpio, que eso es que se ha hecho demasiado), está.",
+          "Sacarla del horno y dejar enfriar 3 horas en un lugar fresco (si no hace muchísimo calor, mejor no meterlo a la nevera, porque ahí pierde esponjosidad)."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
+          "assumptions": "Queso fresco genérico; nata 35 %. Base sin cantidades: Oreo 150 g y mantequilla 60 g. Se mantienen 8 raciones y 220 min incluidos reposos.",
+          "proteinGrams": 75.3,
+          "carbGrams": 229.29999999999998,
+          "fatGrams": 294,
+          "residualAlcoholGrams": 0
+        },
+        "importSource": {
+          "file": "export_myrecipebox_csv_2026-11-29.csv",
+          "originalServings": "8 raciones",
+          "originalMinutes": "220",
+          "originalIngredients": "- 400gr de queso crema\n- 100gr de queso fresco\n- 250g de nata 35% mg\n- 4 huevos M\n- 90g de azúcar\n- 10g de harina\n- Galletas oreo\n- Mantequilla",
+          "notes": "",
+          "source": ""
+        }
+      },
+      {
+        "id": "recipebox-20261129-108646d331cb",
+        "name": "Tartaleta de espinacas",
+        "categories": [
+          "Primero",
+          "Segundo"
+        ],
+        "minutes": 40,
+        "servings": 2,
+        "kcal": 1050,
+        "macros": [
+          13.2,
+          25.6,
+          61.2
+        ],
+        "ingredients": [
+          {
+            "name": "hojaldre",
+            "quantity": 250,
+            "unit": "g"
+          },
+          {
+            "name": "espinacas",
+            "quantity": 300,
+            "unit": "g"
+          },
+          {
+            "name": "champiñones",
+            "quantity": 250,
+            "unit": "g"
+          },
+          {
+            "name": "cebolla",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "tomate frito",
+            "quantity": 50,
+            "unit": "g"
+          },
+          {
+            "name": "jamón serrano en tacos",
+            "quantity": 50,
+            "unit": "g"
+          },
+          {
+            "name": "diente de ajo",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "queso feta o queso en lonchas (estimado como feta)",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "name": "huevo",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 41.4,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Necesitaremos un molde por comensal",
+          "Cortamos la masa en un círculo para la base y otro para la tapa por comensal",
+          "Colocamos las laminas de hojaldre base en los recipientes y pinchamos con un tenedor la base, ponemos un trozo de papel de horno encima y colocamos un peso encima (podemos usar unos garbanzos), horneamos unos 10 minutos antes de rellenarlas. Esto lo hacemos para que el hojaldre no quede crudo",
+          "En una sartén amplia ponemos el aceite y vamos haciendo el sofrito",
+          "Ponemos la cebolla ralladao picada y pochamos, vamos añadiendo los ajos cortados pequeños, los champiñones en laminas, damos unas vueltas",
+          "Incorporamos las espinacas cortadas, vamos añadiendo según vayan disminuyendo de volumen",
+          "Cuando las tenemos todas en la sartén las dejamos unos minutos, a continuación, añadimos la salsa de tomate y damos unas vueltas, por último, incorporamos los tacos de jamón cocinamos unos cinco minutos todo junto para que coja sabor",
+          "Sacamos las masas del horno y las colocamos en los recipientes",
+          "Por recipiente colocamos: Una masa base, relleno, un poco de queso, tapamos con la tapa y pintamos con el huevo batido",
+          "Metemos en el horno precalentado y horneamos 20 minutos aproximadamente (hasta que veamos que están hechas)"
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
+          "assumptions": "Hojaldre 250 g; bandeja champiñones 250 g. Alternativas: se estima 1 ajo de 3 g y 100 g feta. AOVE 3 cucharadas = 41.4 g. Se conservan 2 raciones grandes.",
+          "proteinGrams": 69.092,
+          "carbGrams": 134.44,
+          "fatGrams": 142.815,
+          "residualAlcoholGrams": 0
+        },
+        "importSource": {
+          "file": "export_myrecipebox_csv_2026-11-29.csv",
+          "originalServings": "2",
+          "originalMinutes": "40",
+          "originalIngredients": "- Una lamina de masa de hojaldre\n- 300g de espinacas\n- Una bandeja de champiñones\n- Una cebolla mediana\n- 50g de salsa de tomate\n- 50g de jamón\n- Cuatro ajos tiernos o un diente de ajo normal\n- 100g de queso feta o 3/4 lonchas de queso\n- Un huevo\n- Tres cucharadas de AOVE",
+          "notes": "",
+          "source": ""
+        }
+      },
+      {
+        "id": "recipebox-20261129-5b4bb280f00c",
+        "name": "Tortilla de patatas",
+        "categories": [
+          "Segundo"
+        ],
+        "minutes": 50,
+        "servings": 3.5,
+        "kcal": 425,
+        "macros": [
+          12,
+          36.7,
+          51.3
+        ],
+        "ingredients": [
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 60,
+            "unit": "g"
+          },
+          {
+            "name": "cebolla",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "patata",
+            "quantity": 4,
+            "unit": "unidades"
+          },
+          {
+            "name": "huevo",
+            "quantity": 4.5,
+            "unit": "unidades"
+          },
+          {
+            "name": "queso y jamón york (opcional, no incluido en nutrición)",
+            "quantity": null,
+            "unit": "al gusto"
+          }
+        ],
+        "steps": [
+          "Se parten las patatas en cachos y se frien con fuego alto durante 4 minutos. Mientras tanto se parte la cebolla. Tras esos 4 minutos, se baja el fuego a medio y se echa la cebolla,y se frie todo unos 20 minutos más hasta que quede blando. Se seca todo a un bold donde tendremos los huevos ya batidos. Se mezcla bien el bold y se echa a una sarten a fuego alto que tenga un poco de aceite bien esparcido. Si queremos que este reyena de queso y jamón york, echamos solo la mitad, ponemos el queso y el jamón york, y luego echamos la otra mitad (como si fuera un sándwich de tortilla). Damos la vuelta y cuando esté con el punto que nos gusta la sacamos."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
+          "assumptions": "3–4 raciones: 3.5. Patatas 180 g/unidad; 4/5 huevos se interpreta como 4–5, base 4.5. AOVE retenido tras freír/escurrir 60 g, no todo el aceite de fritura. Queso/york opcionales excluidos.",
+          "proteinGrams": 44.400000000000006,
+          "carbGrams": 135.975,
+          "fatGrams": 84.72,
+          "residualAlcoholGrams": 0
+        },
+        "importSource": {
+          "file": "export_myrecipebox_csv_2026-11-29.csv",
+          "originalServings": "3-4 raciones",
+          "originalMinutes": "50",
+          "originalIngredients": "-AOVE\n-1 cebolla\n-4 patatas\n-4/5 huevos\n-Queso y jamón york (opcional) ",
+          "notes": "",
+          "source": ""
+        }
       }
     ],
     "categories": [
@@ -665,10 +2622,14 @@
       "Sopas y cremas",
       "Ensaladas",
       "Postres",
-      "Otros"
+      "Otros",
+      "Primero",
+      "Segundo",
+      "Postre"
     ],
     "seedBatches": [
-      "recetas-iniciales-v1"
+      "recetas-iniciales-v1",
+      "recipebox-2026-11-29"
     ]
   },
   "menu": {
