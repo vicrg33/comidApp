@@ -6105,38 +6105,7 @@
               "people": 2,
               "notes": "",
               "outside": false,
-              "dishes": [
-                {
-                  "id": "90db9552-687c-4409-ae72-f672f6fb64fd",
-                  "recipeId": "5315f576-151d-434e-b776-814d5c13b805",
-                  "servings": 2,
-                  "recipe": {
-                    "id": "5315f576-151d-434e-b776-814d5c13b805",
-                    "name": "habas",
-                    "minutes": 200,
-                    "servings": 4,
-                    "kcal": 200,
-                    "macros": [
-                      80,
-                      10,
-                      10
-                    ],
-                    "categories": [
-                      "Carnes"
-                    ],
-                    "ingredients": [
-                      {
-                        "name": "chiken",
-                        "quantity": 400,
-                        "unit": "g"
-                      }
-                    ],
-                    "steps": [
-                      "frie"
-                    ]
-                  }
-                }
-              ]
+              "dishes": []
             },
             "dinner": {
               "people": 2,
