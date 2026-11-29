@@ -6724,7 +6724,7 @@
             },
             "dinner": {
               "people": 2,
-              "notes": "",
+              "notes": "Hola",
               "outside": false,
               "dishes": []
             }
