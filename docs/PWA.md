@@ -28,9 +28,24 @@ Al abrir o volver a la aplicación, el navegador puede detectar una nueva versi�
 - La activación desde otra pestaña no fuerza la recarga de un formulario que estés usando.
 - Si no elegiste recordar el token, una recarga puede pedirlo de nuevo. Se introduce exclusivamente desde Ajustes.
 
-El frontend se solicita a la red. Al publicar una nueva versión de código, actualiza también `VERSION` en `sw.js` para que se pueda ofrecer el aviso de actualización. La versión v3 de notas ya fue probada por el usuario en el móvil; se prepara v4 con el nuevo icono VP, pendiente de subir. Los cambios exclusivos de recetas o menús en `data/shared.json` no necesitan cambiar esta versión ni volver a desplegar Pages.
+El frontend se solicita a la red. Al publicar una nueva versión de código, actualiza también `VERSION` en `sw.js` para que se pueda ofrecer el aviso de actualización. La versión v3 de notas ya fue probada por el usuario en el móvil; v4 con VP está publicada y se prepara v5 con un gato, pendiente de subir. Los cambios exclusivos de recetas o menús en `data/shared.json` no necesitan cambiar esta versión ni volver a desplegar Pages.
 
-El cambio de icono utiliza nuevas URL `icon-vp-*.png` en el manifiesto, además del favicon VP. Chrome puede pedir revisar y aceptar la actualización de identidad de la app instalada; es distinta del botón de actualización del código. No hace falta borrar datos ni reinstalar. El momento y la presentación dependen de la versión de Chrome. Véase la [documentación de Chrome sobre cambios de icono](https://developer.chrome.com/blog/improvements-to-web-app-updates).
+El cambio de icono utiliza nuevas URL `icon-cat-*.png` en el manifiesto, además del favicon del gato. Las rutas antiguas de iconos también generan el gato para evitar entregar imágenes anteriores a clientes con referencias antiguas. Chrome puede pedir revisar y aceptar la actualización de identidad de la app instalada; es distinta del botón de actualización del código. No hace falta borrar datos ni reinstalar. El momento y la presentación dependen de la versión de Chrome. Véase la [documentación de Chrome sobre cambios de icono](https://developer.chrome.com/blog/improvements-to-web-app-updates).
+
+### Si Android conserva el icono anterior
+
+El usuario confirmó que el PNG VP directo se veía nuevo en el móvil, pero la instalación conservaba el icono viejo incluso después de reinstalar. No se ha determinado la causa exacta de esa instalación. No cambiar la URL del manifiesto, inicio ni alcance para forzar una aplicación distinta.
+
+Después de subir el gato y confirmar el despliegue:
+
+1. Abre `https://vicrg33.github.io/comidApp/icons/icon-cat-maskable-512.png` en Chrome y comprueba que ves el gato.
+2. Abre la aplicación instalada y acepta **Revisar actualización de la aplicación**, si su menú ofrece el cambio de icono.
+3. Si sigue antiguo, conecta el móvil a Wi-Fi y al cargador. Guarda las ediciones y comprueba **Guardado en GitHub** antes de cerrar la app.
+4. En Ajustes de Android → Aplicaciones → Nuestro menú, pulsa **Forzar detención**, sin borrar almacenamiento ni caché.
+5. En la barra de direcciones de Chrome escribe `chrome://webapks`. Busca **Nuestro menú** y verifica que corresponde a `https://vicrg33.github.io/comidApp/`. Si ofrece **Update**, púlsalo; el estado puede pasar a **Pending**.
+6. Abre la app una vez, comprueba que carga y ciérrala; vuelve a forzar su detención. Espera unos minutos con Wi-Fi y cargador. Comprueba el resultado y acepta cualquier revisión de identidad ofrecida por Chrome.
+
+Si no aparece Nuestro menú, no hay botón Update o falla, anota únicamente esos mensajes y la versión de Chrome para continuar el diagnóstico. No compartas la página completa ni datos del token. Este procedimiento de diagnóstico de WebAPK está descrito por el [equipo de Chrome](https://web.dev/articles/manifest-updates#test-manifest-updates); su disponibilidad depende del navegador y la instalación. Todavía no se ha probado en el móvil del usuario.
 
 ## Qué se almacena en caché
 
@@ -49,7 +64,7 @@ Si la aplicación ya estaba abierta cuando falla la red, siguen vigentes las reg
 - Se omite un `id` explícito para que la identidad derive de `start_url`, conservando el subdirectorio. Un `id: "./"` se resolvería contra el origen y apuntaría a la raíz; se comprobó y corrigió durante la revisión real en Chrome.
 - `src/pwa.js`: instalación, instrucciones y actualización voluntaria.
 - `sw.js`: registro bajo la carpeta de la aplicación y aviso de navegación sin conexión.
-- `icons/`: mismo monograma del favicon existente, con el dibujo dentro de la zona segura para máscaras.
+- `icons/`: cara de gato en crema sobre verde oliva; SVG y PNG proceden de la misma geometría, dentro de la zona segura para máscaras.
 
 Los PNG pueden regenerarse sin instalar herramientas adicionales:
 

@@ -280,3 +280,9 @@ El código de notas llega al commit `25da821`; el plugin confirma el texto y el 
 ### Icono VP solicitado
 
 Sustituido el monograma por V y P en crema sobre verde oliva, manteniendo nombre, inicio y alcance de la aplicación. SVG y generador de PNG actualizados; iconos 192/512 y maskable con nombres nuevos `icon-vp-*` para que el cambio sea detectable en el manifiesto. Favicon VP con URL nueva y apple-touch-icon actualizado. Worker v4 preparado. Revisado visualmente el PNG generado. Los recursos anteriores se conservan sin referencias activas por compatibilidad con instalaciones previas. La actualización de identidad puede requerir aceptación del usuario en Chrome, separada de la actualización del código; documentado en PWA. Pendiente de subida y comprobación del icono en Android.
+
+### Cambio a gato y diagnóstico de instalación
+
+VP se publica en `4575387`; la ejecución Pages `46257281352` termina con success, confirmado por el plugin. Los PNG del repositorio coinciden con los locales. El usuario confirma que ve VP al abrir directamente el PNG en Chrome del móvil, pero la instalación conserva el icono antiguo incluso después de reinstalar por su cuenta. No se atribuye todavía a una causa concreta.
+
+El usuario sustituye su petición por un icono de gato y pide ayuda para que aparezca en la instalación. Se diseña una cara sencilla en crema y verde oliva, generando SVG y PNG desde una misma geometría. Nuevas URL `icon-cat-*` y `favicon-cat.svg`; las rutas anteriores también se actualizan al gato como compatibilidad. Se mantienen URL del manifiesto e identidad, inicio y alcance. Se prepara worker v5 y la prueba de retirada de cachés anteriores. PNG revisado visualmente. Instrucciones en PWA para revisar la identidad o solicitar actualización mediante chrome://webapks cuando exista esa opción, sin borrar datos ni volver a reinstalar. Pendientes subida y validación física del gato.

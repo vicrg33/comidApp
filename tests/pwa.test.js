@@ -74,7 +74,7 @@ function serviceWorker() {
   let offline=false;
   const self={registration:{scope:'https://example.test/comidApp/'},clients:{claim:async()=>{}},skipWaiting:async()=>{},addEventListener:(type,fn)=>listeners.set(type,fn)};
   const cache={put:async(url,response)=>puts.push(url),match:async()=>new Response('Aviso sin conexión')};
-  const caches={open:async()=>cache,keys:async()=>['otra-app','nuestro-menu-offline:/otra/:v0','nuestro-menu-offline:/comidApp/:v0','nuestro-menu-offline:/comidApp/:v1','nuestro-menu-offline:/comidApp/:v2','nuestro-menu-offline:/comidApp/:v3','nuestro-menu-offline:/comidApp/:v4'],delete:async key=>deleted.push(key)};
+  const caches={open:async()=>cache,keys:async()=>['otra-app','nuestro-menu-offline:/otra/:v0','nuestro-menu-offline:/comidApp/:v0','nuestro-menu-offline:/comidApp/:v1','nuestro-menu-offline:/comidApp/:v2','nuestro-menu-offline:/comidApp/:v3','nuestro-menu-offline:/comidApp/:v4','nuestro-menu-offline:/comidApp/:v5'],delete:async key=>deleted.push(key)};
   const fetch=async(request,options)=>{requests.push({request,options});if(offline)throw Error('Red caída');return new Response('Red actual');};
   vm.runInNewContext(readFileSync(new URL('../sw.js',import.meta.url),'utf8'),{self,caches,fetch,URL,Response});
   function navigation(url='https://example.test/comidApp/',extras={}) {
@@ -88,7 +88,7 @@ function serviceWorker() {
 test('El worker almacena solo el aviso y limpia únicamente sus cachés antiguas del mismo scope',async()=>{
   const s=serviceWorker();await s.lifecycle('install');await s.lifecycle('activate');
   assert.deepEqual(s.puts,['https://example.test/comidApp/offline.html']);
-  assert.deepEqual(s.deleted,['nuestro-menu-offline:/comidApp/:v0','nuestro-menu-offline:/comidApp/:v1','nuestro-menu-offline:/comidApp/:v2','nuestro-menu-offline:/comidApp/:v3']);
+  assert.deepEqual(s.deleted,['nuestro-menu-offline:/comidApp/:v0','nuestro-menu-offline:/comidApp/:v1','nuestro-menu-offline:/comidApp/:v2','nuestro-menu-offline:/comidApp/:v3','nuestro-menu-offline:/comidApp/:v4']);
 });
 test('El worker no interviene en JSON, escrituras, peticiones autenticadas ni otros orígenes',()=>{
   const s=serviceWorker();
