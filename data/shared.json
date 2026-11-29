@@ -6199,22 +6199,7 @@
             }
           }
         ],
-        "shopping": {
-          "schemaVersion": 1,
-          "signature": "[{\"id\":\"[\\\"chiken\\\",\\\"g\\\"]\",\"name\":\"chiken\",\"quantity\":200,\"unit\":\"g\"}]",
-          "items": [
-            {
-              "id": "[\"chiken\",\"g\"]",
-              "name": "chiken",
-              "quantity": 200,
-              "unit": "g",
-              "requiredQuantity": 200,
-              "override": false,
-              "bought": false,
-              "manual": false
-            }
-          ]
-        }
+        "shopping": null
       }
     }
   }
