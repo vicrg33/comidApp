@@ -8,7 +8,7 @@ La sincronización es automática. Para comprobar los cambios en ese momento, us
 
 Para añadir o editar recetas directamente en el archivo compartido, sigue el [tutorial de edición del JSON](docs/EDITAR_RECETAS_JSON.md).
 
-La sustitución solicitada por las 31 recetas del CSV de RecipeBox está preparada, pendiente de ejecutar la publicación desde PowerShell: [pasos y protecciones](docs/REEMPLAZAR_RECETARIO.md), [estimaciones y supuestos nutricionales](docs/ADAPTACION_RECIPEBOX.md).
+Las 31 recetas del CSV de RecipeBox están publicadas. Está preparada la reclasificación en las categorías originales, pendiente de ejecutar el modo `--categorias` desde PowerShell: [pasos y protecciones](docs/REEMPLAZAR_RECETARIO.md), [estimaciones, supuestos y categorías](docs/ADAPTACION_RECIPEBOX.md).
 
 Fase 5 validada y aprobada al solicitar la siguiente fase. Lectura/escritura real en GitHub, intercambio entre navegadores, conflictos y recuperación ante errores comprobados con el usuario; el plugin confirma el código y los datos publicados.
 

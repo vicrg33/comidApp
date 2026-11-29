@@ -171,3 +171,42 @@ Hojaldre 250 g; bandeja champiñones 250 g. Alternativas: se estima 1 ajo de 3 g
 ### Tortilla de patatas
 
 3–4 raciones: 3.5. Patatas 180 g/unidad; 4/5 huevos se interpreta como 4–5, base 4.5. AOVE retenido tras freír/escurrir 60 g, no todo el aceite de fritura. Queso/york opcionales excluidos.
+
+
+## Categorías asignadas
+
+Se usan las categorías originales. Postres (plural) se conserva; Primero, Segundo y Postre se retiran. Pizza Burrata queda en Otros porque no hay categoría de pizzas o masas.
+
+| Receta | Categorías |
+|---|---|
+| Alubias con setas | Legumbres, Verduras |
+| Alubias verdes en salsa | Verduras |
+| Arroz con tofu | Arroces, Legumbres, Verduras |
+| Arroz meloso de verduras | Arroces, Verduras |
+| Bizcocho de cacao | Postres |
+| Carne guisada | Carnes |
+| Champiñones en salsa | Verduras |
+| Chorizos al vino | Carnes |
+| Ensaladilla rusa | Ensaladas, Verduras, Pescados |
+| Garbanzos con callos | Legumbres, Carnes |
+| Mejillones a la marinera | Pescados |
+| Noodles con verduras | Pastas, Verduras |
+| Pizza Burrata | Otros |
+| Pollo asado al romero | Carnes |
+| Porrusalda | Sopas y cremas, Verduras |
+| Pulled pork | Carnes |
+| Quiche vegetal | Huevos, Verduras |
+| Ramen | Sopas y cremas, Pastas, Verduras |
+| Red velvet | Postres |
+| Salmorejo | Sopas y cremas, Verduras |
+| Salsa chimichurri | Otros |
+| Salsa Tzatziki | Otros |
+| Sepia al ajillo | Pescados |
+| Solomillo Wellington | Carnes |
+| Sopa de cebolla | Sopas y cremas |
+| Sopa de fideos china | Sopas y cremas, Pastas, Verduras |
+| Sopas de Ajo Diego | Sopas y cremas |
+| Sushi | Arroces, Pescados |
+| Tarta de queso | Postres |
+| Tartaleta de espinacas | Verduras |
+| Tortilla de patatas | Huevos, Verduras |

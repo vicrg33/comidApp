@@ -2,6 +2,14 @@
 
 ## Punto actual
 
+**Petición vigente: reclasificar las 31 recetas en las categorías originales y retirar Primero, Segundo y Postre del CSV.** Plugin confirma 31 recetas y categorías antiguas + CSV en data/shared.json, SHA 46ee7b131b7113bf7bceea1ccf541230908874d4. La sustitución anterior ya está publicada. Postres (plural) se conserva por ser categoría original; asignados bizcocho/tartas allí, salsas/pizza a Otros, sopas a Sopas y cremas, etc., con múltiples categorías cuando procede. Tabla completa en docs/ADAPTACION_RECIPEBOX.md.
+
+Implementados recipeCategories/categoriesForRecipe en preparar-recipebox y modo --categorias en publicar-recetario-recipebox, para cambiar solo etiquetas y lista de categorías sin sustituir ingredientes, pasos, nutrición ni ediciones de las recetas. Retira solo las tres categorías antiguas (y alias 1o/2o); conserva Postres y personalizadas. Las recetas del CSV se reconocen por nombre o ID estable aunque se haya cambiado su nombre. Menú/snapshots/compra intactos. Sin copia adicional, conforme petición previa.
+
+Vista previa comprobada contra shared.json local con 31 recetas; no cambia ningún otro campo de cada receta ni menu. Pendiente publicación desde PowerShell del usuario: Set-Location D:\comidApp\nuestro_menu y node scripts/publicar-recetario-recipebox.mjs --categorias --publicar. No hace falta reinstalar ni subir código de frontend para este cambio de datos. El CSV original ya no existe en la ruta original; el modo de categorías no lo necesita. No pedirlo ni reconstruirlo para esta tarea. No ejecutar sustitución completa otra vez.
+
+Los siguientes registros son anteriores a esta reclasificación.
+
 **Petición actual: reemplazar las 11 recetas compartidas por las 31 del CSV de RecipeBox.** El usuario confirma que el icono ya funciona; no seguir diagnosticándolo ni pedir versión de Chrome.
 
 Archivo fuente `D:\comidApp\export_myrecipebox_csv_2026-11-29.csv`, 31 recetas, SHA-256 f72b519e98e32a16bceb2efffad881cb5387da339daddb52f97904f99a928475. Usuario autoriza expresamente eliminar recetas y adaptarlas, estimando kcal y macros por ingredientes. No reabrir autorización de esa sustitución. Se ha aplicado la habilidad de hojas de cálculo solo a la lectura/adaptación del CSV, sin modificar la fuente ni crear un workbook no solicitado.

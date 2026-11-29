@@ -1,7 +1,46 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
-import { validateRecipe, validateRecipeState } from '../src/recipes.js';
+import { validateRecipe, validateRecipeState, initialCategories, key } from '../src/recipes.js';
+
+export const recipeCategories = {
+ 'Alubias con setas':['Legumbres','Verduras'],
+ 'Alubias verdes en salsa':['Verduras'],
+ 'Arroz con tofu':['Arroces','Legumbres','Verduras'],
+ 'Arroz meloso de verduras':['Arroces','Verduras'],
+ 'Bizcocho de cacao':['Postres'],
+ 'Carne guisada':['Carnes'],
+ 'Champiñones en salsa':['Verduras'],
+ 'Chorizos al vino':['Carnes'],
+ 'Ensaladilla rusa':['Ensaladas','Verduras','Pescados'],
+ 'Garbanzos con callos':['Legumbres','Carnes'],
+ 'Mejillones a la marinera':['Pescados'],
+ 'Noodles con verduras':['Pastas','Verduras'],
+ 'Pizza Burrata':['Otros'],
+ 'Pollo asado al romero':['Carnes'],
+ 'Porrusalda':['Sopas y cremas','Verduras'],
+ 'Pulled pork':['Carnes'],
+ 'Quiche vegetal':['Huevos','Verduras'],
+ 'Ramen':['Sopas y cremas','Pastas','Verduras'],
+ 'Red velvet':['Postres'],
+ 'Salmorejo':['Sopas y cremas','Verduras'],
+ 'Salsa chimichurri':['Otros'],
+ 'Salsa Tzatziki':['Otros'],
+ 'Sepia al ajillo':['Pescados'],
+ 'Solomillo Wellington':['Carnes'],
+ 'Sopa de cebolla':['Sopas y cremas'],
+ 'Sopa de fideos china':['Sopas y cremas','Pastas','Verduras'],
+ 'Sopas de Ajo Diego':['Sopas y cremas'],
+ 'Sushi':['Arroces','Pescados'],
+ 'Tarta de queso':['Postres'],
+ 'Tartaleta de espinacas':['Verduras'],
+ 'Tortilla de patatas':['Huevos','Verduras']
+};
+export const isRetiredCategory = category => ['primero','segundo','postre','1o','2o','1º','2º'].includes(key(category));
+export function categoriesForRecipe(recipe) {
+ const found=Object.entries(recipeCategories).find(([name])=>key(name)===key(recipe.name)||recipe.id===`recipebox-20261129-${createHash('sha256').update(name).digest('hex').slice(0,12)}`);
+ return found?[...found[1]]:recipe.categories.filter(category=>!isRetiredCategory(category));
+}
 
 // Herramienta de mantenimiento puntual, no importador de la interfaz.
 // P/HC/G aproximados por 100 g comestibles. Estimaciones genéricas propias,
@@ -96,7 +135,7 @@ export function prepareRecipes(text) {
  const rows=parseCsv(text);
  if(rows.length!==specs.length)throw new Error('El CSV no coincide con las 31 recetas revisadas. No se aplica una adaptación por posición a otro archivo.');
  const expected=['Alubias con setas','Alubias verdes en salsa','Arroz con tofu','Arroz meloso de verduras','Bizcocho de cacao','Carne guisada','Champiñones en salsa','Chorizos al vino','Ensaladilla rusa','Garbanzos con callos','Mejillones a la marinera','Noodles con verduras','Pizza Burrata','Pollo asado al romero','Porrusalda','Pulled pork','Quiche vegetal','Ramen','Red velvet','Salmorejo','Salsa chimichurri','Salsa Tzatziki','Sepia al ajillo','Solomillo Wellington','Sopa de cebolla','Sopa de fideos china','Sopas de Ajo Diego','Sushi','Tarta de queso','Tartaleta de espinacas','Tortilla de patatas'];
- const categories=['Primero','Segundo','Postre','Otros'];
+ const categories=[...initialCategories];
  const recipes=rows.map((row,i)=>{
   const name=row.title.trim();if(name!==expected[i])throw new Error(`La receta ${i+1} no coincide con la revisión.`);
   const spec=specs[i],count=spec.s||servings(row.quantity),totals=[0,0,0,0];
@@ -112,7 +151,7 @@ export function prepareRecipes(text) {
   const steps=row.instructions.replace(/^Î/,'').split(/\r?\n+/).map(s=>s.trim().replace(/^[-•]\s*/, '')).filter(Boolean);
   if(i===27)steps[steps.length-1]='Para pescado destinado a consumo crudo, usar producto previamente congelado apto para ese uso. En congelación doméstica, AESAN recomienda −20 °C o menos durante cinco días; las 48 horas del texto original se han corregido.';
   const recipe={id:`recipebox-20261129-${createHash('sha256').update(name).digest('hex').slice(0,12)}`,name,
-   categories:spec.c||row.categories.split(';').filter(Boolean),minutes:spec.m||Number(row.totalTime),servings:count,kcal,macros,
+   categories:[...recipeCategories[name]],minutes:spec.m||Number(row.totalTime),servings:count,kcal,macros,
    ingredients:spec.ing.map(({name,quantity,unit})=>({name,quantity,unit})),steps,
    nutritionEstimate:{method:'Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.',assumptions:spec.a,proteinGrams:totals[0],carbGrams:totals[1],fatGrams:totals[2],residualAlcoholGrams:totals[3]},
    importSource:{file:'export_myrecipebox_csv_2026-11-29.csv',originalServings:row.quantity,originalMinutes:row.totalTime,originalIngredients:row.ingredients,notes:row.notes||'',source:row.source||''}};
@@ -136,6 +175,8 @@ if(process.argv[1]===fileURLToPath(import.meta.url)) {
  'Se ha corregido únicamente la nota de sushi de 48 horas a la recomendación doméstica AESAN de cinco días a −20 °C o inferior: [AESAN](https://www.aesan.gob.es/AECOSAN/docs/documentos/publicaciones/seguridad_alimentaria/Triptico_anisakis_18.pdf).',
  '', '## Resultado por receta', '', '| Receta | Raciones base | Minutos | kcal/ración aprox. | P / HC / G (%) |', '|---|---:|---:|---:|---|',
  ...result.recipes.map(r=>`| ${r.name} | ${r.servings} | ${r.minutes} | ${r.kcal} | ${r.macros.map(n=>Number(n.toFixed(1))).join(' / ')} |`),
+ '', '## Categorías asignadas', '', 'Se retiran Primero, Segundo y Postre (singular). Se usan las categorías originales; Postres (plural) se conserva. La pizza queda en Otros porque no hay una categoría de pizzas o masas. Las categorías múltiples reflejan componentes principales, sin clasificar por cada condimento o guarnición menor.', '',
+ '| Receta | Categorías |', '|---|---|', ...result.recipes.map(r=>`| ${r.name} | ${r.categories.join(', ')} |`),
  '', '## Supuestos específicos', '', ...result.recipes.flatMap(r=>[`### ${r.name}`,'',r.nutritionEstimate.assumptions,''])];
  writeFileSync(new URL('../docs/ADAPTACION_RECIPEBOX.md',import.meta.url),report.join('\n'));
  console.log(`Preparadas ${result.recipes.length} recetas. Revisa docs/ADAPTACION_RECIPEBOX.md antes de publicar.`);

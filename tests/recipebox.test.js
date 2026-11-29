@@ -1,11 +1,22 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { parseCsv, prepareRecipes } from '../scripts/preparar-recipebox.mjs';
-import { replaceRecipeBook } from '../scripts/publicar-recetario-recipebox.mjs';
+import { replaceRecipeBook, reassignRecipeCategories } from '../scripts/publicar-recetario-recipebox.mjs';
 import { emptyShared } from '../src/shared-state.js';
 import { emptyWeek, planDish } from '../src/menu.js';
 
 const recipe=(id)=>({id,name:id,minutes:10,servings:2,kcal:200,macros:[20,50,30],categories:['Otros'],ingredients:[{name:'arroz',quantity:100,unit:'g'}],steps:['Cocer.']});
+test('Reclasificar retira solo categorías antiguas y conserva recetas editadas, nutrición y menú',()=>{
+ const old=emptyShared();
+ old.recipes={schemaVersion:1,categories:['Primero','Segundo','Postre','Postres','Otros','Personal'],recipes:[{...recipe('sushi'),name:'Sushi',categories:['Segundo'],kcal:777},{...recipe('tarta'),name:'Tarta de queso',categories:['Postre']},{...recipe('personal'),categories:['Personal']}],seedBatches:['previo']};
+ const saved=structuredClone(old),next=reassignRecipeCategories(old);
+ assert.deepEqual(old,saved);assert.deepEqual(next.menu,old.menu);
+ assert.ok(['Primero','Segundo','Postre'].every(c=>!next.recipes.categories.includes(c)));
+ assert.ok(next.recipes.categories.includes('Postres'));assert.ok(next.recipes.categories.includes('Personal'));
+ assert.deepEqual(next.recipes.recipes.map(r=>r.categories),[['Arroces','Pescados'],['Postres'],['Personal']]);
+ for(let i=0;i<old.recipes.recipes.length;i++)assert.deepEqual({...next.recipes.recipes[i],categories:old.recipes.recipes[i].categories},old.recipes.recipes[i]);
+ assert.deepEqual(reassignRecipeCategories(next),next);
+});
 test('RecipeBox conserva comas, saltos, comillas y campos vacíos del CSV',()=>{
  const rows=parseCsv('\uFEFFtitle,ingredients,instructions,notes\r\n"Receta, uno","- 1 tomate\n- \"\"sal\"\"","Cocer, servir",\r\n');
  assert.deepEqual(rows,[{title:'Receta, uno',ingredients:'- 1 tomate\n- "sal"',instructions:'Cocer, servir',notes:''}]);

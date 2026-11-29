@@ -2,6 +2,21 @@
 
 Petición del usuario: eliminar las recetas actuales y sustituirlas por las del archivo `D:\comidApp\export_myrecipebox_csv_2026-11-29.csv`, adaptando el formato y estimando nutrición por ingredientes. No se añade una función de importación a la interfaz.
 
+## Actualización de categorías tras la importación
+
+Las 31 recetas ya están en GitHub, verificadas mediante el plugin. El usuario solicita retirar Primero, Segundo y Postre del CSV y usar las categorías originales. Postres (plural), la categoría original, se conserva para bizcocho y tartas. Asignaciones completas en [ADAPTACION_RECIPEBOX.md](ADAPTACION_RECIPEBOX.md).
+
+Para aplicar **solo categorías**, sincronizar y cerrar la app y ejecutar:
+
+```powershell
+Set-Location D:\comidApp\nuestro_menu
+node scripts/publicar-recetario-recipebox.mjs --categorias --publicar
+```
+
+El modo `--categorias` no necesita el CSV, no reimporta recetas y conserva identificadores, nombres editados, cantidades, pasos, nutrición, menú y compra. Descarga main antes de trabajar y hace push sin force. No crea copia adicional. El resultado esperado es **Categorías publicadas: 31 recetas conservadas, sin modificar ingredientes ni nutrición.** No ejecutar el modo de sustitución completo para este cambio.
+
+El CSV original ya no está en la ruta anterior durante esta actualización; no se ha recreado ni se necesita para reclasificar. Para una importación futura sí habrá que proporcionar de nuevo el archivo revisado.
+
 ## Preparación realizada
 
 Se han preparado y validado 31 recetas. El informe [ADAPTACION_RECIPEBOX.md](ADAPTACION_RECIPEBOX.md) describe kcal, porcentajes P/HC/G, raciones y supuestos de cantidades. Los perfiles nutricionales son estimaciones genéricas propias, sin analíticas ni etiquetas de las marcas. Se han conservado las raciones abundantes de origen; no reducir las kcal solo porque parezcan altas.
