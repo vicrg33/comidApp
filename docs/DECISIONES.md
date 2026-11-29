@@ -52,3 +52,9 @@ El usuario confirma que ya funciona el icono y solicita sustituir todas las rece
 El usuario pide expresamente no guardar copia de las recetas anteriores. Se elimina la copia adicional del proceso de sustitución y el archivo local de diagnóstico que contenía la versión remota anterior. Se conserva el historial Git ya existente y los snapshots del menú conforme a los acuerdos.
 
 El usuario solicita retirar Primero, Segundo y Postre del CSV y asignar las recetas a las categorías originales según criterio del agente. Se conserva Postres (plural), se permiten categorías múltiples y no se crean categorías nuevas. Se prepara una actualización exclusiva de categorías, conservando cualquier edición posterior de ingredientes o nutrición.
+
+El usuario solicita un único MJS para publicar código y recetas si tiene sentido. Se unifica la entrada en subir-github.mjs, que admite el JSON local validado y avances remotos seguros. Importación del CSV y reclasificación quedan como opciones explícitas del mismo comando, nunca como efectos de una subida normal. Se elimina el publicador separado; preparar-recipebox queda como módulo interno de adaptación. No se añade sincronización destructiva ni copias adicionales.
+
+## Platos listos SIN RECETA desde platos.csv
+
+Los platos con la marca SIN RECETA conservan esa expresión al final del nombre y usan `isPreparedMeal: true`, `minutes: null`, `ingredients: []` y `steps: []`. Deben tener categoría y estimación nutricional por ración. El recetario y el detalle del menú indican que ya están preparados; se pueden añadir al planificador y sus ingredientes vacíos no generan compra. El modelo y las vistas distinguen explícitamente este caso de una receta incompleta.

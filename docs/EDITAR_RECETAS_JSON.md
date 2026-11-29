@@ -126,7 +126,7 @@ Este comando comprueba la sintaxis JSON y las reglas del modelo compartido: rece
 
 Si muestra un error, corrígelo antes de continuar. La validación no confirma que las instrucciones culinarias o las kcal introducidas sean correctas: esos datos los introduces tú.
 
-## 5. Revisa el cambio, crea el commit y haz push
+## 5. Revisa y publica con el comando único
 
 Revisa qué has cambiado:
 
@@ -136,21 +136,13 @@ git diff -- data/shared.json
 
 Al añadir recetas, comprueba que se conservan las anteriores y que no has eliminado ni alterado accidentalmente el menú o la compra.
 
-Prepara únicamente el archivo de datos y revisa los archivos preparados:
+Con el índice de Git vacío (sin archivos preparados de otro trabajo), ejecuta:
 
 ```powershell
-git add -- data/shared.json
-git diff --cached --name-only
+node scripts/subir-github.mjs
 ```
 
-Para este trabajo debe aparecer únicamente `data/shared.json`. Después:
-
-```powershell
-git commit -m "Añadir recetas al recetario"
-git push origin main
-```
-
-Espera a que termine correctamente el push. Este proceso utiliza la autenticación normal de Git; no pongas el PAT de la aplicación en comandos, archivos ni URLs.
+El comando valida el JSON, recoge avances remotos cuando es seguro, prepara los cambios de código y datos, crea un commit y hace push. No repite la importación del CSV ni reclasifica automáticamente. Espera a que termine correctamente. Usa la autenticación normal de Git; no pongas el PAT de la aplicación en comandos, archivos ni URLs. Más opciones en [REEMPLAZAR_RECETARIO.md](REEMPLAZAR_RECETARIO.md).
 
 Si el push se rechaza porque GitHub tiene cambios más recientes, **no uses `--force`**. Hay que integrar ambas versiones conservando los datos. Detente y revisa el error antes de ejecutar más comandos.
 
@@ -174,7 +166,7 @@ Sincronizar y cerrar la aplicación en ambos dispositivos
 → editar data/shared.json, dentro de recipes.recipes
 → validar
 → revisar el diff
-→ git add, commit y push
+→ node scripts/subir-github.mjs
 → abrir la aplicación y sincronizar
 ```
 

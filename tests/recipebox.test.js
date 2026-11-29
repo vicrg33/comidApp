@@ -1,7 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { parseCsv, prepareRecipes } from '../scripts/preparar-recipebox.mjs';
-import { replaceRecipeBook, reassignRecipeCategories } from '../scripts/publicar-recetario-recipebox.mjs';
+import { parseCsv, prepareRecipes, replaceRecipeBook, reassignRecipeCategories } from '../scripts/preparar-recipebox.mjs';
 import { emptyShared } from '../src/shared-state.js';
 import { emptyWeek, planDish } from '../src/menu.js';
 

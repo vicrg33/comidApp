@@ -1,63 +1,58 @@
-# Sustituir el recetario por el CSV de RecipeBox
+# Un solo comando para publicar código y recetas
 
-Petición del usuario: eliminar las recetas actuales y sustituirlas por las del archivo `D:\comidApp\export_myrecipebox_csv_2026-11-29.csv`, adaptando el formato y estimando nutrición por ingredientes. No se añade una función de importación a la interfaz.
+## Uso habitual
 
-## Actualización de categorías tras la importación
-
-Las 31 recetas ya están en GitHub, verificadas mediante el plugin. El usuario solicita retirar Primero, Segundo y Postre del CSV y usar las categorías originales. Postres (plural), la categoría original, se conserva para bizcocho y tartas. Asignaciones completas en [ADAPTACION_RECIPEBOX.md](ADAPTACION_RECIPEBOX.md).
-
-Para aplicar **solo categorías**, sincronizar y cerrar la app y ejecutar:
+Desde PowerShell:
 
 ```powershell
 Set-Location D:\comidApp\nuestro_menu
-node scripts/publicar-recetario-recipebox.mjs --categorias --publicar
+node scripts/subir-github.mjs
 ```
 
-El modo `--categorias` no necesita el CSV, no reimporta recetas y conserva identificadores, nombres editados, cantidades, pasos, nutrición, menú y compra. Descarga main antes de trabajar y hace push sin force. No crea copia adicional. El resultado esperado es **Categorías publicadas: 31 recetas conservadas, sin modificar ingredientes ni nutrición.** No ejecutar el modo de sustitución completo para este cambio.
+Publica los cambios pendientes de código, documentación y `data/shared.json` juntos. No necesitas otro publicador ni hacer git add, commit o push por separado. No vuelve a importar el CSV ni reclasifica recetas en una subida normal.
 
-El CSV original ya no está en la ruta anterior durante esta actualización; no se ha recreado ni se necesita para reclasificar. Para una importación futura sí habrá que proporcionar de nuevo el archivo revisado.
+Las recetas editadas desde la app se sincronizan directamente, sin ejecutar este comando. Si las editas en el JSON del ordenador, usa este mismo comando para subirlas. Antes de editarlo, sincroniza la app y descarga los últimos datos como explica [EDITAR_RECETAS_JSON.md](EDITAR_RECETAS_JSON.md). Mientras publiques cambios de datos, guarda las ediciones de la app y ciérrala para reducir escrituras simultáneas.
 
-## Preparación realizada
+La herramienta descarga main y lo incorpora mediante fast-forward cuando no hay divergencia. Conserva los datos remotos si no los has editado en local. Si tanto el móvil como el ordenador cambiaron shared.json desde la versión común, se detiene por defecto. Si has revisado las diferencias y autorizas que el JSON local reemplace el remoto, puedes usar `--preferir-local`: primero incorpora el commit remoto mediante fast-forward, restaura tu JSON local completo y lo publica en el commit siguiente. No fuerza la rama ni descarta el historial remoto. Si las ramas divergieron o hay solapamiento de otros archivos, sigue deteniéndose.
 
-Se han preparado y validado 31 recetas. El informe [ADAPTACION_RECIPEBOX.md](ADAPTACION_RECIPEBOX.md) describe kcal, porcentajes P/HC/G, raciones y supuestos de cantidades. Los perfiles nutricionales son estimaciones genéricas propias, sin analíticas ni etiquetas de las marcas. Se han conservado las raciones abundantes de origen; no reducir las kcal solo porque parezcan altas.
+Comprueba el modelo compartido, las rutas previstas y posibles credenciales; exige el repositorio y rama acordados y el índice de Git vacío. Incluye eliminaciones de herramientas antiguas, pero impide borrar el documento compartido completo. No usa force ni crea copias adicionales del recetario. Un push rechazado deja el commit local disponible para reconciliarlo.
 
-`scripts/preparar-recipebox.mjs` lee el CSV UTF-8 con campos entrecomillados, comas, saltos de línea y comillas escapadas. La adaptación está revisada para este archivo concreto: comprueba su SHA-256 y títulos; otro CSV requiere revisión. Conserva instrucciones, ingredientes originales y metadatos útiles dentro de cada receta, además de los ingredientes normalizados. La preparación está en `.local/recipebox-replacement.json` y no se publica como archivo independiente.
-
-La vista previa validada pasa de 11 a 31 recetas y conserva íntegramente la semana compartida. **La vista previa no acredita publicación**. La sustitución real se realiza con la última versión remota al ejecutar el paso siguiente.
-
-## Publicar desde PowerShell del usuario
-
-Antes de ejecutar, terminar las ediciones de la app, esperar **Guardado en GitHub** y cerrarla durante la sustitución. No borrar datos ni desinstalar.
-
-Desde otra terminal PowerShell:
+## Comprobar sin publicar
 
 ```powershell
-Set-Location D:\comidApp\nuestro_menu
-git pull --ff-only origin main
-if ($LASTEXITCODE -eq 0) { node scripts/subir-github.mjs }
-if ($LASTEXITCODE -eq 0) { node scripts/publicar-recetario-recipebox.mjs --publicar }
+node scripts/subir-github.mjs --comprobar
 ```
 
-La primera subida publica los cambios de interfaz y herramientas; no sustituye el JSON. La segunda herramienta hace la sustitución de datos y crea un commit separado. El resultado esperado es **Recetario publicado: 31 recetas. Menú y compra conservados.** Si un comando falla, detenerse y revisar su mensaje; no usar `--force` ni ejecutar los siguientes manualmente para saltar el error.
+Consulta GitHub y valida los cambios; no prepara archivos, modifica el árbol de trabajo, crea commits ni hace push. No ejecuta las pruebas del proyecto: para ellas, usa `npm.cmd run check` y `npm.cmd test`.
 
-La integración GitHub sigue rechazando escrituras con 403 y la terminal del agente no accede a GitHub. Estos comandos usan la autenticación habitual de Git en la terminal del usuario. No poner el PAT de la aplicación en comandos ni chat.
+Para comprobar una publicación que conserva el JSON local frente a cambios remotos:
 
-## Protecciones de la herramienta
+```powershell
+node scripts/subir-github.mjs --comprobar --preferir-local
+```
 
-- Comprueba archivo revisado, modelo, repositorio y rama, índice vacío y ausencia de cambios locales previos en `data/shared.json`.
-- Descarga main y solo permite incorporación fast-forward. Exige no tener commits locales pendientes antes del commit de datos.
-- Conserva categorías previas y marcadores de ejemplos; sustituye solo la lista de recetas y añade las categorías y marcador de esta carga.
-- Conserva todo `menu`, incluyendo personas, semanas, notas, snapshots y compra. Los platos planificados no se sustituyen por las recetas nuevas.
-- Por petición expresa del usuario, no guarda ninguna copia adicional del recetario anterior. El historial ya existente de GitHub se conserva, sin reescribirlo.
-- Valida el documento completo, prepara y crea un commit únicamente para `data/shared.json`, y hace push sin force. Si otro dispositivo avanza main, el push se rechaza; conservar todo y revisar el conflicto.
-- Si ya está aplicada exactamente la adaptación, no crea otro commit. No ejecutar otra vez después de editar las recetas nuevas: volvería a sustituirlas por esta versión del CSV.
+Publica después con `node scripts/subir-github.mjs --preferir-local`.
 
-Para una comprobación sin publicar, ejecutar `node scripts/publicar-recetario-recipebox.mjs`. Genera únicamente una vista previa en `.local` tras leer GitHub.
+## Operaciones puntuales de recetas
 
-## Verificar en la app
+El publicador anterior `publicar-recetario-recipebox.mjs` se ha retirado. Sus operaciones son opciones explícitas del mismo comando:
 
-Cuando termine la subida, volver a abrir la aplicación. Pulsar **Actualizar aplicación** si se ofrece para cargar el aviso de nutrición estimada. Después cerrar formularios y pulsar **Sincronizar ahora**.
+| Operación | Comando |
+|---|---|
+| Publicar cambios habituales | `node scripts/subir-github.mjs` |
+| Reclasificar recetas existentes | `node scripts/subir-github.mjs --categorias` |
+| Sustituir el recetario por el CSV revisado | `node scripts/subir-github.mjs --recipebox` |
 
-Comprobar 31 recetas, categorías Primero/Segundo/Postre/Otros, ingredientes, raciones y aviso de estimación en el detalle. Revisar las recetas con cantidades asumidas antes de planificar. Comprobar que menú, notas y compra siguen como estaban. Si aparece un conflicto, revisar ambas versiones sin elegir a ciegas.
+Se puede añadir `--comprobar` a cualquiera de las opciones para validarla sin aplicarla. Las dos operaciones puntuales son excluyentes entre sí.
 
-Los cambios exclusivos de datos no requieren otro despliegue de Pages ni reinstalar la aplicación. El aviso de interfaz sí acompaña una versión de frontend (worker v6). La nutrición no se recalcula al editar ingredientes: conserva el funcionamiento manual acordado.
+`--categorias` conserva identificadores, ediciones, ingredientes, pasos y nutrición; retira Primero/Segundo/Postre y utiliza las categorías originales. Postres (plural) se conserva. No necesita el CSV.
+
+`--recipebox` sustituye toda la lista de recetas por las 31 adaptadas de `D:\comidApp\export_myrecipebox_csv_2026-11-29.csv`. Requiere ese archivo exacto revisado, con su SHA-256. No lo uses para subir ediciones posteriores: las sustituiría por la adaptación inicial. El CSV ya no está en la ruta original; solo hace falta recuperarlo si se solicita repetir esa importación.
+
+Ambas opciones conservan menú, compra y snapshots. Las estimaciones y asignaciones iniciales están en [ADAPTACION_RECIPEBOX.md](ADAPTACION_RECIPEBOX.md). El módulo `preparar-recipebox.mjs` contiene la lógica de esa adaptación; no es otro publicador que debas ejecutar.
+
+## Después de publicar
+
+Para cambios de datos, abrir la app y sincronizar. Para cambios de frontend, esperar el despliegue de Actions y actualizar la aplicación cuando lo ofrezca. No hay que reinstalar. Los commits exclusivos de datos no despliegan Pages.
+
+La subida utiliza la autenticación normal de Git desde la terminal del usuario. No introducir el PAT de la aplicación en comandos ni archivos. El plugin GitHub permite verificar datos y código; sus escrituras siguen rechazadas con 403, y la terminal del agente no alcanza GitHub.

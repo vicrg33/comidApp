@@ -11,11 +11,10 @@ La fase 6 está aprobada. El usuario confirma la subida y apertura de **https://
 
    ```powershell
    Set-Location D:\comidApp\nuestro_menu
-   git pull --ff-only origin main
-   if ($LASTEXITCODE -eq 0) { node scripts/subir-github.mjs }
+   node scripts/subir-github.mjs
    ```
 
-   La subida usa la autenticación habitual de Git; no pongas el PAT de la aplicación en comandos. Si hay divergencia o error, detente y revisa el mensaje, sin usar `--force`. La herramienta conserva `data/shared.json` y su historial. El `if` evita subir si falla la incorporación de cambios remotos.
+   El mismo comando publica código y cambios locales del JSON; recoge avances remotos mediante fast-forward cuando es seguro y valida los datos. Si hay cambios locales y remotos simultáneos en el JSON, se detiene para revisarlos. No repite importaciones de recetas automáticamente. Usa la autenticación habitual de Git; no pongas el PAT de la aplicación en comandos ni uses `--force`. Detalles en [REEMPLAZAR_RECETARIO.md](REEMPLAZAR_RECETARIO.md).
 3. Abre [Actions](https://github.com/vicrg33/comidApp/actions) y espera a que **Publicar web en Pages** termine en verde. Si la primera ejecución ocurrió antes de activar Pages y falló, entra en ese workflow y usa **Run workflow → main → Run workflow** después del paso 1.
 4. Abre **https://vicrg33.github.io/comidApp/** y comprueba las tres pestañas y Ajustes. Si muestra 404 mientras se está publicando, espera a que termine la ejecución y vuelve a cargar.
 

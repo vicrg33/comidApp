@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { aggregate,generate,manualItem,editQuantity,restoreQuantity,formatAmount,shareText,signature } from '../src/shopping.js';
-import { emptyWeek,planDish,openMenuStore,weekKey } from '../src/menu.js';
+import { emptyWeek,planDish,openMenuStore,weekKey,validateMenuState } from '../src/menu.js';
 function recipe(ingredients) {return {id:'r',name:'Plato',minutes:10,servings:4,kcal:400,macros:[20,50,30],categories:['Otros'],steps:['Preparar.'],ingredients};}
 function planned(ingredients) {const w=emptyWeek();w.days[0].lunch.dishes=[planDish(recipe(ingredients),2,'d')];return w;}
 const ingredient=(name,quantity,unit)=>({name,quantity,unit});
@@ -16,6 +16,12 @@ test('Separa unidades incompatibles y agrupa al gusto sin número',()=>{
 test('Fuera de casa no genera compra y no se redondea antes de sumar',()=>{
  const w=planned([ingredient('arroz',1,'g'),ingredient('arroz',1,'g'),ingredient('arroz',1,'g')]);w.days[0].lunch.dishes[0].servings=1/3;
  assert.equal(aggregate(w)[0].quantity,.25);w.days[0].lunch.outside=true;assert.deepEqual(aggregate(w),[]);
+});
+test('Comidas preparadas se pueden planificar y no generan ingredientes de compra',()=>{
+ const ready={id:'ready',name:'Croquetas SIN RECETA',isPreparedMeal:true,minutes:null,servings:1,kcal:450,macros:[11.7,37.8,50.5],categories:['Otros'],ingredients:[],steps:[]};
+ const w=emptyWeek();w.days[0].lunch.dishes=[planDish(ready,2,'ready-dish')];
+ validateMenuState({schemaVersion:1,defaultPeople:2,weeks:{'2026-11-23':w}});
+ assert.deepEqual(aggregate(w),[]);assert.deepEqual(generate(w).items,[]);
 });
 test('Regenerar conserva manuales, restablece cantidades y desmarca aumentos y disminuciones',()=>{
  const w=planned([ingredient('arroz',1000,'g')]);let list=generate(w);list.items[0].bought=true;assert.equal(generate(w,list).items[0].bought,true);

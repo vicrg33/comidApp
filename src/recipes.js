@@ -9,7 +9,9 @@ export function validateRecipe(input, categories, existing = []) {
   const recipe = structuredClone(input);
   recipe.name = clean(recipe.name);
   if (!recipe.name) throw new Error('Escribe el nombre de la receta.');
-  if (!Number.isFinite(recipe.minutes) || recipe.minutes <= 0) throw new Error('El tiempo debe ser mayor que cero.');
+  if (recipe.isPreparedMeal !== undefined && typeof recipe.isPreparedMeal !== 'boolean') throw new Error('El tipo de plato no es válido.');
+  const preparedMeal = recipe.isPreparedMeal === true;
+  if (preparedMeal ? recipe.minutes !== null : (!Number.isFinite(recipe.minutes) || recipe.minutes <= 0)) throw new Error('El tiempo debe ser mayor que cero.');
   if (!Number.isFinite(recipe.servings) || recipe.servings <= 0) throw new Error('Las raciones originales deben ser mayores que cero.');
   if (!Number.isFinite(recipe.kcal) || recipe.kcal <= 0) throw new Error('Introduce las kcal por ración, mayores que cero.');
   if (!Array.isArray(recipe.macros) || recipe.macros.length !== 3 || recipe.macros.some(value => !Number.isFinite(value) || value < 0 || value > 100)) throw new Error('Cada porcentaje debe estar entre 0 y 100.');
@@ -18,7 +20,7 @@ export function validateRecipe(input, categories, existing = []) {
   recipe.macros = recipe.macros.map(value => value * 100 / total);
   if (!Array.isArray(recipe.categories) || !recipe.categories.length || recipe.categories.some(category => !categories.includes(category))) throw new Error('Selecciona al menos una categoría válida.');
   recipe.categories = [...new Set(recipe.categories)];
-  if (!Array.isArray(recipe.ingredients) || !recipe.ingredients.length) throw new Error('Añade al menos un ingrediente.');
+  if (!Array.isArray(recipe.ingredients) || (preparedMeal ? recipe.ingredients.length !== 0 : !recipe.ingredients.length)) throw new Error(preparedMeal ? 'Una comida preparada no puede tener ingredientes.' : 'Añade al menos un ingrediente.');
   const canonical = new Map(existing.flatMap(item => item.ingredients).map(item => [key(item.name), item.name]));
   recipe.ingredients = recipe.ingredients.map(item => {
     const name = clean(item.name);
@@ -29,7 +31,7 @@ export function validateRecipe(input, categories, existing = []) {
     return { name: normalized, quantity: item.unit === 'al gusto' ? null : item.quantity, unit: item.unit };
   });
   recipe.steps = recipe.steps.map(clean);
-  if (!recipe.steps.length || recipe.steps.some(step => !step)) throw new Error('Escribe todos los pasos de preparación.');
+  if (preparedMeal ? recipe.steps.length !== 0 : (!recipe.steps.length || recipe.steps.some(step => !step))) throw new Error(preparedMeal ? 'Una comida preparada no puede tener pasos de preparación.' : 'Escribe todos los pasos de preparación.');
   return recipe;
 }
 

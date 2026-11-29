@@ -1,6 +1,30 @@
+## Estado actual (2026-11-29): reconstrucción del recetario
+
+El JSON completo perdido no se pudo recuperar; se conservan dos copias locales: la base de 31 recetas anterior a la reconstrucción (`.local/backup-shared-antes-reconstruccion-31-recetas.json`, SHA-256 `22ACE3204BA9615C7878B2C95788E06FB81C80B942393FD629B7D1A7CD70E35A`) y el JSON reconstruido de 111 recetas listo para subir (`.local/backup-shared-reconstruido-111-recetas.json`, SHA-256 `29779BF9AF441FE94D04478BA6044774AD5E9951A94D2373A13BFC4F98A9A2F1`). Se reconstruyó `data/shared.json` con la base, las 84 filas de `D:\comidApp\platos.csv`, sus anotaciones y este registro. Conserva el menú/snapshots/compra de la copia sin cambios. El resultado correcto es **111 recetas**: 31 existentes, 6 registros reutilizados/actualizados y 80 platos nuevos contando las dos variantes adicionales de «Carne a la plancha». Por ello se corrige el recuento previo de 112. La redacción y algunas cantidades son una reconstrucción, no una restauración byte a byte del archivo perdido.
+
+La vista previa y `data/shared.json` pasan `validateShared`: 111 recetas, todas con nutrición y categoría; 13 comidas preparadas sin ingredientes, pasos ni tiempo; porcentajes P/HC/G válidos; kcal a menos del 15 % de la energía 4/4/9; nombres exactos únicos; menú idéntico a la copia. Las verduras enteras se expresan en unidades/fracciones cuando es práctico y se unificaron nombres de ingredientes habituales. «Ramen» y «Ramen SIN RECETA» se mantienen como opciones distintas (receta elaborada y comida preparada). Verificación completa: `npm.cmd run check`, `npm.cmd test` (66/66) y `npm.cmd run build` pasan.
+
+La copia de 31 recetas se conserva. GitHub no se ha modificado. El usuario autorizó publicar el estado local en lugar del `shared.json` remoto; para subir los cambios desde la terminal PowerShell autenticada, seguir el comando al final de esta fase después de validar. El plugin GitHub se usará para confirmar el resultado remoto cuando esté publicado. No ejecutar `git push --force`.
+
+Subida pendiente desde PowerShell (mantén intactos los datos locales y no ejecutes `git pull` antes):
+
+Corregido el fallo real de `git merge`: después de restaurar temporalmente shared.json, Git conservaba estadísticas desactualizadas del índice. `git update-index --refresh` permitió el fast-forward local a `ae55dca`; el JSON reconstruido se restituyó mediante finally y mantiene SHA-256 `29779BF9AF441FE94D04478BA6044774AD5E9951A94D2373A13BFC4F98A9A2F1`. El publicador incluye ahora ese refresco y restaura el JSON en finally, incluso si falla la integración. No se ha hecho push durante este diagnóstico.
+
+```powershell
+Set-Location D:\comidApp\nuestro_menu
+node scripts/subir-github.mjs --preferir-local
+```
+
+El script valida el JSON, incorpora `main` mediante fast-forward cuando es seguro, conserva el `shared.json` local autorizado y publica el código/documentación/datos sin force. Si vuelve a detenerse, copia el mensaje completo de Git; no ejecutes `git merge` manual ni uses `--force`.
 # Continuación de comidApp
 
 ## Punto actual
+
+**Petición vigente: unificar la publicación de código y recetas en un solo comando.** Implementado en scripts/subir-github.mjs. Uso normal: node scripts/subir-github.mjs; incluye cambios locales de data/shared.json junto al código, valida modelo y credenciales, recoge avances remotos mediante fast-forward cuando es seguro y sube sin force. Si local y remoto cambiaron shared.json, se detiene sin sobrescribir; si ramas divergen o Git ve solapamientos, también se detiene. No crea copias adicionales.
+
+Opciones puntuales: --categorias para reclasificar; --recipebox para sustituir desde el CSV original exacto si se vuelve a proporcionar. Ninguna se ejecuta automáticamente. --comprobar combina con ellas y no modifica archivos/index/commits ni publica. Se ha retirado scripts/publicar-recetario-recipebox.mjs; sus funciones puras quedan en preparar-recipebox.mjs y sus efectos Git están unificados en subir-github. Este último sabe publicar eliminaciones de archivos rastreados, por lo que su propia subida retirará el publicador antiguo del remoto.
+
+Git local mostraba categoría aplicada en 5cf6eab al empezar: las 31 recetas ya están importadas y reclasificadas. No volver a importar/reclasificar con el comando normal. Guías activas README, PUBLICAR, REEMPLAZAR_RECETARIO y EDITAR_RECETAS_JSON actualizadas. Los registros siguientes describen tareas anteriores y comandos retirados, no el próximo paso. Pendiente subir estos cambios desde la terminal del usuario con el comando normal y verificar con plugin. Sin cambios en frontend ni worker por esta unificación.
 
 **Petición vigente: reclasificar las 31 recetas en las categorías originales y retirar Primero, Segundo y Postre del CSV.** Plugin confirma 31 recetas y categorías antiguas + CSV en data/shared.json, SHA 46ee7b131b7113bf7bceea1ccf541230908874d4. La sustitución anterior ya está publicada. Postres (plural) se conserva por ser categoría original; asignados bizcocho/tartas allí, salsas/pizza a Otros, sopas a Sopas y cremas, etc., con múltiples categorías cuando procede. Tabla completa en docs/ADAPTACION_RECIPEBOX.md.
 

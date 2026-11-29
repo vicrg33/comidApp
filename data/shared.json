@@ -86,38 +86,18 @@
         "categories": [
           "Verduras"
         ],
-        "minutes": 20,
+        "minutes": 30,
         "servings": 2,
-        "kcal": 470,
+        "kcal": 180,
         "macros": [
-          10,
-          52.3,
-          37.7
+          10.5,
+          62.2,
+          27.3
         ],
         "ingredients": [
           {
-            "name": "aceite de oliva virgen extra",
-            "quantity": 20,
-            "unit": "g"
-          },
-          {
-            "name": "diente de ajo",
-            "quantity": 2,
-            "unit": "unidades"
-          },
-          {
-            "name": "cebolla",
-            "quantity": 0.5,
-            "unit": "unidades"
-          },
-          {
             "name": "judías verdes",
             "quantity": 250,
-            "unit": "g"
-          },
-          {
-            "name": "hueso de jamón o panceta (estimado como panceta)",
-            "quantity": 40,
             "unit": "g"
           },
           {
@@ -131,12 +111,32 @@
             "unit": "unidades"
           },
           {
-            "name": "pimienta",
+            "name": "diente de ajo",
+            "quantity": 2,
+            "unit": "unidades"
+          },
+          {
+            "name": "cebolla",
+            "quantity": 0.5,
+            "unit": "unidades"
+          },
+          {
+            "name": "hueso de jamón o panceta (estimado como panceta)",
+            "quantity": 40,
+            "unit": "g"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 20,
+            "unit": "g"
+          },
+          {
+            "name": "pimentón",
             "quantity": null,
             "unit": "al gusto"
           },
           {
-            "name": "pimentón",
+            "name": "pimienta",
             "quantity": null,
             "unit": "al gusto"
           },
@@ -147,23 +147,16 @@
           }
         ],
         "steps": [
-          "Se sofrie el ajo con la cebolla en la cazuela bien picados. Se lavan, quitan las puntas y cortan en cachos las alubias verdes y se echan a rehogar con el ajo y la cebolla. Se cachelan las patatas y tambien a rehogar. Lo mismo con las zanahorias, que también estarán en cachitos. Cuando se haya rehogado un poco, echamos un poco de sal, pimentón, pimienta, una cayena y el hueso de jamon, llenamos de agua hasta que cubra y a cocer en la olla express unos 15 minutos. Al abrir la olla se tira el hueso."
+          "Cuece las judías verdes, patatas y zanahorias troceadas hasta que estén tiernas.",
+          "Sofríe ajo y cebolla con el aceite, añade panceta y pimentón, y mezcla con las verduras."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
-          "assumptions": "Patata 180 g/unidad; zanahoria 80 g/unidad; AOVE 20 g. Se estima panceta 40 g como alternativa al hueso retirado: con hueso solo, la energía real puede ser menor.",
-          "proteinGrams": 23.549000000000003,
-          "carbGrams": 123.17999999999999,
-          "fatGrams": 39.465,
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 9.4,
+          "carbGrams": 55.4,
+          "fatGrams": 10.8,
           "residualAlcoholGrams": 0
-        },
-        "importSource": {
-          "file": "export_myrecipebox_csv_2026-11-29.csv",
-          "originalServings": "2 raciones",
-          "originalMinutes": "20",
-          "originalIngredients": "-AOVE\n-2 ajo\n-0,5 cebolla\n-250g alubias verdes\n-Hueso de jamón/tocino/panceta\n-3 patatas\n-2 zanahorias \n-Pimienta\n-Pimentón \n-Cayena",
-          "notes": "",
-          "source": ""
         }
       },
       {
@@ -294,13 +287,13 @@
           },
           {
             "name": "zanahoria",
-            "quantity": 60,
-            "unit": "g"
+            "quantity": 0.75,
+            "unit": "unidades"
           },
           {
             "name": "calabacín",
-            "quantity": 200,
-            "unit": "g"
+            "quantity": 1,
+            "unit": "unidades"
           },
           {
             "name": "espárragos trigueros",
@@ -309,8 +302,8 @@
           },
           {
             "name": "champiñones",
-            "quantity": 150,
-            "unit": "g"
+            "quantity": 7.5,
+            "unit": "unidades"
           },
           {
             "name": "tomate triturado",
@@ -423,78 +416,65 @@
         "id": "recipebox-20261129-09bbcc1349d8",
         "name": "Carne guisada",
         "categories": [
-          "Carnes"
+          "Carnes",
+          "Verduras"
         ],
-        "minutes": 40,
+        "minutes": 50,
         "servings": 2,
-        "kcal": 1290,
+        "kcal": 519,
         "macros": [
-          31.3,
-          6.7,
-          62
+          31.6,
+          7.7,
+          60.7
         ],
         "ingredients": [
           {
-            "name": "champiñones",
-            "quantity": 125,
-            "unit": "g"
-          },
-          {
             "name": "aguja de cerdo",
-            "quantity": 1000,
+            "quantity": 400,
             "unit": "g"
           },
           {
             "name": "cebolla",
-            "quantity": 1,
+            "quantity": 0.6667,
             "unit": "unidades"
           },
           {
             "name": "zanahoria",
-            "quantity": 2,
+            "quantity": 1.25,
             "unit": "unidades"
           },
           {
-            "name": "diente de ajo",
-            "quantity": 4,
-            "unit": "unidades"
+            "name": "tomate triturado",
+            "quantity": 100,
+            "unit": "g"
           },
           {
-            "name": "caldo de pollo",
+            "name": "aceite de oliva virgen extra",
+            "quantity": 10,
+            "unit": "g"
+          },
+          {
+            "name": "agua",
             "quantity": 250,
             "unit": "ml"
           },
           {
-            "name": "cerveza negra",
-            "quantity": 330,
-            "unit": "ml"
-          },
-          {
-            "name": "aceite de oliva virgen extra",
-            "quantity": 15,
-            "unit": "g"
+            "name": "sal",
+            "quantity": null,
+            "unit": "al gusto"
           }
         ],
         "steps": [
-          "Rehogamos la carne cortada en tacos de bocao, y luego la cocemos con caldo de pollo en la olla exprés 5-10 minutillos, para que quede bien blanda al final del proceso de receta. Retiramos el caldo de pollo.",
-          "Hacemos un sofrito con la carne, el ajo (picado), la zanahoria (en medias rodajas), y después incorporamos la cebolla (picada) y al final, una vez las otras verduras están un poco pegadas, los champis (en rodajas). Es importante que las verduras se cocinen bastante bien, incluso que se quemen un poco porque eso va hacer que al añadirle la cerveza y despegarlo del fondo de nuestra olla le dé bastante sabor.",
-          "Incorporamos la Guinness y dejamos reducir hasta que se evapore el alcohol mientras removemos bien para que se despegue el jugo del fondo de la olla. Le añadimos caldo de pollo hasta que cubra toda y dejamos reducir todo. Ya estaría rico rico"
+          "Dora la carne con aceite. Añade cebolla y zanahoria y cocina 5 minutos.",
+          "Agrega tomate, agua y sal; cocina en olla a presión unos 25 minutos."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
-          "assumptions": "Se respetan 1 kg de cerdo y 2 raciones aunque resulten abundantes. Media bandeja de champiñones 125 g; cerveza 330 ml; caldo retenido 250 ml; AOVE 15 g del sofrito añadido. Alcohol retenido aproximado de cerveza: 0.8 g/100 g.",
-          "proteinGrams": 200.508,
-          "carbGrams": 42.71,
-          "fatGrams": 176.655,
-          "residualAlcoholGrams": 2.64
-        },
-        "importSource": {
-          "file": "export_myrecipebox_csv_2026-11-29.csv",
-          "originalServings": "2 raciones",
-          "originalMinutes": "40",
-          "originalIngredients": "- Media bandeja de champis\n- 1 kg de aguja de cerdo u otra carne magra \n- 1 cebolla\n- 2 zanahorias\n- 4 dientes de ajo\n- Caldo de pollo\n- 1 cerveza Guinness",
-          "notes": "",
-          "source": ""
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 82,
+          "carbGrams": 20,
+          "fatGrams": 70,
+          "residualAlcoholGrams": 0
         }
       },
       {
@@ -519,8 +499,8 @@
           },
           {
             "name": "champiñones",
-            "quantity": 400,
-            "unit": "g"
+            "quantity": 20,
+            "unit": "unidades"
           },
           {
             "name": "diente de ajo",
@@ -639,13 +619,13 @@
           "Verduras",
           "Pescados"
         ],
-        "minutes": 90,
-        "servings": 4,
-        "kcal": 185,
+        "minutes": 45,
+        "servings": 2,
+        "kcal": 373,
         "macros": [
-          19.6,
-          62.6,
-          17.8
+          18.5,
+          43.1,
+          38.4
         ],
         "ingredients": [
           {
@@ -705,11 +685,11 @@
           "Se puede echar, a la hora de comer, mayonesa o aceite y vinagre"
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
-          "assumptions": "Patatas 180 g/unidad, zanahorias 80 g; lata de atún 60 g escurridos; tomate 150 g; aceitunas y encurtidos 50 g cada uno. Mayonesa/aliño opcional no incluidos.",
-          "proteinGrams": 36.615,
-          "carbGrams": 116.6,
-          "fatGrams": 14.735,
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas por ración reconstruidas del registro aprobado.",
+          "proteinGrams": 34.6,
+          "carbGrams": 80.4,
+          "fatGrams": 31.8,
           "residualAlcoholGrams": 0
         },
         "importSource": {
@@ -774,95 +754,62 @@
         "categories": [
           "Pescados"
         ],
-        "minutes": 25,
-        "servings": 4,
-        "kcal": 170,
+        "minutes": 30,
+        "servings": 2,
+        "kcal": 264,
         "macros": [
-          24.6,
-          31.5,
-          43.9
+          39.4,
+          29.2,
+          31.4
         ],
         "ingredients": [
           {
-            "name": "mejillones con concha",
+            "name": "mejillones frescos",
             "quantity": 1000,
             "unit": "g"
           },
           {
-            "name": "vino blanco",
-            "quantity": 400,
-            "unit": "ml"
+            "name": "cebolla",
+            "quantity": 0.6667,
+            "unit": "unidades"
           },
           {
-            "name": "cebolla",
+            "name": "diente de ajo",
             "quantity": 1,
             "unit": "unidades"
           },
           {
-            "name": "harina de trigo",
-            "quantity": 10,
+            "name": "tomate triturado",
+            "quantity": 150,
             "unit": "g"
           },
           {
-            "name": "pimentón",
-            "quantity": 2,
-            "unit": "g"
-          },
-          {
-            "name": "laurel",
-            "quantity": null,
-            "unit": "al gusto"
-          },
-          {
-            "name": "caldo de cocción de mejillones",
-            "quantity": 200,
+            "name": "vino blanco",
+            "quantity": 100,
             "unit": "ml"
           },
           {
-            "name": "perejil",
+            "name": "aceite de oliva virgen extra",
             "quantity": 10,
             "unit": "g"
           },
           {
-            "name": "sal",
-            "quantity": null,
-            "unit": "al gusto"
-          },
-          {
-            "name": "pimienta",
-            "quantity": null,
-            "unit": "al gusto"
-          },
-          {
-            "name": "aceite de oliva virgen extra",
-            "quantity": 20,
+            "name": "harina de trigo",
+            "quantity": 5,
             "unit": "g"
           }
         ],
         "steps": [
-          "Limpiamos los mejillones y los ponemos en una cacerola con la mitad del vino blanco. Tapamos y llevamos a ebullición. Dejamos cocinar hasta que los mejillones se abran (alrededor de 1 minuto) y retiramos del fuego.",
-          "Separamos las conchas, pasamos las que tienen mejillón a una olla y desechamos las conchas vacías. Colamos el agua de la cocción y reservamos.",
-          "Para la salsa, ponemos un poco de aceite en una sartén al fuego. Picamos la cebolla y la añadimos a la sartén. Añadimos una pizca de sal y removemos.",
-          "Cuando la cebolla esté dorada, añadimos el laurel y el pimentón y removemos. Agregamos la harina y el resto de vino blanco, removemos y dejamos que se cocine.",
-          "Colamos y vertemos el caldo de la cocción de los mejillones. Añadimos sal y pimienta al gusto. Mezclamos todo bien y dejamos cocer 5 minutos, removiendo de vez en cuando con las varillas.",
-          "Añadimos los mejillones a la cacerola, agregamos el perejil picado y movemos la cacerola en forma de círculos.",
-          "Dejamos reposar unos minutos y servimos los. Los podemos presentar en una cazuela de barro o en la misma cazuela."
+          "Abre los mejillones al vapor y reserva su líquido colado.",
+          "Sofríe cebolla y ajo, añade harina, tomate, vino y un poco del líquido. Cuece 8–10 minutos y añade los mejillones."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
-          "assumptions": "1 kg de mejillones con concha: 250 g comestibles estimados; se conserva 1 kg en compra. Harina 10 g, pimentón 2 g, perejil 10 g, vaso de caldo 200 ml, AOVE 20 g. Vino: alcohol residual 4 g/100 g por cocción breve.",
-          "proteinGrams": 34.85,
-          "carbGrams": 44.65,
-          "fatGrams": 27.7,
-          "residualAlcoholGrams": 16
-        },
-        "importSource": {
-          "file": "export_myrecipebox_csv_2026-11-29.csv",
-          "originalServings": "4 raciones",
-          "originalMinutes": "25",
-          "originalIngredients": "-1 kg de mejillones\n-400 ml de vino blanco (que sea un vino un poco decente) \n-1 cebolla\n-1 cucharada de harina\n-1 cucharadita de pimentón\n-2 hojas de laurel\n-1 vaso de caldo de cocción de mejillones\n-1 manojo de perejil\n-Sal\n-Pimienta\n-AOVE",
-          "notes": "",
-          "source": ""
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 52,
+          "carbGrams": 38.6,
+          "fatGrams": 18.4,
+          "residualAlcoholGrams": 0
         }
       },
       {
@@ -872,29 +819,34 @@
           "Pastas",
           "Verduras"
         ],
-        "minutes": 30,
-        "servings": 4,
-        "kcal": 490,
+        "minutes": 25,
+        "servings": 2,
+        "kcal": 390,
         "macros": [
-          11.1,
-          47.2,
-          41.7
+          12.2,
+          71.6,
+          16.2
         ],
         "ingredients": [
           {
             "name": "noodles secos",
-            "quantity": 175,
+            "quantity": 160,
             "unit": "g"
           },
           {
-            "name": "aceite de oliva virgen extra",
-            "quantity": 4.6,
-            "unit": "g"
-          },
-          {
-            "name": "chalota",
-            "quantity": 2,
+            "name": "zanahoria",
+            "quantity": 1.25,
             "unit": "unidades"
+          },
+          {
+            "name": "pimiento rojo",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "repollo rojo",
+            "quantity": 100,
+            "unit": "g"
           },
           {
             "name": "diente de ajo",
@@ -902,94 +854,32 @@
             "unit": "unidades"
           },
           {
-            "name": "zanahoria",
-            "quantity": 2,
-            "unit": "unidades"
-          },
-          {
-            "name": "pimiento rojo",
-            "quantity": 2,
-            "unit": "unidades"
-          },
-          {
-            "name": "repollo rojo",
-            "quantity": 200,
-            "unit": "g"
-          },
-          {
-            "name": "anacardos tostados",
-            "quantity": 100,
-            "unit": "g"
-          },
-          {
-            "name": "cilantro fresco",
-            "quantity": null,
-            "unit": "al gusto"
-          },
-          {
-            "name": "crema de cacahuete",
-            "quantity": 32,
-            "unit": "g"
-          },
-          {
             "name": "salsa de soja",
-            "quantity": 22.5,
-            "unit": "ml"
-          },
-          {
-            "name": "aceite de sésamo",
-            "quantity": 22.5,
-            "unit": "ml"
-          },
-          {
-            "name": "salsa teriyaki",
             "quantity": 15,
             "unit": "ml"
           },
           {
-            "name": "vinagre",
-            "quantity": 22.5,
-            "unit": "ml"
-          },
-          {
-            "name": "azúcar",
-            "quantity": 4,
+            "name": "aceite de oliva virgen extra",
+            "quantity": 10,
             "unit": "g"
           },
           {
-            "name": "miel",
-            "quantity": 31.5,
-            "unit": "g"
-          },
-          {
-            "name": "zumo de lima",
-            "quantity": 30,
-            "unit": "g"
+            "name": "sal",
+            "quantity": null,
+            "unit": "al gusto"
           }
         ],
         "steps": [
-          "Hacemos los noodles en una cazuela grande hasta dejarlos al dente.",
-          "Echamos aceite en una sarten grande y a fuego medio-alto hacemos las chalotas y los ajos 2 minutos o hasta que se doren. Echar un poquito de agua para desglasar la sartén.",
-          "Echar las zanahorias, pimientos y repollo y cocinar 2 minutos más, hasta que este brillante y caliente pero crujiente. Añadir más agua si se necesita.",
-          "Juntar todos los ingredientes de la salsa en un recipiente y mezclarlos bien.",
-          "Cuando las verduras estén hechas, añadir a la sartén los noodles y la salsa y remover bien.",
-          "Servir con los anacardos tostados, el cilantro y los gajos de lima por encima."
+          "Cuece los noodles y escúrrelos.",
+          "Saltea las verduras cortadas con el ajo y el aceite. Añade noodles y soja y mezcla."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
-          "assumptions": "Chalotas 30 g/unidad; ajo 3 g; repollo: 25 % de una pieza de 800 g = 200 g. Cucharada: 15 ml líquidos, 16 g crema de cacahuete, 21 g miel; cucharadita azúcar 4 g, aceite 4.6 g. Lima: 30 g de zumo.",
-          "proteinGrams": 53.961999999999996,
-          "carbGrams": 230.0375,
-          "fatGrams": 90.5475,
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 23.8,
+          "carbGrams": 139.2,
+          "fatGrams": 14,
           "residualAlcoholGrams": 0
-        },
-        "importSource": {
-          "file": "export_myrecipebox_csv_2026-11-29.csv",
-          "originalServings": "4 raciones",
-          "originalMinutes": "30",
-          "originalIngredients": "Noodles\n-175 gr de noodles\n-1 cucharadita de AOVE\n-2 chalototas picadas\n-1 dientes de ajo picados\n-2 zanahorias cortadas en palitos\n-2 pimientos rojos en juliana\n-25% de repollo rojo rallado\n-100 gr de anacardos tostados\n-1 cucharada de cilantro fresco\n\nSalsa\n-2 cucharadas de crema de cacahuete \n-1.5 cucharadas de salsa de soja\n-1.5 cucharadas de aceite de sesamo\n-1 cucharada de salsa teriyaki \n-1.5 cucharada de vinagre\n-1 cucharadita de azúcar\n-1.5 cucharada de miel\n-Zumo de una lima",
-          "notes": "",
-          "source": ""
         }
       },
       {
@@ -1014,8 +904,8 @@
           },
           {
             "name": "champiñones",
-            "quantity": 100,
-            "unit": "g"
+            "quantity": 5,
+            "unit": "unidades"
           },
           {
             "name": "tomate triturado",
@@ -1159,8 +1049,8 @@
         "ingredients": [
           {
             "name": "puerro",
-            "quantity": 200,
-            "unit": "g"
+            "quantity": 1.33,
+            "unit": "unidades"
           },
           {
             "name": "patata",
@@ -1347,8 +1237,8 @@
           },
           {
             "name": "calabacín",
-            "quantity": 150,
-            "unit": "g"
+            "quantity": 0.75,
+            "unit": "unidades"
           },
           {
             "name": "cebolla",
@@ -1357,8 +1247,8 @@
           },
           {
             "name": "champiñones",
-            "quantity": 120,
-            "unit": "g"
+            "quantity": 6,
+            "unit": "unidades"
           },
           {
             "name": "nata líquida",
@@ -1483,8 +1373,8 @@
           },
           {
             "name": "puerro (topping elegido)",
-            "quantity": 100,
-            "unit": "g"
+            "quantity": 0.67,
+            "unit": "unidades"
           },
           {
             "name": "zanahoria",
@@ -1666,14 +1556,14 @@
         "kcal": 410,
         "macros": [
           11.8,
-          21.1,
-          67.1
+          21,
+          67.2
         ],
         "ingredients": [
           {
             "name": "tomate",
-            "quantity": 1000,
-            "unit": "g"
+            "quantity": 6.67,
+            "unit": "unidades"
           },
           {
             "name": "diente de ajo",
@@ -1706,11 +1596,11 @@
           "Antes de servir echar (al gusto) el huevo cocido y los tacos de jamón por encima."
         ],
         "nutritionEstimate": {
-          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación, no medición.",
-          "assumptions": "Guarnición estimada: 2 huevos y 60 g de jamón para el total. Se conserva el aceite indicado: 100 g.",
-          "proteinGrams": 48.792,
-          "carbGrams": 86.84,
-          "fatGrams": 123.015,
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas por ración reconstruidas del registro aprobado.",
+          "proteinGrams": 48.8,
+          "carbGrams": 86.8,
+          "fatGrams": 123.2,
           "residualAlcoholGrams": 0
         },
         "importSource": {
@@ -2007,8 +1897,8 @@
           },
           {
             "name": "champiñones",
-            "quantity": 200,
-            "unit": "g"
+            "quantity": 10,
+            "unit": "unidades"
           },
           {
             "name": "huevo",
@@ -2064,8 +1954,8 @@
           },
           {
             "name": "cebolla",
-            "quantity": 500,
-            "unit": "g"
+            "quantity": 3.33,
+            "unit": "unidades"
           },
           {
             "name": "agua",
@@ -2191,8 +2081,8 @@
           },
           {
             "name": "champiñones",
-            "quantity": 100,
-            "unit": "g"
+            "quantity": 5,
+            "unit": "unidades"
           },
           {
             "name": "brócoli",
@@ -2488,8 +2378,8 @@
           },
           {
             "name": "champiñones",
-            "quantity": 250,
-            "unit": "g"
+            "quantity": 12.5,
+            "unit": "unidades"
           },
           {
             "name": "cebolla",
@@ -2617,6 +2507,3573 @@
           "notes": "",
           "source": ""
         }
+      },
+      {
+        "id": "platos-20261129-puerros-con-patatas",
+        "name": "Puerros con patatas",
+        "categories": [
+          "Verduras"
+        ],
+        "minutes": 35,
+        "servings": 2,
+        "kcal": 320,
+        "macros": [
+          7.707707707707708,
+          69.26926926926926,
+          23.023023023023022
+        ],
+        "ingredients": [
+          {
+            "name": "puerro",
+            "quantity": 1.33,
+            "unit": "unidades"
+          },
+          {
+            "name": "zanahoria",
+            "quantity": 1.875,
+            "unit": "unidades"
+          },
+          {
+            "name": "patata",
+            "quantity": 2,
+            "unit": "unidades"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 20,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Sofríe el puerro y la zanahoria picados con el aceite.",
+          "Añade la patata troceada y agua hasta cubrir. Cocina en olla a presión 12 minutos."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 12.4,
+          "carbGrams": 110.8,
+          "fatGrams": 16.4,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-raviolis-de-calabacin-y-requeson",
+        "name": "Raviolis de calabacín y requesón",
+        "categories": [
+          "Verduras"
+        ],
+        "minutes": 20,
+        "servings": 2,
+        "kcal": 200,
+        "macros": [
+          20.97902097902098,
+          23.776223776223777,
+          55.24475524475525
+        ],
+        "ingredients": [
+          {
+            "name": "calabacín",
+            "quantity": 1.5,
+            "unit": "unidades"
+          },
+          {
+            "name": "hummus",
+            "quantity": 60,
+            "unit": "g"
+          },
+          {
+            "name": "requesón",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 5,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Corta el calabacín en láminas y dóralas en la plancha.",
+          "Rellena con hummus y requesón, cierra y cocina en la airfryer unos minutos."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 21,
+          "carbGrams": 23.8,
+          "fatGrams": 24.6,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-pimientos-a-la-airfryer",
+        "name": "Pimientos a la airfryer",
+        "categories": [
+          "Verduras"
+        ],
+        "minutes": 20,
+        "servings": 2,
+        "kcal": 45,
+        "macros": [
+          12.899999999999999,
+          77.39999999999999,
+          9.699999999999998
+        ],
+        "ingredients": [
+          {
+            "name": "pimiento rojo",
+            "quantity": 3,
+            "unit": "unidades"
+          }
+        ],
+        "steps": [
+          "Lava y corta los pimientos. Cocínalos en la airfryer a 190 °C unos 15 minutos."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 3,
+          "carbGrams": 18,
+          "fatGrams": 1,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-lentejas",
+        "name": "Lentejas",
+        "categories": [
+          "Legumbres"
+        ],
+        "minutes": 40,
+        "servings": 2,
+        "kcal": 450,
+        "macros": [
+          20.120120120120124,
+          67.66766766766766,
+          12.212212212212213
+        ],
+        "ingredients": [
+          {
+            "name": "lentejas pardinas secas",
+            "quantity": 160,
+            "unit": "g"
+          },
+          {
+            "name": "zanahoria",
+            "quantity": 1.25,
+            "unit": "unidades"
+          },
+          {
+            "name": "patata",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "cebolla",
+            "quantity": 0.5,
+            "unit": "unidades"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 10,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Enjuaga las lentejas. Ponlas en una olla con la zanahoria, patata y cebolla troceadas, el aceite y agua.",
+          "Cuece unos 35 minutos a fuego suave, hasta que estén tiernas."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 45.2,
+          "carbGrams": 151.8,
+          "fatGrams": 12.2,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-risotto-de-coliflor",
+        "name": "Risotto de coliflor",
+        "categories": [
+          "Verduras"
+        ],
+        "minutes": 35,
+        "servings": 2,
+        "kcal": 415,
+        "macros": [
+          20.4,
+          19.4,
+          60.2
+        ],
+        "ingredients": [
+          {
+            "name": "coliflor",
+            "quantity": 0.31,
+            "unit": "unidades"
+          },
+          {
+            "name": "cebolla",
+            "quantity": 0.3333,
+            "unit": "unidades"
+          },
+          {
+            "name": "champiñones",
+            "quantity": 2.5,
+            "unit": "unidades"
+          },
+          {
+            "name": "queso parmesano",
+            "quantity": 40,
+            "unit": "g"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 15,
+            "unit": "g"
+          },
+          {
+            "name": "sal",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "pimienta",
+            "quantity": null,
+            "unit": "al gusto"
+          }
+        ],
+        "steps": [
+          "Cuece la coliflor en trozos grandes 15–20 minutos y píscala muy fina.",
+          "Sofríe la cebolla picada con el aceite, añade los champiñones y cocínalos.",
+          "Incorpora la coliflor y el parmesano rallado; remueve y salpimienta."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 42.4,
+          "carbGrams": 40.2,
+          "fatGrams": 55.6,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-coliflor-o-brocoli-en-la-airfryer",
+        "name": "Coliflor o brócoli en la airfryer",
+        "categories": [
+          "Verduras"
+        ],
+        "minutes": 25,
+        "servings": 2,
+        "kcal": 60,
+        "macros": [
+          25.1,
+          66,
+          8.9
+        ],
+        "ingredients": [
+          {
+            "name": "coliflor",
+            "quantity": 0.5,
+            "unit": "unidades"
+          }
+        ],
+        "steps": [
+          "Separa la coliflor en ramilletes y cocínala en la airfryer a 190 °C durante 15–18 minutos."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 7.6,
+          "carbGrams": 20,
+          "fatGrams": 1.2,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-verduras-con-pollo-al-curry",
+        "name": "Verduras con pollo al curry",
+        "categories": [
+          "Carnes",
+          "Verduras"
+        ],
+        "minutes": 35,
+        "servings": 2,
+        "kcal": 700,
+        "macros": [
+          31.33133133133133,
+          34.03403403403403,
+          34.63463463463463
+        ],
+        "ingredients": [
+          {
+            "name": "pechuga de pollo",
+            "quantity": 250,
+            "unit": "g"
+          },
+          {
+            "name": "pimiento rojo",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "calabacín",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "zanahoria",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "leche de coco ligera",
+            "quantity": 200,
+            "unit": "ml"
+          },
+          {
+            "name": "arroz basmati seco",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 15,
+            "unit": "g"
+          },
+          {
+            "name": "curry en polvo",
+            "quantity": 1,
+            "unit": "cucharada"
+          },
+          {
+            "name": "jengibre fresco",
+            "quantity": 10,
+            "unit": "g"
+          },
+          {
+            "name": "cúrcuma",
+            "quantity": 1,
+            "unit": "cucharadita"
+          },
+          {
+            "name": "sal",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "pimienta",
+            "quantity": null,
+            "unit": "al gusto"
+          }
+        ],
+        "steps": [
+          "Cuece el arroz según el envase.",
+          "Dora el pollo en el aceite; añade las verduras cortadas y saltéalas.",
+          "Agrega curry, jengibre, cúrcuma y leche de coco. Cocina suavemente 8–10 minutos y sirve con arroz."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 109.8,
+          "carbGrams": 119.4,
+          "fatGrams": 54,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-berenjena-a-la-plancha",
+        "name": "Berenjena a la plancha",
+        "categories": [
+          "Verduras"
+        ],
+        "minutes": 15,
+        "servings": 2,
+        "kcal": 65,
+        "macros": [
+          9,
+          53,
+          38
+        ],
+        "ingredients": [
+          {
+            "name": "berenjena",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 5,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Corta la berenjena en rodajas y cocínalas en una plancha caliente con el aceite, hasta que estén tiernas por ambos lados."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 3,
+          "carbGrams": 17.6,
+          "fatGrams": 5.6,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-arroz-con-verduras-y-tofu",
+        "name": "Arroz con verduras y tofu",
+        "categories": [
+          "Arroces",
+          "Legumbres",
+          "Verduras"
+        ],
+        "minutes": 40,
+        "servings": 2,
+        "kcal": 690,
+        "macros": [
+          18.5,
+          36.3,
+          45.2
+        ],
+        "ingredients": [
+          {
+            "name": "tofu",
+            "quantity": 300,
+            "unit": "g"
+          },
+          {
+            "name": "pimiento rojo",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "calabacín",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "zanahoria",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "leche de coco ligera",
+            "quantity": 200,
+            "unit": "ml"
+          },
+          {
+            "name": "arroz basmati seco",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 15,
+            "unit": "g"
+          },
+          {
+            "name": "curry en polvo",
+            "quantity": 1,
+            "unit": "cucharada"
+          },
+          {
+            "name": "jengibre fresco",
+            "quantity": 10,
+            "unit": "g"
+          },
+          {
+            "name": "cúrcuma",
+            "quantity": 1,
+            "unit": "cucharadita"
+          },
+          {
+            "name": "salsa de soja",
+            "quantity": 20,
+            "unit": "ml"
+          },
+          {
+            "name": "sal",
+            "quantity": null,
+            "unit": "al gusto"
+          }
+        ],
+        "steps": [
+          "Enjuaga y seca el tofu; córtalo en dados y dóralo con el aceite.",
+          "Saltea las verduras troceadas. Añade curry, jengibre y cúrcuma.",
+          "Vierte la leche de coco y la soja, incorpora el tofu y cocina 5–7 minutos. Sirve con el arroz cocido."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 63.8,
+          "carbGrams": 125,
+          "fatGrams": 69.2,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-pisto",
+        "name": "Pisto",
+        "categories": [
+          "Verduras"
+        ],
+        "minutes": 35,
+        "servings": 2,
+        "kcal": 145,
+        "macros": [
+          9.3,
+          40.4,
+          50.3
+        ],
+        "ingredients": [
+          {
+            "name": "calabacín",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "cebolla",
+            "quantity": 0.6667,
+            "unit": "unidades"
+          },
+          {
+            "name": "pimiento verde",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "tomate triturado",
+            "quantity": 200,
+            "unit": "g"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 10,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Trocea las verduras. Sofríe la cebolla y el pimiento con el aceite.",
+          "Añade calabacín y tomate y cocina a fuego medio-bajo unos 25 minutos."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 6.8,
+          "carbGrams": 29.6,
+          "fatGrams": 16.4,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-patatas-a-la-riojana",
+        "name": "Patatas a la riojana",
+        "categories": [
+          "Carnes",
+          "Verduras"
+        ],
+        "minutes": 40,
+        "servings": 2,
+        "kcal": 415,
+        "macros": [
+          15.9,
+          38.2,
+          45.9
+        ],
+        "ingredients": [
+          {
+            "name": "patata",
+            "quantity": 2,
+            "unit": "unidades"
+          },
+          {
+            "name": "chorizo",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "name": "cebolla",
+            "quantity": 0.6667,
+            "unit": "unidades"
+          },
+          {
+            "name": "diente de ajo",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 10,
+            "unit": "g"
+          },
+          {
+            "name": "pimentón",
+            "quantity": null,
+            "unit": "al gusto"
+          }
+        ],
+        "steps": [
+          "Sofríe la cebolla y el ajo picados con el aceite; añade el chorizo en rodajas.",
+          "Agrega las patatas troceadas, pimentón y agua hasta cubrir. Cuece hasta que estén tiernas."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 33.2,
+          "carbGrams": 79.6,
+          "fatGrams": 42.6,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-risotto-de-setas",
+        "name": "Risotto de setas",
+        "categories": [
+          "Arroces",
+          "Verduras"
+        ],
+        "minutes": 35,
+        "servings": 2,
+        "kcal": 410,
+        "macros": [
+          13.2,
+          66.5,
+          20.3
+        ],
+        "ingredients": [
+          {
+            "name": "arroz redondo seco",
+            "quantity": 160,
+            "unit": "g"
+          },
+          {
+            "name": "champiñones",
+            "quantity": 7.5,
+            "unit": "unidades"
+          },
+          {
+            "name": "cebolla",
+            "quantity": 0.5,
+            "unit": "unidades"
+          },
+          {
+            "name": "caldo de verduras",
+            "quantity": 400,
+            "unit": "ml"
+          },
+          {
+            "name": "queso parmesano",
+            "quantity": 30,
+            "unit": "g"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 10,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Sofríe la cebolla y las setas picadas con el aceite.",
+          "Añade el arroz y ve agregando el caldo caliente poco a poco, removiendo, hasta que quede tierno.",
+          "Termina con el parmesano."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 27.2,
+          "carbGrams": 137,
+          "fatGrams": 18.6,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-pasta-al-pesto",
+        "name": "Pasta al pesto",
+        "categories": [
+          "Pastas"
+        ],
+        "minutes": 20,
+        "servings": 2,
+        "kcal": 405,
+        "macros": [
+          11.5,
+          58.2,
+          30.3
+        ],
+        "ingredients": [
+          {
+            "name": "pasta seca",
+            "quantity": 160,
+            "unit": "g"
+          },
+          {
+            "name": "pesto",
+            "quantity": 60,
+            "unit": "g"
+          },
+          {
+            "name": "sal",
+            "quantity": null,
+            "unit": "al gusto"
+          }
+        ],
+        "steps": [
+          "Cuece la pasta según el envase y escúrrela. Mézclala con el pesto."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 23.4,
+          "carbGrams": 118.2,
+          "fatGrams": 27.4,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-arroz-con-verduras",
+        "name": "Arroz con verduras",
+        "categories": [
+          "Arroces",
+          "Verduras"
+        ],
+        "minutes": 35,
+        "servings": 2,
+        "kcal": 390,
+        "macros": [
+          8.8,
+          76.5,
+          14.7
+        ],
+        "ingredients": [
+          {
+            "name": "arroz seco",
+            "quantity": 150,
+            "unit": "g"
+          },
+          {
+            "name": "caldo de verduras",
+            "quantity": 400,
+            "unit": "ml"
+          },
+          {
+            "name": "calabacín",
+            "quantity": 0.75,
+            "unit": "unidades"
+          },
+          {
+            "name": "zanahoria",
+            "quantity": 1.25,
+            "unit": "unidades"
+          },
+          {
+            "name": "cebolla",
+            "quantity": 0.5333,
+            "unit": "unidades"
+          },
+          {
+            "name": "pimiento rojo",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 10,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Sofríe las verduras troceadas con el aceite. Añade el arroz y el caldo y cuece hasta que el arroz esté tierno."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 17.2,
+          "carbGrams": 149.6,
+          "fatGrams": 12.8,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-alcachofas-con-jamon",
+        "name": "Alcachofas con jamón",
+        "categories": [
+          "Carnes",
+          "Verduras"
+        ],
+        "minutes": 20,
+        "servings": 2,
+        "kcal": 220,
+        "macros": [
+          25.4,
+          36.9,
+          37.7
+        ],
+        "ingredients": [
+          {
+            "name": "alcachofas cocidas escurridas",
+            "quantity": 400,
+            "unit": "g"
+          },
+          {
+            "name": "jamón serrano en tacos",
+            "quantity": 60,
+            "unit": "g"
+          },
+          {
+            "name": "diente de ajo",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 10,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Sofríe el ajo picado con el aceite. Añade las alcachofas y el jamón y cocina 5–7 minutos."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 28.2,
+          "carbGrams": 41,
+          "fatGrams": 18.6,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-hummus-con-crudites",
+        "name": "Hummus con crudités",
+        "categories": [
+          "Legumbres",
+          "Verduras"
+        ],
+        "minutes": 10,
+        "servings": 2,
+        "kcal": 245,
+        "macros": [
+          12.487512487512488,
+          38.76123876123876,
+          48.75124875124875
+        ],
+        "ingredients": [
+          {
+            "name": "hummus",
+            "quantity": 150,
+            "unit": "g"
+          },
+          {
+            "name": "zanahoria",
+            "quantity": 2,
+            "unit": "unidades"
+          },
+          {
+            "name": "pepino",
+            "quantity": 0.5,
+            "unit": "unidades"
+          },
+          {
+            "name": "pimiento rojo",
+            "quantity": 1,
+            "unit": "unidades"
+          }
+        ],
+        "steps": [
+          "Lava y corta las verduras en bastones. Sírvelas con el hummus."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 15.2,
+          "carbGrams": 47.2,
+          "fatGrams": 26.4,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-couscous-con-verduras",
+        "name": "Couscous con verduras",
+        "categories": [
+          "Pastas",
+          "Verduras"
+        ],
+        "minutes": 25,
+        "servings": 2,
+        "kcal": 365,
+        "macros": [
+          12.5,
+          72.4,
+          15.1
+        ],
+        "ingredients": [
+          {
+            "name": "cuscús seco",
+            "quantity": 140,
+            "unit": "g"
+          },
+          {
+            "name": "caldo de verduras",
+            "quantity": 200,
+            "unit": "ml"
+          },
+          {
+            "name": "calabacín",
+            "quantity": 0.6,
+            "unit": "unidades"
+          },
+          {
+            "name": "zanahoria",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "pimiento rojo",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "cebolla",
+            "quantity": 0.3333,
+            "unit": "unidades"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 10,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Hidrata el cuscús con el caldo caliente según el envase.",
+          "Saltea las verduras troceadas con el aceite y mézclalas con el cuscús."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 22.6,
+          "carbGrams": 131.4,
+          "fatGrams": 12.2,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-cardo-con-jamon",
+        "name": "Cardo con jamón",
+        "categories": [
+          "Carnes",
+          "Verduras"
+        ],
+        "minutes": 10,
+        "servings": 2,
+        "kcal": 115,
+        "macros": [
+          39.9,
+          26.8,
+          33.3
+        ],
+        "ingredients": [
+          {
+            "name": "cardo cocido escurrido",
+            "quantity": 400,
+            "unit": "g"
+          },
+          {
+            "name": "jamón serrano en tacos",
+            "quantity": 60,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Calienta el cardo escurrido en una sartén y añade el jamón. Cocina unos minutos."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 23.2,
+          "carbGrams": 15.6,
+          "fatGrams": 8.6,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-pasta-carbonara",
+        "name": "Pasta carbonara",
+        "categories": [
+          "Pastas"
+        ],
+        "minutes": 25,
+        "servings": 2,
+        "kcal": 570,
+        "macros": [
+          20,
+          41.4,
+          38.6
+        ],
+        "ingredients": [
+          {
+            "name": "pasta seca",
+            "quantity": 160,
+            "unit": "g"
+          },
+          {
+            "name": "panceta",
+            "quantity": 80,
+            "unit": "g"
+          },
+          {
+            "name": "huevo",
+            "quantity": 2,
+            "unit": "unidades"
+          },
+          {
+            "name": "queso parmesano",
+            "quantity": 30,
+            "unit": "g"
+          },
+          {
+            "name": "sal",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "pimienta negra",
+            "quantity": null,
+            "unit": "al gusto"
+          }
+        ],
+        "steps": [
+          "Cuece la pasta y reserva un poco de agua. Dora la panceta.",
+          "Mezcla huevo y parmesano, añade la pasta caliente y la panceta, removiendo fuera del fuego."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 57,
+          "carbGrams": 117.6,
+          "fatGrams": 48.8,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-revuelto-de-espinacas",
+        "name": "Revuelto de espinacas",
+        "categories": [
+          "Huevos",
+          "Verduras"
+        ],
+        "minutes": 15,
+        "servings": 2,
+        "kcal": 215,
+        "macros": [
+          28.9,
+          8.9,
+          62.2
+        ],
+        "ingredients": [
+          {
+            "name": "espinacas",
+            "quantity": 200,
+            "unit": "g"
+          },
+          {
+            "name": "huevo",
+            "quantity": 4,
+            "unit": "unidades"
+          },
+          {
+            "name": "diente de ajo",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 10,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Saltea el ajo picado y las espinacas con el aceite.",
+          "Añade los huevos batidos y remueve hasta que cuajen."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 31.2,
+          "carbGrams": 9.6,
+          "fatGrams": 29.8,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-crema-de-calabacin",
+        "name": "Crema de calabacín",
+        "categories": [
+          "Sopas y cremas",
+          "Verduras"
+        ],
+        "minutes": 30,
+        "servings": 2,
+        "kcal": 170,
+        "macros": [
+          12.4,
+          55.5,
+          32.1
+        ],
+        "ingredients": [
+          {
+            "name": "calabacín",
+            "quantity": 2,
+            "unit": "unidades"
+          },
+          {
+            "name": "patata",
+            "quantity": 0.75,
+            "unit": "unidades"
+          },
+          {
+            "name": "cebolla",
+            "quantity": 0.5333,
+            "unit": "unidades"
+          },
+          {
+            "name": "caldo de verduras",
+            "quantity": 400,
+            "unit": "ml"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 10,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Cuece las verduras troceadas con el caldo hasta que estén tiernas. Tritura con el aceite."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 10.6,
+          "carbGrams": 47.4,
+          "fatGrams": 12.2,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-pasta-con-verduras",
+        "name": "Pasta con verduras",
+        "categories": [
+          "Pastas",
+          "Verduras"
+        ],
+        "minutes": 25,
+        "servings": 2,
+        "kcal": 375,
+        "macros": [
+          13,
+          71,
+          16
+        ],
+        "ingredients": [
+          {
+            "name": "pasta seca",
+            "quantity": 160,
+            "unit": "g"
+          },
+          {
+            "name": "calabacín",
+            "quantity": 0.75,
+            "unit": "unidades"
+          },
+          {
+            "name": "pimiento rojo",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "zanahoria",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 10,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Cuece la pasta. Saltea las verduras cortadas con el aceite y mezcla con la pasta."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 24.4,
+          "carbGrams": 133.6,
+          "fatGrams": 13.4,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-arroz-con-hummus-y-pollo",
+        "name": "Arroz con hummus y pollo",
+        "categories": [
+          "Arroces",
+          "Carnes",
+          "Legumbres"
+        ],
+        "minutes": 30,
+        "servings": 2,
+        "kcal": 605,
+        "macros": [
+          31.3,
+          43.5,
+          25.2
+        ],
+        "ingredients": [
+          {
+            "name": "arroz seco",
+            "quantity": 150,
+            "unit": "g"
+          },
+          {
+            "name": "pechuga de pollo",
+            "quantity": 250,
+            "unit": "g"
+          },
+          {
+            "name": "hummus",
+            "quantity": 80,
+            "unit": "g"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 10,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Cuece el arroz. Corta y saltea el pollo con el aceite.",
+          "Mezcla el pollo con el arroz y el hummus."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 94.4,
+          "carbGrams": 131.4,
+          "fatGrams": 33.8,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-pure",
+        "name": "Puré",
+        "categories": [
+          "Sopas y cremas",
+          "Verduras"
+        ],
+        "minutes": 35,
+        "servings": 2,
+        "kcal": 275,
+        "macros": [
+          10.7,
+          66.6,
+          22.7
+        ],
+        "ingredients": [
+          {
+            "name": "patata",
+            "quantity": 2,
+            "unit": "unidades"
+          },
+          {
+            "name": "zanahoria",
+            "quantity": 1.25,
+            "unit": "unidades"
+          },
+          {
+            "name": "cebolla",
+            "quantity": 0.5333,
+            "unit": "unidades"
+          },
+          {
+            "name": "leche entera",
+            "quantity": 150,
+            "unit": "ml"
+          },
+          {
+            "name": "mantequilla",
+            "quantity": 10,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Cuece las verduras troceadas hasta que estén tiernas. Escurre y tritura con la leche y mantequilla."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 14.8,
+          "carbGrams": 92.2,
+          "fatGrams": 14,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-croquetas-sin-receta",
+        "name": "Croquetas SIN RECETA",
+        "categories": [
+          "Otros"
+        ],
+        "minutes": null,
+        "servings": 1,
+        "kcal": 480,
+        "macros": [
+          11.6,
+          41.6,
+          46.8
+        ],
+        "ingredients": [],
+        "steps": [],
+        "isPreparedMeal": true,
+        "nutritionEstimate": {
+          "method": "Composición genérica de una ración habitual y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Ración estimada de seis croquetas ya preparadas.",
+          "proteinGrams": 14,
+          "carbGrams": 50,
+          "fatGrams": 25,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-lasagna-sin-receta",
+        "name": "Lasagna SIN RECETA",
+        "categories": [
+          "Pastas"
+        ],
+        "minutes": null,
+        "servings": 1,
+        "kcal": 555,
+        "macros": [
+          21.6,
+          39.6,
+          38.8
+        ],
+        "ingredients": [],
+        "steps": [],
+        "isPreparedMeal": true,
+        "nutritionEstimate": {
+          "method": "Composición genérica de una ración habitual y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Porción estimada de 350 g ya preparada.",
+          "proteinGrams": 30,
+          "carbGrams": 55,
+          "fatGrams": 24,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-patatas-a-la-importancia-sin-receta",
+        "name": "Patatas a la importancia SIN RECETA",
+        "categories": [
+          "Verduras"
+        ],
+        "minutes": null,
+        "servings": 1,
+        "kcal": 345,
+        "macros": [
+          11.6,
+          52,
+          36.4
+        ],
+        "ingredients": [],
+        "steps": [],
+        "isPreparedMeal": true,
+        "nutritionEstimate": {
+          "method": "Composición genérica de una ración habitual y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Ración estimada de 300 g ya preparada.",
+          "proteinGrams": 10,
+          "carbGrams": 45,
+          "fatGrams": 14,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-ramen-sin-receta",
+        "name": "Ramen SIN RECETA",
+        "categories": [
+          "Pastas",
+          "Sopas y cremas"
+        ],
+        "minutes": null,
+        "servings": 1,
+        "kcal": 480,
+        "macros": [
+          20,
+          50,
+          30
+        ],
+        "ingredients": [],
+        "steps": [],
+        "isPreparedMeal": true,
+        "nutritionEstimate": {
+          "method": "Composición genérica de una ración habitual y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Bol preparado de 450–500 g.",
+          "proteinGrams": 24,
+          "carbGrams": 60,
+          "fatGrams": 16,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-arroz-o-pasta-negro-con-calamares-sin-receta",
+        "name": "Arroz o pasta negro con calamares SIN RECETA",
+        "categories": [
+          "Arroces",
+          "Pastas",
+          "Pescados"
+        ],
+        "minutes": null,
+        "servings": 1,
+        "kcal": 544,
+        "macros": [
+          18.4,
+          55.1,
+          26.5
+        ],
+        "ingredients": [],
+        "steps": [],
+        "isPreparedMeal": true,
+        "nutritionEstimate": {
+          "method": "Composición genérica de una ración habitual y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Ración habitual estimada de unos 350 g.",
+          "proteinGrams": 25,
+          "carbGrams": 75,
+          "fatGrams": 16,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-sopa-de-sobre-sin-receta",
+        "name": "Sopa de sobre SIN RECETA",
+        "categories": [
+          "Sopas y cremas"
+        ],
+        "minutes": null,
+        "servings": 1,
+        "kcal": 123,
+        "macros": [
+          13,
+          65,
+          22
+        ],
+        "ingredients": [],
+        "steps": [],
+        "isPreparedMeal": true,
+        "nutritionEstimate": {
+          "method": "Composición genérica de una ración habitual y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Bol preparado de unos 300 ml.",
+          "proteinGrams": 4,
+          "carbGrams": 20,
+          "fatGrams": 3,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-ensalada-de-tomate",
+        "name": "Ensalada de tomate",
+        "categories": [
+          "Ensaladas",
+          "Verduras"
+        ],
+        "minutes": 10,
+        "servings": 2,
+        "kcal": 71,
+        "macros": [
+          6.2,
+          27.7,
+          66.1
+        ],
+        "ingredients": [
+          {
+            "name": "tomate",
+            "quantity": 1.6667,
+            "unit": "unidades"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 10,
+            "unit": "g"
+          },
+          {
+            "name": "sal",
+            "quantity": null,
+            "unit": "al gusto"
+          }
+        ],
+        "steps": [
+          "Lava y corta el tomate. Aliña con aceite y sal."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 2.2,
+          "carbGrams": 9.8,
+          "fatGrams": 10.4,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-pastel-de-atun-y-pure-de-patata",
+        "name": "Pastel de atún y puré de patata",
+        "categories": [
+          "Pescados",
+          "Verduras"
+        ],
+        "minutes": 30,
+        "servings": 2,
+        "kcal": 287,
+        "macros": [
+          44.8,
+          18.1,
+          37.1
+        ],
+        "ingredients": [
+          {
+            "name": "copos de puré de patata",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "name": "atún al natural escurrido",
+            "quantity": 160,
+            "unit": "g"
+          },
+          {
+            "name": "tomate triturado",
+            "quantity": 150,
+            "unit": "g"
+          },
+          {
+            "name": "queso rallado",
+            "quantity": 80,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Prepara el puré según el envase.",
+          "Mezcla el atún escurrido con el tomate y calienta. Ponlo sobre el puré, cubre con queso y gratina a 200 °C unos 10 minutos."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 64.2,
+          "carbGrams": 26,
+          "fatGrams": 23.6,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-tomates-cherry-con-requeson",
+        "name": "Tomates cherry con requesón",
+        "categories": [
+          "Ensaladas",
+          "Verduras"
+        ],
+        "minutes": 10,
+        "servings": 2,
+        "kcal": 140,
+        "macros": [
+          37,
+          19.8,
+          43.2
+        ],
+        "ingredients": [
+          {
+            "name": "tomates cherry",
+            "quantity": 13.333,
+            "unit": "unidades"
+          },
+          {
+            "name": "requesón",
+            "quantity": 200,
+            "unit": "g"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 5,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Lava y parte los tomates. Sírvelos con requesón y aceite."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 25.8,
+          "carbGrams": 13.8,
+          "fatGrams": 13.4,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-quinoa-con-pollo",
+        "name": "Quinoa con pollo",
+        "categories": [
+          "Arroces",
+          "Carnes"
+        ],
+        "minutes": 30,
+        "servings": 2,
+        "kcal": 408,
+        "macros": [
+          36.5,
+          37.7,
+          25.8
+        ],
+        "ingredients": [
+          {
+            "name": "quinoa",
+            "quantity": 120,
+            "unit": "g"
+          },
+          {
+            "name": "pechuga de pollo",
+            "quantity": 250,
+            "unit": "g"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 10,
+            "unit": "g"
+          },
+          {
+            "name": "sal",
+            "quantity": null,
+            "unit": "al gusto"
+          }
+        ],
+        "steps": [
+          "Enjuaga y cuece la quinoa según el envase.",
+          "Cocina el pollo en dados con el aceite y mézclalo con la quinoa."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 74.4,
+          "carbGrams": 76.8,
+          "fatGrams": 23.4,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-quinoa-con-verduras",
+        "name": "Quinoa con verduras",
+        "categories": [
+          "Arroces",
+          "Verduras"
+        ],
+        "minutes": 30,
+        "servings": 2,
+        "kcal": 315,
+        "macros": [
+          12.8,
+          61.5,
+          25.7
+        ],
+        "ingredients": [
+          {
+            "name": "quinoa",
+            "quantity": 120,
+            "unit": "g"
+          },
+          {
+            "name": "calabacín",
+            "quantity": 0.75,
+            "unit": "unidades"
+          },
+          {
+            "name": "zanahoria",
+            "quantity": 1.25,
+            "unit": "unidades"
+          },
+          {
+            "name": "cebolla",
+            "quantity": 0.4,
+            "unit": "unidades"
+          },
+          {
+            "name": "caldo de verduras",
+            "quantity": 250,
+            "unit": "ml"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 10,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Saltea las verduras troceadas con el aceite. Añade quinoa enjuagada y caldo; cocina unos 15 minutos."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 20.2,
+          "carbGrams": 97,
+          "fatGrams": 18,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-ensalada-de-arroz",
+        "name": "Ensalada de arroz",
+        "categories": [
+          "Ensaladas",
+          "Arroces",
+          "Pescados"
+        ],
+        "minutes": 30,
+        "servings": 2,
+        "kcal": 364,
+        "macros": [
+          20.5,
+          62.9,
+          16.6
+        ],
+        "ingredients": [
+          {
+            "name": "arroz seco",
+            "quantity": 120,
+            "unit": "g"
+          },
+          {
+            "name": "atún al natural escurrido",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "name": "maíz",
+            "quantity": 80,
+            "unit": "g"
+          },
+          {
+            "name": "tomate",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 10,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Cuece y enfría el arroz. Mézclalo con atún, maíz y tomate cortado; aliña."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 37.4,
+          "carbGrams": 114.6,
+          "fatGrams": 13.4,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-ensalada-de-pasta",
+        "name": "Ensalada de pasta",
+        "categories": [
+          "Ensaladas",
+          "Pastas",
+          "Pescados"
+        ],
+        "minutes": 25,
+        "servings": 2,
+        "kcal": 404,
+        "macros": [
+          23.400000000000002,
+          60.30000000000001,
+          16.3
+        ],
+        "ingredients": [
+          {
+            "name": "pasta seca",
+            "quantity": 140,
+            "unit": "g"
+          },
+          {
+            "name": "atún al natural escurrido",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "name": "tomate",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "maíz",
+            "quantity": 80,
+            "unit": "g"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 10,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Cuece y enfría la pasta. Mézclala con atún, tomate y maíz; aliña."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 47.2,
+          "carbGrams": 121.8,
+          "fatGrams": 14.6,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-ensalada",
+        "name": "Ensalada",
+        "categories": [
+          "Ensaladas",
+          "Verduras"
+        ],
+        "minutes": 10,
+        "servings": 2,
+        "kcal": 84,
+        "macros": [
+          9.90990990990991,
+          32.63263263263263,
+          57.45745745745745
+        ],
+        "ingredients": [
+          {
+            "name": "lechuga",
+            "quantity": 0.5,
+            "unit": "unidades"
+          },
+          {
+            "name": "tomate",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "pepino",
+            "quantity": 0.3333,
+            "unit": "unidades"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 10,
+            "unit": "g"
+          },
+          {
+            "name": "vinagre",
+            "quantity": 10,
+            "unit": "ml"
+          }
+        ],
+        "steps": [
+          "Lava y corta las verduras. Aliña con aceite y vinagre."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 4.2,
+          "carbGrams": 13.8,
+          "fatGrams": 10.8,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-ensalada-de-legumbres",
+        "name": "Ensalada de legumbres",
+        "categories": [
+          "Legumbres",
+          "Ensaladas",
+          "Verduras"
+        ],
+        "minutes": 10,
+        "servings": 2,
+        "kcal": 418,
+        "macros": [
+          18.3,
+          59.3,
+          22.4
+        ],
+        "ingredients": [
+          {
+            "name": "garbanzos cocidos escurridos",
+            "quantity": 400,
+            "unit": "g"
+          },
+          {
+            "name": "tomate",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "pepino",
+            "quantity": 0.3333,
+            "unit": "unidades"
+          },
+          {
+            "name": "cebolla roja",
+            "quantity": 0.3333,
+            "unit": "unidades"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 10,
+            "unit": "g"
+          },
+          {
+            "name": "vinagre",
+            "quantity": 10,
+            "unit": "ml"
+          }
+        ],
+        "steps": [
+          "Enjuaga los garbanzos y mézclalos con las verduras picadas. Aliña."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 38.2,
+          "carbGrams": 123.8,
+          "fatGrams": 20.8,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-huevos-rellenos",
+        "name": "Huevos rellenos",
+        "categories": [
+          "Huevos",
+          "Pescados"
+        ],
+        "minutes": 25,
+        "servings": 2,
+        "kcal": 150,
+        "macros": [
+          27.8,
+          1.3,
+          70.9
+        ],
+        "ingredients": [
+          {
+            "name": "huevo",
+            "quantity": 4,
+            "unit": "unidades"
+          },
+          {
+            "name": "atún al natural escurrido",
+            "quantity": 80,
+            "unit": "g"
+          },
+          {
+            "name": "pepinillos",
+            "quantity": 30,
+            "unit": "g"
+          },
+          {
+            "name": "mayonesa",
+            "quantity": 30,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Cuece los huevos 10–12 minutos, enfría y pela.",
+          "Mezcla las yemas con atún, pepinillo picado y mayonesa; rellena las claras."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 20.8,
+          "carbGrams": 1,
+          "fatGrams": 23.6,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-cardo-rebozado",
+        "name": "Cardo rebozado",
+        "categories": [
+          "Verduras"
+        ],
+        "minutes": 25,
+        "servings": 2,
+        "kcal": 171,
+        "macros": [
+          10.08991008991009,
+          47.752247752247754,
+          42.15784215784216
+        ],
+        "ingredients": [
+          {
+            "name": "cardo cocido escurrido",
+            "quantity": 300,
+            "unit": "g"
+          },
+          {
+            "name": "harina de trigo",
+            "quantity": 40,
+            "unit": "g"
+          },
+          {
+            "name": "huevo",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 15,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Escurre y seca el cardo. Pásalo por harina y huevo batido.",
+          "Fríelo hasta dorar y escúrrelo."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 8.6,
+          "carbGrams": 40.8,
+          "fatGrams": 16,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-ensalada-caprese",
+        "name": "Ensalada Caprese",
+        "categories": [
+          "Ensaladas",
+          "Verduras"
+        ],
+        "minutes": 10,
+        "servings": 2,
+        "kcal": 230,
+        "macros": [
+          21.4,
+          9.2,
+          69.4
+        ],
+        "ingredients": [
+          {
+            "name": "tomate",
+            "quantity": 1.3333,
+            "unit": "unidades"
+          },
+          {
+            "name": "mozzarella",
+            "quantity": 125,
+            "unit": "g"
+          },
+          {
+            "name": "albahaca fresca",
+            "quantity": 10,
+            "unit": "g"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 10,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Corta tomate y mozzarella en rodajas, alterna con albahaca y aliña."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 24.6,
+          "carbGrams": 10.6,
+          "fatGrams": 35.4,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-esparragos",
+        "name": "Espárragos",
+        "categories": [
+          "Verduras"
+        ],
+        "minutes": 5,
+        "servings": 2,
+        "kcal": 23,
+        "macros": [
+          48.7,
+          43.5,
+          7.8
+        ],
+        "ingredients": [
+          {
+            "name": "espárragos blancos en conserva escurridos",
+            "quantity": 250,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Abre el bote, escurre y sirve."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 5.6,
+          "carbGrams": 5,
+          "fatGrams": 0.4,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-boniato-a-la-airfryer",
+        "name": "Boniato a la airfryer",
+        "categories": [
+          "Verduras"
+        ],
+        "minutes": 25,
+        "servings": 2,
+        "kcal": 131,
+        "macros": [
+          7.3,
+          91.3,
+          1.4
+        ],
+        "ingredients": [
+          {
+            "name": "boniato",
+            "quantity": 1,
+            "unit": "unidades"
+          }
+        ],
+        "steps": [
+          "Corta el boniato en dados y cocínalo en airfryer a 190 °C durante 18–22 minutos."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 4.8,
+          "carbGrams": 60,
+          "fatGrams": 0.4,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-filetes-empanados-sin-receta",
+        "name": "Filetes empanados SIN RECETA",
+        "categories": [
+          "Carnes"
+        ],
+        "minutes": null,
+        "servings": 1,
+        "kcal": 436,
+        "macros": [
+          27.527527527527525,
+          22.922922922922922,
+          49.549549549549546
+        ],
+        "ingredients": [],
+        "steps": [],
+        "isPreparedMeal": true,
+        "nutritionEstimate": {
+          "method": "Composición genérica de una ración habitual y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Ración preparada estimada de 200 g.",
+          "proteinGrams": 30,
+          "carbGrams": 25,
+          "fatGrams": 24,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-pechugas-de-pollo",
+        "name": "Pechugas de pollo",
+        "categories": [
+          "Carnes"
+        ],
+        "minutes": 15,
+        "servings": 2,
+        "kcal": 172,
+        "macros": [
+          80.1,
+          0,
+          19.9
+        ],
+        "ingredients": [
+          {
+            "name": "pechuga de pollo",
+            "quantity": 300,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Cocina las pechugas en plancha caliente 5–7 minutos por lado, hasta que estén hechas."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 69,
+          "carbGrams": 0,
+          "fatGrams": 7.6,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-tofu-adobado",
+        "name": "Tofu adobado",
+        "categories": [
+          "Legumbres"
+        ],
+        "minutes": 30,
+        "servings": 2,
+        "kcal": 242,
+        "macros": [
+          33.96603396603397,
+          7.092907092907093,
+          58.94105894105894
+        ],
+        "ingredients": [
+          {
+            "name": "tofu",
+            "quantity": 300,
+            "unit": "g"
+          },
+          {
+            "name": "salsa de soja",
+            "quantity": 20,
+            "unit": "ml"
+          },
+          {
+            "name": "diente de ajo",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "pimentón",
+            "quantity": 5,
+            "unit": "g"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 5,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Mezcla tofu en dados con soja, ajo y pimentón; deja reposar 15 minutos.",
+          "Dóralo en sartén con aceite 8–10 minutos."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 41.2,
+          "carbGrams": 8.6,
+          "fatGrams": 31.8,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-tortilla-con-queso-y-jamon-york",
+        "name": "Tortilla con queso y jamón york",
+        "categories": [
+          "Huevos"
+        ],
+        "minutes": 15,
+        "servings": 2,
+        "kcal": 283,
+        "macros": [
+          35.1,
+          2.8,
+          62.1
+        ],
+        "ingredients": [
+          {
+            "name": "huevo",
+            "quantity": 4,
+            "unit": "unidades"
+          },
+          {
+            "name": "jamón york",
+            "quantity": 80,
+            "unit": "g"
+          },
+          {
+            "name": "queso",
+            "quantity": 40,
+            "unit": "g"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 5,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Bate huevos y mezcla con jamón y queso. Cuaja en sartén con aceite."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 49.6,
+          "carbGrams": 4,
+          "fatGrams": 39,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-chorizo-al-vino",
+        "name": "Chorizo al vino",
+        "categories": [
+          "Carnes"
+        ],
+        "minutes": 25,
+        "servings": 2,
+        "kcal": 438,
+        "macros": [
+          20.1,
+          1.8,
+          78.1
+        ],
+        "ingredients": [
+          {
+            "name": "chorizo",
+            "quantity": 200,
+            "unit": "g"
+          },
+          {
+            "name": "vino tinto",
+            "quantity": 100,
+            "unit": "ml"
+          }
+        ],
+        "steps": [
+          "Corta el chorizo y cuécelo con el vino a fuego medio-bajo unos 15 minutos, hasta reducir."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 44,
+          "carbGrams": 4,
+          "fatGrams": 76,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-picadillo",
+        "name": "Picadillo",
+        "categories": [
+          "Carnes"
+        ],
+        "minutes": null,
+        "servings": 1,
+        "kcal": 438,
+        "macros": [
+          27.4,
+          2.7,
+          69.9
+        ],
+        "ingredients": [],
+        "steps": [],
+        "isPreparedMeal": true,
+        "nutritionEstimate": {
+          "method": "Composición genérica de una ración habitual y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Ración estimada de zorza de cerdo ya preparada, unos 200 g.",
+          "proteinGrams": 30,
+          "carbGrams": 3,
+          "fatGrams": 34,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-san-jacobos",
+        "name": "San Jacobos",
+        "categories": [
+          "Carnes"
+        ],
+        "minutes": 25,
+        "servings": 2,
+        "kcal": 357,
+        "macros": [
+          26.1,
+          26.7,
+          47.2
+        ],
+        "ingredients": [
+          {
+            "name": "jamón york",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "name": "queso",
+            "quantity": 60,
+            "unit": "g"
+          },
+          {
+            "name": "harina de trigo",
+            "quantity": 20,
+            "unit": "g"
+          },
+          {
+            "name": "huevo",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "pan rallado",
+            "quantity": 40,
+            "unit": "g"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 10,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Pon queso entre dos lonchas de jamón. Pasa por harina, huevo y pan rallado.",
+          "Dora en sartén con aceite y escurre."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 46.6,
+          "carbGrams": 47.6,
+          "fatGrams": 37.4,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-huevos-rotos-con-patatas-y-chorizo",
+        "name": "Huevos rotos con patatas y chorizo",
+        "categories": [
+          "Huevos",
+          "Carnes",
+          "Verduras"
+        ],
+        "minutes": 30,
+        "servings": 2,
+        "kcal": 468,
+        "macros": [
+          16.3,
+          30.1,
+          53.6
+        ],
+        "ingredients": [
+          {
+            "name": "patata",
+            "quantity": 2,
+            "unit": "unidades"
+          },
+          {
+            "name": "huevo",
+            "quantity": 2,
+            "unit": "unidades"
+          },
+          {
+            "name": "chorizo",
+            "quantity": 80,
+            "unit": "g"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 15,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Fríe las patatas cortadas. Cocina el chorizo y fríe los huevos. Sirve juntos y rompe las yemas."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 38.2,
+          "carbGrams": 70.4,
+          "fatGrams": 55.8,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-tortilla-de-patata",
+        "name": "Tortilla de patata",
+        "categories": [
+          "Huevos",
+          "Verduras"
+        ],
+        "minutes": 40,
+        "servings": 2,
+        "kcal": 409,
+        "macros": [
+          16.7,
+          38.6,
+          44.7
+        ],
+        "ingredients": [
+          {
+            "name": "patata",
+            "quantity": 2,
+            "unit": "unidades"
+          },
+          {
+            "name": "cebolla",
+            "quantity": 0.6667,
+            "unit": "unidades"
+          },
+          {
+            "name": "huevo",
+            "quantity": 4,
+            "unit": "unidades"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 20,
+            "unit": "g"
+          },
+          {
+            "name": "sal",
+            "quantity": null,
+            "unit": "al gusto"
+          }
+        ],
+        "steps": [
+          "Cocina patata y cebolla en láminas con aceite hasta tiernas; escurre.",
+          "Mezcla con huevo batido y cuaja la tortilla por ambos lados."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 34.2,
+          "carbGrams": 79,
+          "fatGrams": 40.6,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-huevos-fritos",
+        "name": "Huevos fritos",
+        "categories": [
+          "Huevos"
+        ],
+        "minutes": 10,
+        "servings": 2,
+        "kcal": 117,
+        "macros": [
+          21.57842157842158,
+          1.3986013986013988,
+          77.02297702297702
+        ],
+        "ingredients": [
+          {
+            "name": "huevo",
+            "quantity": 2,
+            "unit": "unidades"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 10,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Fríe los huevos en aceite caliente hasta que cuaje la clara."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 12.6,
+          "carbGrams": 0.8,
+          "fatGrams": 20,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-guarnicion-de-patatas-fritas",
+        "name": "Guarnición de patatas fritas",
+        "categories": [
+          "Verduras"
+        ],
+        "minutes": 25,
+        "servings": 2,
+        "kcal": 183,
+        "macros": [
+          6.506506506506506,
+          55.65565565565565,
+          37.83783783783783
+        ],
+        "ingredients": [
+          {
+            "name": "patata",
+            "quantity": 1.5,
+            "unit": "unidades"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 15,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Corta la patata en bastones y fríela hasta dorada; escurre."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 6,
+          "carbGrams": 51,
+          "fatGrams": 15.4,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-hamburguesa",
+        "name": "Hamburguesa",
+        "categories": [
+          "Carnes"
+        ],
+        "minutes": 20,
+        "servings": 2,
+        "kcal": 497,
+        "macros": [
+          28,
+          23.9,
+          48.1
+        ],
+        "ingredients": [
+          {
+            "name": "carne picada de ternera",
+            "quantity": 250,
+            "unit": "g"
+          },
+          {
+            "name": "pan de hamburguesa",
+            "quantity": 2,
+            "unit": "unidades"
+          },
+          {
+            "name": "queso",
+            "quantity": 40,
+            "unit": "g"
+          },
+          {
+            "name": "sal",
+            "quantity": null,
+            "unit": "al gusto"
+          }
+        ],
+        "steps": [
+          "Forma dos hamburguesas y cocínalas en sartén o plancha. Sirve con pan y queso."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 69.6,
+          "carbGrams": 59.6,
+          "fatGrams": 53.2,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-revuelto-de-setas",
+        "name": "Revuelto de setas",
+        "categories": [
+          "Huevos",
+          "Verduras"
+        ],
+        "minutes": 15,
+        "servings": 2,
+        "kcal": 181,
+        "macros": [
+          27.8,
+          8.6,
+          63.6
+        ],
+        "ingredients": [
+          {
+            "name": "setas",
+            "quantity": 200,
+            "unit": "g"
+          },
+          {
+            "name": "huevo",
+            "quantity": 3,
+            "unit": "unidades"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 10,
+            "unit": "g"
+          },
+          {
+            "name": "sal",
+            "quantity": null,
+            "unit": "al gusto"
+          }
+        ],
+        "steps": [
+          "Saltea las setas con aceite hasta que pierdan agua. Añade huevos batidos y remueve hasta cuajar."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 25.2,
+          "carbGrams": 7.8,
+          "fatGrams": 25.6,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-tortilla-de-berenjena-o-calabacin",
+        "name": "Tortilla de berenjena o calabacín",
+        "categories": [
+          "Huevos",
+          "Verduras"
+        ],
+        "minutes": 25,
+        "servings": 2,
+        "kcal": 218,
+        "macros": [
+          26.4,
+          10.1,
+          63.5
+        ],
+        "ingredients": [
+          {
+            "name": "calabacín",
+            "quantity": 1.5,
+            "unit": "unidades"
+          },
+          {
+            "name": "huevo",
+            "quantity": 4,
+            "unit": "unidades"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 10,
+            "unit": "g"
+          },
+          {
+            "name": "sal",
+            "quantity": null,
+            "unit": "al gusto"
+          }
+        ],
+        "steps": [
+          "Cocina el calabacín en dados con aceite hasta tierno. Mézclalo con huevo batido y cuaja la tortilla."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 28.8,
+          "carbGrams": 11,
+          "fatGrams": 30.8,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-calabacin-a-la-plancha",
+        "name": "Calabacín a la plancha",
+        "categories": [
+          "Verduras"
+        ],
+        "minutes": 15,
+        "servings": 2,
+        "kcal": 52,
+        "macros": [
+          13.6,
+          35.5,
+          50.9
+        ],
+        "ingredients": [
+          {
+            "name": "calabacín",
+            "quantity": 1.5,
+            "unit": "unidades"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 5,
+            "unit": "g"
+          },
+          {
+            "name": "sal",
+            "quantity": null,
+            "unit": "al gusto"
+          }
+        ],
+        "steps": [
+          "Corta el calabacín en rodajas y dóralas en plancha con aceite."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 3.6,
+          "carbGrams": 9.4,
+          "fatGrams": 6,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-guarnicion-de-verduras",
+        "name": "Guarnición de verduras",
+        "categories": [
+          "Verduras"
+        ],
+        "minutes": 15,
+        "servings": 2,
+        "kcal": 67,
+        "macros": [
+          26.8,
+          62.5,
+          10.7
+        ],
+        "ingredients": [
+          {
+            "name": "menestra de verduras congelada",
+            "quantity": 300,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Cuece la menestra según el envase y escúrrela."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 9,
+          "carbGrams": 21,
+          "fatGrams": 1.6,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-huevos-revueltos-con-atun-champinones-y-calabacin",
+        "name": "Huevos revueltos con atún, champiñones y calabacín",
+        "categories": [
+          "Huevos",
+          "Pescados",
+          "Verduras"
+        ],
+        "minutes": 20,
+        "servings": 2,
+        "kcal": 198,
+        "macros": [
+          43.65634365634365,
+          7.692307692307692,
+          48.65134865134865
+        ],
+        "ingredients": [
+          {
+            "name": "huevo",
+            "quantity": 3,
+            "unit": "unidades"
+          },
+          {
+            "name": "atún al natural escurrido",
+            "quantity": 80,
+            "unit": "g"
+          },
+          {
+            "name": "champiñones",
+            "quantity": 5,
+            "unit": "unidades"
+          },
+          {
+            "name": "calabacín",
+            "quantity": 0.5,
+            "unit": "unidades"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 5,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Saltea champiñones y calabacín cortado con aceite. Añade atún y huevos batidos; remueve hasta cuajar."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 43.2,
+          "carbGrams": 7.6,
+          "fatGrams": 21.4,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-pollo-a-la-plancha",
+        "name": "Pollo a la plancha",
+        "categories": [
+          "Carnes"
+        ],
+        "minutes": 15,
+        "servings": 2,
+        "kcal": 172,
+        "macros": [
+          80.1,
+          0,
+          19.9
+        ],
+        "ingredients": [
+          {
+            "name": "pechuga de pollo",
+            "quantity": 300,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Cocina pechuga de pollo en una plancha caliente hasta que esté hecho, sin aceite ni guarnición."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "300 g de carne para dos raciones.",
+          "proteinGrams": 69,
+          "carbGrams": 0,
+          "fatGrams": 7.6,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-lomo-de-cerdo-a-la-plancha",
+        "name": "Lomo de cerdo a la plancha",
+        "categories": [
+          "Carnes"
+        ],
+        "minutes": 15,
+        "servings": 2,
+        "kcal": 227,
+        "macros": [
+          58.3,
+          0,
+          41.7
+        ],
+        "ingredients": [
+          {
+            "name": "lomo de cerdo",
+            "quantity": 300,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Cocina lomo de cerdo en una plancha caliente hasta que esté hecho, sin aceite ni guarnición."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "300 g de carne para dos raciones.",
+          "proteinGrams": 66,
+          "carbGrams": 0,
+          "fatGrams": 21,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-ternera-a-la-plancha",
+        "name": "Ternera a la plancha",
+        "categories": [
+          "Carnes"
+        ],
+        "minutes": 15,
+        "servings": 2,
+        "kcal": 285,
+        "macros": [
+          52.6,
+          0,
+          47.4
+        ],
+        "ingredients": [
+          {
+            "name": "filetes de ternera",
+            "quantity": 300,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Cocina filetes de ternera en una plancha caliente hasta que esté hecho, sin aceite ni guarnición."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "300 g de carne para dos raciones.",
+          "proteinGrams": 75,
+          "carbGrams": 0,
+          "fatGrams": 30,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-gnocchi-con-salsa-o-queso",
+        "name": "Gnocchi con salsa o queso",
+        "categories": [
+          "Pastas"
+        ],
+        "minutes": 15,
+        "servings": 2,
+        "kcal": 262,
+        "macros": [
+          13.1,
+          81.4,
+          5.5
+        ],
+        "ingredients": [
+          {
+            "name": "gnocchi",
+            "quantity": 300,
+            "unit": "g"
+          },
+          {
+            "name": "salsa de tomate",
+            "quantity": 150,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Cuece los gnocchi según el envase y mézclalos con salsa de tomate caliente."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 17.2,
+          "carbGrams": 106.6,
+          "fatGrams": 3.2,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-sandwich",
+        "name": "Sandwich",
+        "categories": [
+          "Carnes"
+        ],
+        "minutes": 10,
+        "servings": 2,
+        "kcal": 284,
+        "macros": [
+          27.4,
+          43.4,
+          29.2
+        ],
+        "ingredients": [
+          {
+            "name": "pan de molde",
+            "quantity": 120,
+            "unit": "g"
+          },
+          {
+            "name": "jamón york",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "name": "queso",
+            "quantity": 40,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Coloca jamón y queso entre el pan. Tuesta si se desea caliente."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 38.8,
+          "carbGrams": 61.6,
+          "fatGrams": 18.4,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-pizza-sin-receta",
+        "name": "Pizza SIN RECETA",
+        "categories": [
+          "Pastas"
+        ],
+        "minutes": null,
+        "servings": 1,
+        "kcal": 683,
+        "macros": [
+          17.082917082917085,
+          48.35164835164836,
+          34.565434565434565
+        ],
+        "ingredients": [],
+        "steps": [],
+        "isPreparedMeal": true,
+        "nutritionEstimate": {
+          "method": "Composición genérica de una ración habitual y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Porción preparada estimada de 300–350 g.",
+          "proteinGrams": 30,
+          "carbGrams": 85,
+          "fatGrams": 27,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-poke-sin-receta",
+        "name": "Poke SIN RECETA",
+        "categories": [
+          "Arroces",
+          "Pescados",
+          "Verduras"
+        ],
+        "minutes": null,
+        "servings": 1,
+        "kcal": 647,
+        "macros": [
+          21.6,
+          46.4,
+          32
+        ],
+        "ingredients": [],
+        "steps": [],
+        "isPreparedMeal": true,
+        "nutritionEstimate": {
+          "method": "Composición genérica de una ración habitual y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Bol preparado habitual de 450–500 g.",
+          "proteinGrams": 35,
+          "carbGrams": 75,
+          "fatGrams": 23,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-albondigas-sin-receta",
+        "name": "Albóndigas SIN RECETA",
+        "categories": [
+          "Carnes"
+        ],
+        "minutes": null,
+        "servings": 1,
+        "kcal": 473,
+        "macros": [
+          21.1,
+          23.7,
+          55.2
+        ],
+        "ingredients": [],
+        "steps": [],
+        "isPreparedMeal": true,
+        "nutritionEstimate": {
+          "method": "Composición genérica de una ración habitual y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Ración de unos 300 g ya preparada.",
+          "proteinGrams": 25,
+          "carbGrams": 28,
+          "fatGrams": 29,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-patatas-con-callos-sin-receta",
+        "name": "Patatas con callos SIN RECETA",
+        "categories": [
+          "Carnes",
+          "Verduras"
+        ],
+        "minutes": null,
+        "servings": 1,
+        "kcal": 503,
+        "macros": [
+          19.9,
+          31.8,
+          48.3
+        ],
+        "ingredients": [],
+        "steps": [],
+        "isPreparedMeal": true,
+        "nutritionEstimate": {
+          "method": "Composición genérica de una ración habitual y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Ración preparada habitual de unos 350 g.",
+          "proteinGrams": 25,
+          "carbGrams": 40,
+          "fatGrams": 27,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-empanada-sin-receta",
+        "name": "Empanada SIN RECETA",
+        "categories": [
+          "Pastas"
+        ],
+        "minutes": null,
+        "servings": 1,
+        "kcal": 628,
+        "macros": [
+          12.7,
+          41.4,
+          45.9
+        ],
+        "ingredients": [],
+        "steps": [],
+        "isPreparedMeal": true,
+        "nutritionEstimate": {
+          "method": "Composición genérica de una ración habitual y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Porción preparada estimada de 250 g.",
+          "proteinGrams": 20,
+          "carbGrams": 65,
+          "fatGrams": 32,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-lubina-a-la-plancha",
+        "name": "Lubina a la plancha",
+        "categories": [
+          "Pescados"
+        ],
+        "minutes": 15,
+        "servings": 2,
+        "kcal": 234,
+        "macros": [
+          61.5,
+          0,
+          38.5
+        ],
+        "ingredients": [
+          {
+            "name": "lubina",
+            "quantity": 300,
+            "unit": "g"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 5,
+            "unit": "g"
+          },
+          {
+            "name": "sal",
+            "quantity": null,
+            "unit": "al gusto"
+          }
+        ],
+        "steps": [
+          "Cocina la lubina en una plancha caliente 3–4 minutos por lado, hasta que esté hecha."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 72,
+          "carbGrams": 0,
+          "fatGrams": 20,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-pulpo-a-la-plancha",
+        "name": "Pulpo a la plancha",
+        "categories": [
+          "Pescados"
+        ],
+        "minutes": 15,
+        "servings": 2,
+        "kcal": 258,
+        "macros": [
+          69.8,
+          2.3,
+          27.9
+        ],
+        "ingredients": [
+          {
+            "name": "pulpo cocido",
+            "quantity": 300,
+            "unit": "g"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 10,
+            "unit": "g"
+          },
+          {
+            "name": "sal",
+            "quantity": null,
+            "unit": "al gusto"
+          }
+        ],
+        "steps": [
+          "Seca el pulpo cocido. Dóralo en plancha muy caliente 2–3 minutos por lado con aceite y sal."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 90,
+          "carbGrams": 3,
+          "fatGrams": 16,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-mejillones-al-vapor",
+        "name": "Mejillones al vapor",
+        "categories": [
+          "Pescados"
+        ],
+        "minutes": 20,
+        "servings": 2,
+        "kcal": 160,
+        "macros": [
+          60,
+          17.5,
+          22.5
+        ],
+        "ingredients": [
+          {
+            "name": "mejillones frescos",
+            "quantity": 1000,
+            "unit": "g"
+          },
+          {
+            "name": "agua",
+            "quantity": 150,
+            "unit": "ml"
+          }
+        ],
+        "steps": [
+          "Limpia los mejillones. Tápalos en una olla con agua y cocina 5–7 minutos hasta que se abran; desecha los cerrados."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 48,
+          "carbGrams": 14,
+          "fatGrams": 8,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-sepia-a-la-plancha",
+        "name": "Sepia a la plancha",
+        "categories": [
+          "Pescados"
+        ],
+        "minutes": 15,
+        "servings": 2,
+        "kcal": 155,
+        "macros": [
+          62.1,
+          0,
+          37.9
+        ],
+        "ingredients": [
+          {
+            "name": "sepia limpia",
+            "quantity": 300,
+            "unit": "g"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 10,
+            "unit": "g"
+          },
+          {
+            "name": "sal",
+            "quantity": null,
+            "unit": "al gusto"
+          }
+        ],
+        "steps": [
+          "Seca la sepia y dóralo en plancha muy caliente 2–3 minutos por lado con aceite y sal."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 48,
+          "carbGrams": 0,
+          "fatGrams": 13,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-bacalao-al-horno-con-mayonesa",
+        "name": "Bacalao al horno con mayonesa",
+        "categories": [
+          "Pescados"
+        ],
+        "minutes": 25,
+        "servings": 2,
+        "kcal": 368,
+        "macros": [
+          41.04104104104104,
+          0.3003003003003003,
+          58.65865865865865
+        ],
+        "ingredients": [
+          {
+            "name": "lomos de bacalao",
+            "quantity": 300,
+            "unit": "g"
+          },
+          {
+            "name": "mayonesa",
+            "quantity": 60,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Hornea el bacalao a 190 °C durante 8–10 minutos.",
+          "Cúbrelo con mayonesa y gratina 2–3 minutos hasta dorar."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 75.6,
+          "carbGrams": 0.6,
+          "fatGrams": 48,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-salmon-a-la-plancha",
+        "name": "Salmón a la plancha",
+        "categories": [
+          "Pescados"
+        ],
+        "minutes": 15,
+        "servings": 2,
+        "kcal": 318,
+        "macros": [
+          37.7,
+          0,
+          62.3
+        ],
+        "ingredients": [
+          {
+            "name": "salmón",
+            "quantity": 300,
+            "unit": "g"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 5,
+            "unit": "g"
+          },
+          {
+            "name": "sal",
+            "quantity": null,
+            "unit": "al gusto"
+          }
+        ],
+        "steps": [
+          "Cocina el salmón en plancha caliente 3–5 minutos por lado según grosor."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 60,
+          "carbGrams": 0,
+          "fatGrams": 44,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-pescado-al-horno",
+        "name": "Pescado al horno",
+        "categories": [
+          "Pescados"
+        ],
+        "minutes": 25,
+        "servings": 2,
+        "kcal": 180,
+        "macros": [
+          60,
+          0,
+          40
+        ],
+        "ingredients": [
+          {
+            "name": "filetes de merluza",
+            "quantity": 300,
+            "unit": "g"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 10,
+            "unit": "g"
+          },
+          {
+            "name": "sal",
+            "quantity": null,
+            "unit": "al gusto"
+          }
+        ],
+        "steps": [
+          "Hornea la merluza con aceite y sal a 200 °C durante 12–15 minutos."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 54,
+          "carbGrams": 0,
+          "fatGrams": 16,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-fruta",
+        "name": "Fruta",
+        "categories": [
+          "Postres"
+        ],
+        "minutes": 5,
+        "servings": 2,
+        "kcal": 92,
+        "macros": [
+          4.704704704704705,
+          90.49049049049049,
+          4.804804804804805
+        ],
+        "ingredients": [
+          {
+            "name": "fruta variada",
+            "quantity": 300,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Lava y corta la fruta antes de servir."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 2.2,
+          "carbGrams": 42,
+          "fatGrams": 1,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
+        "id": "platos-20261129-yogurt",
+        "name": "Yogurt",
+        "categories": [
+          "Postres"
+        ],
+        "minutes": 2,
+        "servings": 2,
+        "kcal": 69,
+        "macros": [
+          22.1,
+          32,
+          45.9
+        ],
+        "ingredients": [
+          {
+            "name": "yogur natural",
+            "quantity": 2,
+            "unit": "unidades"
+          }
+        ],
+        "steps": [
+          "Sirve un yogur natural por persona."
+        ],
+        "nutritionEstimate": {
+          "method": "Ingredientes genéricos, pesos comestibles y factores 4/4/9; estimación orientativa.",
+          "assumptions": "Cantidades aproximadas para dos raciones; kcal y macronutrientes por ración reconstruidos del registro aprobado.",
+          "proteinGrams": 7.6,
+          "carbGrams": 11,
+          "fatGrams": 7,
+          "residualAlcoholGrams": 0
+        }
       }
     ],
     "categories": [
@@ -2648,7 +6105,38 @@
               "people": 2,
               "notes": "",
               "outside": false,
-              "dishes": []
+              "dishes": [
+                {
+                  "id": "90db9552-687c-4409-ae72-f672f6fb64fd",
+                  "recipeId": "5315f576-151d-434e-b776-814d5c13b805",
+                  "servings": 2,
+                  "recipe": {
+                    "id": "5315f576-151d-434e-b776-814d5c13b805",
+                    "name": "habas",
+                    "minutes": 200,
+                    "servings": 4,
+                    "kcal": 200,
+                    "macros": [
+                      80,
+                      10,
+                      10
+                    ],
+                    "categories": [
+                      "Carnes"
+                    ],
+                    "ingredients": [
+                      {
+                        "name": "chiken",
+                        "quantity": 400,
+                        "unit": "g"
+                      }
+                    ],
+                    "steps": [
+                      "frie"
+                    ]
+                  }
+                }
+              ]
             },
             "dinner": {
               "people": 2,
@@ -2730,7 +6218,7 @@
           {
             "lunch": {
               "people": 2,
-              "notes": "",
+              "notes": "Prueba pruebita",
               "outside": false,
               "dishes": []
             },

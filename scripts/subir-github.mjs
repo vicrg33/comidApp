@@ -1,17 +1,22 @@
 import { spawnSync } from 'node:child_process';
-import { readFileSync, existsSync, realpathSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync, realpathSync } from 'node:fs';
 import { dirname, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { validateShared } from '../src/shared-state.js';
+import { prepareRecipes, replaceRecipeBook, reassignRecipeCategories } from './preparar-recipebox.mjs';
 
 // Se ejecuta en la terminal del usuario, con la autenticación propia de Git.
 // No recibe ni lee el PAT utilizado por la aplicación.
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const expectedRemote = 'https://github.com/vicrg33/comidApp.git';
 const paths = ['.gitignore', '.github/workflows/pages.yml', 'ESPECIFICACIONES.md', 'PROMPT_CODEX.md', 'README.md',
-  'index.html', 'package.json', 'manifest.webmanifest', 'sw.js', 'offline.html', 'data/README.md', 'docs', 'icons', 'maquetas', 'scripts', 'src', 'tests'];
+  'index.html', 'package.json', 'manifest.webmanifest', 'sw.js', 'offline.html', 'data/README.md', 'data/shared.json', 'docs', 'icons', 'maquetas', 'scripts', 'src', 'tests'];
 const checkOnly = process.argv.includes('--comprobar');
-if (process.argv.slice(2).some(arg => arg !== '--comprobar')) {
-  console.error('Uso: node scripts/subir-github.mjs [--comprobar]');
+const categoriesOnly = process.argv.includes('--categorias');
+const recipebox = process.argv.includes('--recipebox');
+const preferLocal = process.argv.includes('--preferir-local');
+if (process.argv.slice(2).some(arg => !['--comprobar','--categorias','--recipebox','--preferir-local'].includes(arg)) || (categoriesOnly && recipebox) || (preferLocal && (categoriesOnly || recipebox))) {
+  console.error('Uso: node scripts/subir-github.mjs [--comprobar] [--preferir-local | --categorias | --recipebox]');
   process.exit(1);
 }
 
@@ -33,9 +38,14 @@ function assertCleanIndex() {
   if (staged.length) throw new Error('Hay cambios ya preparados en Git. Revísalos antes de ejecutar esta subida.');
 }
 function inspectSources() {
+  const deleted = new Set(git(['diff', '--name-only', '--diff-filter=D', '--', ...paths]).text.split('\n'));
   const listed = git(['ls-files', '--cached', '--others', '--exclude-standard', '-z', '--', ...paths]).text;
   const files = [...new Set(listed.split('\0').filter(Boolean))];
   for (const path of files) {
+    if(deleted.has(path)) {
+      if(path==='data/shared.json')throw new Error('No se permite borrar el archivo compartido. Edita su recetario conservando menú y compra.');
+      continue;
+    }
     const absolute = resolve(root, path);
     if (!allowed(path) || !realpathSync(absolute).startsWith(realpathSync(root) + sep)) {
       throw new Error('Se encontró un archivo fuera de las rutas previstas. Revisa el proyecto antes de subir.');
@@ -53,6 +63,15 @@ function inspectSources() {
   console.log(`Revisados ${files.length} archivos de código, documentación y referencias.`);
 }
 
+function validateData(text) {
+  try {return validateShared(JSON.parse(text));}
+  catch {throw new Error('data/shared.json no contiene un JSON compartido válido. Corrígelo antes de publicar.');}
+}
+function proposedData(text,replacement) {
+  const current=validateData(text);
+  return categoriesOnly?reassignRecipeCategories(current):replacement?replaceRecipeBook(current,replacement):current;
+}
+
 try {
   if (git(['rev-parse', '--show-toplevel']).text.replaceAll('\\', '/').toLowerCase() !== root.replaceAll('\\', '/').toLowerCase()) {
     throw new Error('Ejecuta la herramienta dentro del repositorio nuestro_menu previsto.');
@@ -68,11 +87,14 @@ try {
   }
   assertCleanIndex();
   inspectSources();
+  const sharedPath = resolve(root, 'data/shared.json');
+  if(existsSync(sharedPath))validateData(readFileSync(sharedPath,'utf8'));
+  // La carga del CSV es puntual y explícita, nunca parte de una subida normal.
+  const replacement=recipebox?prepareRecipes(readFileSync(resolve(root,'../export_myrecipebox_csv_2026-11-29.csv'),'utf8')):null;
   console.log('Consultando main de vicrg33/comidApp con Git…');
   git(['fetch', 'origin', 'main']);
   const remoteHead = git(['rev-parse', 'refs/remotes/origin/main']).text;
   const hasHead = git(['rev-parse', '--verify', 'HEAD'], true).ok;
-  const sharedPath = resolve(root, 'data/shared.json');
   if (!hasHead) {
     const remotePaths = git(['ls-tree', '-r', '--name-only', remoteHead]).text.split('\n').filter(Boolean);
     if (!remotePaths.every(path => ['README.md', 'data/shared.json'].includes(path))) {
@@ -82,6 +104,9 @@ try {
       throw new Error('Existe un shared.json local. Hay que compararlo con GitHub antes de inicializar la rama.');
     }
     if (checkOnly) {
+      const remoteData=git(['show',`${remoteHead}:data/shared.json`],true);
+      if(remoteData.ok)proposedData(remoteData.text,replacement);
+      else if(categoriesOnly||recipebox)throw new Error('No existe el documento compartido al que aplicar el cambio de recetas.');
       console.log('Comprobación correcta. Se conservarán el historial remoto y el JSON compartido. No se ha preparado ni publicado ningún cambio.');
       process.exit(0);
     }
@@ -89,22 +114,51 @@ try {
     git(['reset', '--mixed', remoteHead]);
     if (remotePaths.includes('data/shared.json')) git(['restore', '--worktree', '--', 'data/shared.json']);
   } else {
-    if (!git(['merge-base', '--is-ancestor', remoteHead, 'HEAD'], true).ok) {
-      throw new Error('Hay commits remotos que aún no están en la rama local. Hay que integrarlos conservando los datos antes de subir.');
+    const remoteIsAncestor=git(['merge-base','--is-ancestor',remoteHead,'HEAD'],true).ok;
+    if(!remoteIsAncestor) {
+      if(!git(['merge-base','--is-ancestor','HEAD',remoteHead],true).ok)throw new Error('Hay divergencia entre commits locales y remotos. Revisa ambos antes de subir; no uses --force.');
+      const localDataChanged=!!git(['status','--porcelain','--','data/shared.json']).text;
+      const remoteDataChanged=!!git(['diff','--name-only','HEAD',remoteHead,'--','data/shared.json']).text;
+      const dataConflict=localDataChanged&&remoteDataChanged;
+      if(dataConflict&&!preferLocal)throw new Error('Hay cambios locales y remotos en shared.json. Hay que combinarlos o autorizar --preferir-local; no se ha sobrescrito ninguno.');
+      if(checkOnly&&dataConflict&&preferLocal)console.log('Se conservará el shared.json local autorizado y se integrará primero el avance remoto de main.');
+      if(!checkOnly) {
+        const localShared=dataConflict&&preferLocal?readFileSync(sharedPath,'utf8'):null;
+        try {
+          if(localShared!==null) {
+            git(['restore','--source=HEAD','--worktree','--','data/shared.json']);
+            // Refrescar las estadísticas del índice tras restaurar el archivo.
+            // Puede devolver 1 por otros archivos modificados, que se conservan.
+            git(['update-index','--refresh'],true);
+          }
+          git(['merge','--ff-only',remoteHead]);
+        } finally {
+          if(localShared!==null)writeFileSync(sharedPath,localShared,'utf8');
+        }
+      }
     }
     if (checkOnly) {
+      const candidate=existsSync(sharedPath)&&(remoteIsAncestor||git(['status','--porcelain','--','data/shared.json']).text)?readFileSync(sharedPath,'utf8'):git(['show',`${remoteHead}:data/shared.json`],true).text;
+      if(candidate)proposedData(candidate,replacement);
+      else if(categoriesOnly||recipebox)throw new Error('No existe el documento compartido al que aplicar el cambio de recetas.');
       console.log('Comprobación correcta. No se ha preparado ni publicado ningún cambio.');
       process.exit(0);
     }
   }
+  if(existsSync(sharedPath)) {
+    const oldText=readFileSync(sharedPath,'utf8'),next=proposedData(oldText,replacement);
+    if((categoriesOnly||recipebox)&&JSON.stringify(JSON.parse(oldText))!==JSON.stringify(next))writeFileSync(sharedPath,JSON.stringify(next,null,2)+'\n');
+  } else if(categoriesOnly||recipebox)throw new Error('No existe el documento compartido al que aplicar el cambio de recetas.');
+  // Revisar también el JSON recién incorporado y cualquier cambio generado.
+  inspectSources();
   git(['add', '--', ...paths]);
   console.log(git(['diff', '--cached', '--stat']).text || 'No hay cambios de código nuevos.');
   if (!git(['diff', '--cached', '--quiet'], true).ok) {
-    git(['commit', '-m', 'Actualizar comidApp y preparar publicación PWA']);
+    git(['commit', '-m', 'Actualizar código y datos de comidApp']);
   }
   // Una sincronización puede haber avanzado main: push rechazará ese caso, sin forzar.
   git(['push', '-u', 'origin', 'main']);
-  console.log('Código subido a https://github.com/vicrg33/comidApp. Revisa el despliegue en Actions; Pages debe usar GitHub Actions.');
+  console.log('Cambios subidos a https://github.com/vicrg33/comidApp. Los cambios de datos llegan al sincronizar; los de la web se publican mediante Actions.');
 } catch (error) {
   console.error(error.message);
   console.error('Subida detenida. No se ha forzado ni sustituido la rama remota.');

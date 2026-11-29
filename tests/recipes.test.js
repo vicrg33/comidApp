@@ -13,6 +13,14 @@ test('Escala de 4 a 2 sin mutar la receta y mantiene macros por ración',()=>{
  const r=validateRecipe(recipe(),categories); const before=structuredClone(r); const scaled=scaleRecipe(r,2);
  assert.equal(scaled.ingredients[0].quantity,200); assert.equal(scaled.ingredients[1].quantity,null); assert.equal(scaled.kcal,800); assert.deepEqual(r,before);
 });
+test('Valida, escala y sirve comidas preparadas sin tiempo, ingredientes ni pasos',()=>{
+ const ready=validateRecipe({...recipe(),name:'Croquetas SIN RECETA',isPreparedMeal:true,minutes:null,servings:1,ingredients:[],steps:[],kcal:450,macros:[11.7,37.8,50.5]},categories);
+ assert.equal(ready.minutes,null);assert.deepEqual(ready.ingredients,[]);assert.deepEqual(ready.steps,[]);
+ assert.deepEqual(scaleRecipe(ready,2),{ingredients:[],kcal:900});
+ assert.throws(()=>validateRecipe({...ready,minutes:10},categories));
+ assert.throws(()=>validateRecipe({...ready,ingredients:[{name:'pan',quantity:10,unit:'g'}]},categories));
+ assert.throws(()=>validateRecipe({...ready,steps:['Calentar.']},categories));
+});
 test('Reutiliza nombres canónicos sin fusionar singular y plural',()=>{
  const r=validateRecipe(recipe(),categories,[{ingredients:[{name:'lentejas'}]}]); assert.equal(r.ingredients[0].name,'lentejas'); assert.equal(r.name,'Lentejas caseras');
  const different=recipe(); different.ingredients[0].name='lenteja';assert.equal(validateRecipe(different,categories,[r]).ingredients[0].name,'lenteja');

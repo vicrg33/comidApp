@@ -2,6 +2,27 @@ import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { validateRecipe, validateRecipeState, initialCategories, key } from '../src/recipes.js';
+import { validateShared } from '../src/shared-state.js';
+
+export function reassignRecipeCategories(shared) {
+ validateShared(shared);
+ const next=structuredClone(shared);
+ next.recipes.categories=[...new Set([...next.recipes.categories.filter(c=>!isRetiredCategory(c)),...initialCategories])];
+ next.recipes.recipes=next.recipes.recipes.map(recipe=>{
+  const categories=categoriesForRecipe(recipe);
+  return {...recipe,categories:categories.length?categories:['Otros']};
+ });
+ return validateShared(next);
+}
+export function replaceRecipeBook(shared,replacement) {
+ validateShared(shared);validateRecipeState(replacement);
+ const next=structuredClone(shared);
+ next.recipes={...next.recipes,
+  categories:[...new Set([...next.recipes.categories.filter(c=>!isRetiredCategory(c)),...replacement.categories])],
+  recipes:structuredClone(replacement.recipes),
+  seedBatches:[...new Set([...(next.recipes.seedBatches||[]),...(replacement.seedBatches||[])])]};
+ return validateShared(next);
+}
 
 export const recipeCategories = {
  'Alubias con setas':['Legumbres','Verduras'],
