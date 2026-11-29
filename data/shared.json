@@ -6660,30 +6660,30 @@
               "outside": false,
               "dishes": [
                 {
-                  "id": "cb421861-c009-4fed-a69e-cc3381845544",
-                  "recipeId": "recipebox-20261129-f7202aa69c65",
-                  "servings": 4,
+                  "id": "552cc181-202a-488e-b436-3453e26153c7",
+                  "recipeId": "platos-20261129-arroz-con-verduras-y-tofu",
+                  "servings": 2,
                   "recipe": {
-                    "id": "recipebox-20261129-f7202aa69c65",
-                    "name": "Arroz con tofu",
+                    "id": "platos-20261129-arroz-con-verduras-y-tofu",
+                    "name": "Arroz con verduras y tofu",
                     "categories": [
                       "Arroces",
                       "Legumbres",
                       "Verduras"
                     ],
-                    "minutes": 90,
-                    "servings": 4,
-                    "kcal": 467,
+                    "minutes": 40,
+                    "servings": 2,
+                    "kcal": 573,
                     "macros": [
-                      17.6,
-                      59.9,
-                      22.5
+                      19.3,
+                      39.5,
+                      41.2
                     ],
                     "ingredients": [
                       {
-                        "name": "pimiento verde",
-                        "quantity": 1,
-                        "unit": "unidades"
+                        "name": "tofu",
+                        "quantity": 300,
+                        "unit": "g"
                       },
                       {
                         "name": "pimiento rojo",
@@ -6691,29 +6691,24 @@
                         "unit": "unidades"
                       },
                       {
-                        "name": "pimiento amarillo",
+                        "name": "calabacín",
                         "quantity": 1,
                         "unit": "unidades"
                       },
                       {
-                        "name": "cebolla",
+                        "name": "zanahoria",
                         "quantity": 1,
                         "unit": "unidades"
                       },
                       {
-                        "name": "tofu",
-                        "quantity": 400,
-                        "unit": "g"
-                      },
-                      {
-                        "name": "arroz seco",
-                        "quantity": 300,
-                        "unit": "g"
-                      },
-                      {
-                        "name": "salsa de soja",
-                        "quantity": 40,
+                        "name": "leche de coco ligera",
+                        "quantity": 200,
                         "unit": "ml"
+                      },
+                      {
+                        "name": "arroz basmati seco",
+                        "quantity": 100,
+                        "unit": "g"
                       },
                       {
                         "name": "aceite de oliva virgen extra",
@@ -6721,41 +6716,48 @@
                         "unit": "g"
                       },
                       {
-                        "name": "agua",
-                        "quantity": null,
-                        "unit": "al gusto"
+                        "name": "curry en polvo",
+                        "quantity": 1,
+                        "unit": "cucharada"
                       },
                       {
-                        "name": "vinagre",
+                        "name": "jengibre",
+                        "quantity": 10,
+                        "unit": "g"
+                      },
+                      {
+                        "name": "cúrcuma",
+                        "quantity": 1,
+                        "unit": "cucharadita"
+                      },
+                      {
+                        "name": "salsa de soja",
+                        "quantity": 20,
+                        "unit": "ml"
+                      },
+                      {
+                        "name": "sal",
                         "quantity": null,
                         "unit": "al gusto"
                       }
                     ],
                     "steps": [
-                      "Pones a marinar el tofu en cubitos en la salsa de soja (rebajada con agua y vinagre) mínimo 1 hora",
-                      "Salteas el pimiento con la cebolla, cuando estén medio hechos echamos el tofu a saltear.",
-                      "Paralelamente cocemos el arroz, mezclamos todo y a comer"
+                      "Enjuaga y seca el tofu; córtalo en dados y dóralo con el aceite.",
+                      "Saltea las verduras troceadas. Añade curry, jengibre y cúrcuma.",
+                      "Vierte la leche de coco y la soja, incorpora el tofu y cocina 5–7 minutos. Sirve con el arroz cocido."
                     ],
                     "nutritionEstimate": {
                       "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
-                      "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. pimiento verde 150 g comestibles; pimiento rojo 150 g comestibles; pimiento amarillo 150 g comestibles; cebolla 150 g comestibles; tofu 400 g comestibles; arroz seco 300 g comestibles; salsa de soja 40 g comestibles; aceite de oliva virgen extra 15 g comestibles",
-                      "proteinGrams": 82.35,
-                      "carbGrams": 279.5,
-                      "fatGrams": 46.64,
+                      "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. tofu 300 g comestibles; pimiento rojo 150 g comestibles; calabacín 200 g comestibles; zanahoria 80 g comestibles; leche de coco ligera 200 g comestibles; arroz basmati seco 100 g comestibles; aceite de oliva virgen extra 15 g comestibles; curry en polvo 6 g comestibles; jengibre 10 g comestibles; cúrcuma 3 g comestibles; salsa de soja 20 g comestibles",
+                      "proteinGrams": 55.3,
+                      "carbGrams": 113.35,
+                      "fatGrams": 52.46,
                       "residualAlcoholGrams": 0
                     },
-                    "importSource": {
-                      "file": "export_myrecipebox_csv_2026-11-29.csv",
-                      "originalServings": "",
-                      "originalMinutes": "",
-                      "originalIngredients": "- Un pimiento verde, uno rojo y uno amarillo\n- Una cebolla\n- Dos packs de tofu\n- Arroz\n- Salsa de soja",
-                      "notes": "",
-                      "source": ""
-                    },
                     "macrosGrams": [
-                      20.548000000000002,
-                      69.93325,
-                      11.675
+                      27.64725,
+                      56.58375,
+                      26.23066666666667
                     ]
                   }
                 }
