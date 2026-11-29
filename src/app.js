@@ -51,9 +51,10 @@ function renderSettings() {
   content.innerHTML = `<div class="page-heading"><div><p class="eyebrow">A vuestra manera</p><h1>Ajustes</h1><p class="muted">Preferencias y conexión</p></div></div><div class="settings-grid"><section class="panel"><h2>Preferencias generales</h2><div class="setting-row"><span>Categorías de recetas</span><button class="text-button" data-categories>Ver categorías ↗</button></div></section><section class="panel">${sync.settingsMarkup()}</section><section class="panel">${pwa.settingsMarkup()}</section></div>`;
 }
 
-function openDialog(title, body) {
+function openDialog(title, body, headerActions = '') {
   if(!dialog.open)dialogOpener=document.activeElement;
   document.querySelector('#dialog-title').textContent = title;
+  document.querySelector('#dialog-header-actions').innerHTML = headerActions;
   document.querySelector('#dialog-body').innerHTML = body;
   if(!dialog.open)dialog.showModal();
   dialog.querySelector('#dialog-body input:not([disabled]), #dialog-body textarea, #dialog-body select, #dialog-body button')?.focus();

@@ -56,7 +56,6 @@ small, .small { font-size: .8rem; }
 .week-nav { display: flex; align-items: center; gap: 6px; font-size: .85rem; white-space: nowrap; }
 .icon-button { background: transparent; border: 1px solid var(--line); border-radius: 9px; min-width: 44px; min-height: 44px; font-size: 1.5rem; line-height: 1; }
 .icon-button:hover { background: var(--lunch); }
-.dish-detail-actions { display: flex; justify-content: flex-end; margin: -4px 0 8px; }
 .delete-dish { color: #914735; border-color: #dfc9c0; }
 .delete-dish:hover { background: #fbf0eb; }
 .delete-dish svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
@@ -66,9 +65,9 @@ small, .small { font-size: .8rem; }
 .text-link:hover, .text-button:hover { text-decoration: underline; }
 .week-grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 8px; }
 .day { min-width: 0; display: grid; grid-template-rows: 44px 1fr 1fr; gap: 8px; }
-.day-label { display: flex; align-items: baseline; justify-content: center; gap: 6px; color: var(--olive); font-size: .75rem; text-transform: uppercase; }
+.day-label { display: flex; align-items: center; justify-content: center; gap: 6px; color: var(--olive); font-size: .75rem; text-transform: uppercase; }
 .day-label strong { font-size: 1.2rem; font-weight: 600; }
-.is-today .day-label strong { background: var(--olive); color: white; border-radius: 50%; width: 32px; height: 32px; text-align: center; }
+.is-today .day-label strong { display: grid; place-items: center; background: var(--olive); color: white; border-radius: 50%; width: 32px; height: 32px; line-height: 1; text-align: center; }
 .meal { border-radius: 10px; padding: 8px; min-width: 0; min-height: 150px; }
 .meal.lunch { background: var(--lunch); }
 .meal.dinner { background: var(--dinner); }
@@ -178,9 +177,11 @@ input[type="checkbox"], input[type="radio"] { width: 22px; height: 22px; flex-sh
 .return-week { margin-bottom: 12px; }
 dialog { border: 0; border-radius: 18px; width: min(580px, calc(100% - 32px)); max-height: calc(100vh - 40px); max-height: calc(100dvh - 40px); overflow-y: auto; overscroll-behavior: contain; padding: 24px; color: var(--ink); box-shadow: 0 24px 80px #24341c30; }
 dialog::backdrop { background: #24341c66; }
-.dialog-header { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 12px; }
-.dialog-header h2 { font-size: 1.4rem; }
+.dialog-header { display: flex; align-items: center; justify-content: flex-start; gap: 10px; margin-bottom: 12px; }
+.dialog-header h2 { min-width: 0; max-width: 70%; font-size: 1.4rem; overflow-wrap: anywhere; }
+.dialog-header-actions { display: flex; align-items: center; }
 .dialog-header button { flex-shrink: 0; }
+.dialog-header > [data-close] { margin-left: auto; }
 #dialog-body h3 { margin: 24px 0 12px; }
 .detail-nutrition { background: var(--background); border-radius: 10px; padding: 16px; margin-top: 20px; }
 .ingredient-list { list-style: none; padding: 0; margin: 0; }
