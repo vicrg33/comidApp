@@ -6804,7 +6804,62 @@
             }
           }
         ],
-        "shopping": null
+        "shopping": {
+          "schemaVersion": 1,
+          "signature": "[{\"id\":\"[\\\"aceite de oliva virgen extra\\\",\\\"g\\\"]\",\"name\":\"aceite de oliva virgen extra\",\"quantity\":10,\"unit\":\"g\"},{\"id\":\"[\\\"cebolla\\\",\\\"unidades\\\"]\",\"name\":\"cebolla\",\"quantity\":0.5,\"unit\":\"unidades\"},{\"id\":\"[\\\"lentejas pardinas secas\\\",\\\"g\\\"]\",\"name\":\"lentejas pardinas secas\",\"quantity\":160,\"unit\":\"g\"},{\"id\":\"[\\\"patata\\\",\\\"unidades\\\"]\",\"name\":\"patata\",\"quantity\":1,\"unit\":\"unidades\"},{\"id\":\"[\\\"zanahoria\\\",\\\"unidades\\\"]\",\"name\":\"zanahoria\",\"quantity\":1.25,\"unit\":\"unidades\"}]",
+          "items": [
+            {
+              "id": "[\"aceite de oliva virgen extra\",\"g\"]",
+              "name": "aceite de oliva virgen extra",
+              "quantity": 10,
+              "unit": "g",
+              "requiredQuantity": 10,
+              "override": false,
+              "bought": false,
+              "manual": false
+            },
+            {
+              "id": "[\"cebolla\",\"unidades\"]",
+              "name": "cebolla",
+              "quantity": 0.5,
+              "unit": "unidades",
+              "requiredQuantity": 0.5,
+              "override": false,
+              "bought": false,
+              "manual": false
+            },
+            {
+              "id": "[\"lentejas pardinas secas\",\"g\"]",
+              "name": "lentejas pardinas secas",
+              "quantity": 160,
+              "unit": "g",
+              "requiredQuantity": 160,
+              "override": false,
+              "bought": false,
+              "manual": false
+            },
+            {
+              "id": "[\"patata\",\"unidades\"]",
+              "name": "patata",
+              "quantity": 1,
+              "unit": "unidades",
+              "requiredQuantity": 1,
+              "override": false,
+              "bought": false,
+              "manual": false
+            },
+            {
+              "id": "[\"zanahoria\",\"unidades\"]",
+              "name": "zanahoria",
+              "quantity": 1.25,
+              "unit": "unidades",
+              "requiredQuantity": 1.25,
+              "override": false,
+              "bought": false,
+              "manual": false
+            }
+          ]
+        }
       }
     }
   }
