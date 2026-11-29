@@ -70,9 +70,10 @@ export function formatAmount(quantity,unit) {
   if(quantity>0 && Number(formatted.replaceAll('.','').replace(',','.'))===0)return `<0,001 ${unit}`;
   return `${formatted} ${unit}`;
 }
-export function sortedItems(list) {return [...(list?.items||[])].sort((a,b)=>a.name.localeCompare(b.name,'es')||a.unit.localeCompare(b.unit,'es'));}
+const alphabetically = (a,b) => a.name.localeCompare(b.name,'es')||a.unit.localeCompare(b.unit,'es');
+export function sortedItems(list) {return [...(list?.items||[])].sort((a,b)=>Number(a.bought)-Number(b.bought)||alphabetically(a,b));}
 export function shareText(list,weekLabel,all=false) {
-  const rows=sortedItems(list).filter(item=>all||!item.bought);
+  const rows=[...(list?.items||[])].filter(item=>all||!item.bought).sort(alphabetically);
   if(!rows.length)throw new Error(all?'La lista está vacía.':'No quedan productos pendientes.');
   return `Compra · ${weekLabel}\n${rows.map(item=>`${item.bought?'[x]':'[ ]'} ${item.name} — ${formatAmount(item.quantity,item.unit)}`).join('\n')}`;
 }
