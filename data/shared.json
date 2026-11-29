@@ -6815,7 +6815,7 @@
               "unit": "g",
               "requiredQuantity": 10,
               "override": false,
-              "bought": true,
+              "bought": false,
               "manual": false
             },
             {
@@ -6835,7 +6835,7 @@
               "unit": "g",
               "requiredQuantity": 160,
               "override": false,
-              "bought": false,
+              "bought": true,
               "manual": false
             },
             {
@@ -6845,7 +6845,7 @@
               "unit": "unidades",
               "requiredQuantity": 1,
               "override": false,
-              "bought": false,
+              "bought": true,
               "manual": false
             },
             {
@@ -6855,7 +6855,7 @@
               "unit": "unidades",
               "requiredQuantity": 1.25,
               "override": false,
-              "bought": false,
+              "bought": true,
               "manual": false
             }
           ]
