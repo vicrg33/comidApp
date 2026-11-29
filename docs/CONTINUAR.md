@@ -1,49 +1,77 @@
 # Continuación de comidApp
 
-## Punto de reanudación
+## Punto actual
 
-La fase 5 está en curso. En el nuevo chat el plugin GitHub ya funciona para lectura autenticada: cuenta `vicrg33` y repositorio público `vicrg33/comidApp` confirmados. **Bloqueo real de escritura:** crear un blob y crear `.gitignore` mediante Contents API devolvieron `403 Resource not accessible by integration`, aunque la cuenta tiene permisos de escritura. No pedir reinstalar ni reconectar por defecto; distinguir permisos de la integración del PAT independiente de la aplicación.
+**Fase 6 aprobada; fase 7 en curso, publicación pendiente de la terminal del usuario.** El usuario autoriza: «Si, subelo porque hasta que no esté subida no puedo comprobar el PWA con el movil». La subida y Pages están autorizados; no pedir de nuevo esa aprobación.
 
-Proyecto: `D:\comidApp\nuestro_menu`, dentro del espacio de trabajo `D:\comidApp`. Repositorio público único acordado: **vicrg33/comidApp**, remoto local `origin` configurado a `https://github.com/vicrg33/comidApp.git`. El remoto tiene rama `main`, el README inicial y ahora `data/shared.json` publicado por la aplicación. Conservar tanto el historial inicial (commit `a9f413d442757bc201690712a118281dc84e316f`) como los nuevos commits/datos de la aplicación. El frontend ya está subido desde la terminal del usuario, commit `cdbbd99`, con historial y JSON conservados; Pages aún no está configurado. Git local está en main y contiene los commits remotos previos más el código; la documentación de resultados posteriores tiene cambios locales.
+Proyecto: `D:\comidApp\nuestro_menu`. Repositorio público único: `vicrg33/comidApp`, rama `main`, remoto HTTPS configurado. La fase 5 quedó validada por el usuario: lectura/escritura reales, segundo navegador, cambio recibido sin conflicto, conflicto deliberado y elección de versión, token inválido conservando la conexión previa y recuperación Offline → No throttling. Código final de fase 5 subido, commit `6b28690`; el plugin verifica `GitHubError.name`. Datos compartidos en `data/shared.json`, cuyo historial y contenido deben conservarse.
 
-**Última interacción del usuario:** confirma que un token de prueba inválido se rechaza sin romper la conexión anterior y que funciona la recuperación Offline → No throttling con guardado y sincronización. Con ello están completas las pruebas funcionales reales de fase 5, incluidos intercambio y conflicto deliberado. Pasan 48 pruebas y `npm.cmd run check`. El código principal ya está subido (`cdbbd99`), verificado por el plugin, con datos e historial conservados. **Trabajo inmediato pendiente:** subir el ajuste final de `GitHubError.name`, su prueba, la inclusión de la herramienta de subida en check y documentación final; usar la terminal del usuario porque la del agente no alcanza GitHub y el plugin rechaza escrituras. Primero `git pull --ff-only origin main` para incorporar los nuevos commits de datos y después `node scripts/subir-github.mjs`. Verificar con el plugin la versión final y el JSON. A continuación presentar resumen de fase 5 y esperar aprobación expresa antes de iniciar fase 6. No se ha iniciado PWA ni Pages. Nunca solicitar token, cabeceras Authorization ni exportaciones de red.
+Los cambios de fases 6–7 aún están sin subir al preparar esta actualización. También se conserva el tutorial `docs/EDITAR_RECETAS_JSON.md` y su enlace en README, solicitados antes de iniciar la fase 6. No borrar ese trabajo ni incluir tokens en archivos, comandos, capturas, URLs o chat.
 
-## Instrucciones del usuario que siguen vigentes
+## Publicación preparada y petición pendiente
 
-Leer `PROMPT_CODEX.md`, `ESPECIFICACIONES.md` y las ocho imágenes `maquetas/`; los acuerdos posteriores de `docs/DECISIONES.md` prevalecen. Llevar el proyecto completo hasta GitHub Pages y puesta en marcha, de forma incremental. Al terminar cada fase, resumir pruebas/cambios y esperar aprobación antes de la siguiente. No avanzar a fases 6–7 sin terminar y aprobar la 5.
+- `.github/workflows/pages.yml` comprueba sintaxis/pruebas y publica `dist` mediante acciones oficiales, sin PAT. Se activa por código/configuración, nunca por commits exclusivos de datos, o manualmente. Requiere elegir **GitHub Actions** en Settings → Pages.
+- `scripts/build-pages.mjs` empaqueta solo HTML, módulos, estilos, iconos, manifiesto, worker y aviso. No copia datos ni documentación; rechaza recursos imprevistos y elimina residuos de dist. Este directorio está ignorado por Git.
+- La herramienta de subida incluye el workflow y actualiza su mensaje de commit. `docs/PUBLICAR.md` describe publicación y primera conexión: en la URL nueva se deben importar los datos existentes de GitHub, sin publicar las muestras sobre ellos.
+- Comprobación final de esta fase: **58 pruebas satisfactorias**, sintaxis y build. Las pruebas de subida usan un remoto temporal local, sin acreditar publicación real.
+- El plugin confirma lectura; no repetir escrituras rechazadas sin cambio de acceso. Chrome nativo vuelve a fallar dos veces con «failed to activate captured window» tras refrescar selección; se abandona ese intento.
 
-Fases 0–4 aprobadas. Menú, recetario y compra funcionan y el usuario los ha probado. Hay diez recetas iniciales completas de ejemplo que se guardan una vez sin sobrescribir las previas (se observaron 11 recetas en Chrome).
+Se ha pedido al usuario por pregunta asíncrona activar GitHub Actions en https://github.com/vicrg33/comidApp/settings/pages y ejecutar desde su PowerShell:
 
-Decisiones principales: personas por comida/cena independientes de raciones preparadas; snapshots de recetas conservados en menú actual/futuro/histórico; kcal por ración y macronutrientes solo en porcentajes, sin gramos; tolerancia ±0,1 puntos normalizada a 100 %. El selector de raciones del detalle de Recetario es temporal; las raciones del Menú se guardan. Fuera de casa exige quitar primero los platos. Compra se actualiza al pulsar Generar, restablece cantidades del menú y conserva manuales; cualquier cambio efectivo de cantidad desmarca comprado. Borrar vacía la compra completa con confirmación, sin tocar el menú. Dos móviles Android y **un único PAT compartido**, limitado al repositorio, recordado solo con consentimiento. Nunca pedir ni recibir el token por chat.
+```powershell
+Set-Location D:\comidApp\nuestro_menu
+git pull --ff-only origin main
+if ($LASTEXITCODE -eq 0) { node scripts/subir-github.mjs }
+```
 
-## Estado técnico
+Esperar el resultado de esa petición, sin repetir autorización ni forzar la rama. Tras «Código subido», verificar con el plugin el workflow y los recursos y comprobar despliegue en Actions/HTTPS. La URL prevista es https://vicrg33.github.io/comidApp/; todavía no se afirma que esté disponible. Después guiar la primera conexión/importación e instalación en ambos Android y validar sincronización/actualización. Fase 7 sigue sin cerrar.
 
-HTML/CSS/JavaScript modular sin dependencias de producción. `npm.cmd run check` y `npm.cmd test` pasan; **48 pruebas**: 25 de funcionalidades previas, 21 de GitHub/sincronización con respuestas simuladas y 2 de subida contra repositorios temporales locales.
+## Acuerdos vigentes
 
-- `src/recipes.js`, `src/recipe-ui.js`: recetario y almacenamiento local `nuestro-menu.recetario.v1`.
-- `src/menu.js`, `src/menu-ui.js`: menú, snapshots, retención de cinco semanas anteriores + actual + futuras y almacenamiento `nuestro-menu.menu.v1` (incluye compra).
-- `src/shopping.js`, `src/shopping-ui.js`: compra funcional.
-- `src/github.js`: Contents API con SHA, ETag, UTF-8/Base64, errores sin secretos y combinación de tres versiones.
-- `src/sync.js`: cola, reintentos, conflictos y conservación de cambios durante peticiones.
-- `src/shared-state.js`, `src/sync-ui.js`: esquema compartido y controles de conexión, consentimiento, primera publicación/importación/combinación, sustitución/olvido de token y resolución de conflictos.
-- `data/README.md`: `data/shared.json` es el documento conjunto para evitar escrituras parciales de recetas/menú/compra. Ya existe en GitHub, creado por la aplicación mediante la API. La herramienta de subida recuperó la copia del JSON desde el remoto para no preparar su borrado; la aplicación sigue leyendo y escribiendo datos frescos mediante la API, no ese archivo estático.
-- `docs/GITHUB.md`: pasos concretos para crear repositorio, generar PAT limitado a Contents lectura/escritura e introducirlo desde la aplicación. Describe pruebas reales y mantenimiento del token.
-- `docs/FASES.md`: registro completo y límites de verificación.
+Leer las especificaciones y el prompt del proyecto; `docs/DECISIONES.md` prevalece sobre requisitos antiguos. Fases 0–5 aprobadas. Al terminar cada fase, resumir cambios, pruebas y límites, y esperar aprobación de la siguiente.
 
-Comandos desde la carpeta del proyecto: `npm.cmd run dev`, abrir `http://127.0.0.1:4173/`. Ya había un servidor local activo en 4173; comprobar antes de iniciar otro. PowerShell bloquea npm.ps1: usar npm.cmd. La URL local no es accesible desde Android; se probarán los móviles con la futura URL HTTPS de Pages.
+HTML/CSS/JavaScript modular sin dependencias de producción; único repositorio público para código y JSON y futuro Pages. Dos Android y un único PAT compartido con Contents lectura/escritura, limitado al repositorio, introducido exclusivamente en Ajustes y recordado solo con consentimiento.
 
-Git requiere `git -c safe.directory=D:/comidApp/nuestro_menu ...` desde el usuario de sandbox por distinto propietario. No se modificó safe.directory global. `gh` no estaba instalado; un intento de obtener el binario oficial portátil falló por falta de acceso de red de la terminal, antes de descargar nada. `.local/` está ignorado. En este chat se repitió `git ls-remote origin`: tampoco conecta con GitHub por HTTPS. El plugin sí lee, pero rechaza escrituras. `docs/GITHUB.md` incluye una alternativa de subida desde PowerShell del usuario, solo para el estado inicial comprobado, conservando el commit remoto y sin forzar el push.
+Personas por comida/cena independientes de raciones; kcal por ración y macronutrientes solo en porcentajes, tolerancia ±0,1 puntos normalizada a 100 %. Snapshots conservados también en menús actuales y futuros. Las raciones de consulta del Recetario son temporales; las del Menú se guardan. Fuera de casa exige quitar antes los platos. Compra se actualiza al pulsar Generar: restablece cantidades automáticas, conserva manuales y desmarca cambios efectivos de cantidad. Borrar compra requiere confirmación y no toca el menú. Sin funciones descartadas.
 
-## Trabajo inmediato autorizado
+## Implementación de fase 6
 
-1. Cuenta, repositorio y rama verificados mediante el plugin. Lectura, escritura, intercambio y conflicto deliberado ya comprobados; terminar las pruebas de errores pendientes.
-2. Conectar el repositorio público único sin sobrescribir contenido existente; subir código cuando haya un canal con escritura efectiva. La creación y publicación están solicitadas desde el inicio, pero deben respetarse las fases y requisitos de aprobación. No repetir escrituras de prueba sin un cambio de permisos o conexión que lo justifique.
-3. Revisar la implementación de fase 5, probar su interfaz y completar lectura/escritura real en la API. El PAT para la aplicación lo genera e introduce el usuario en Ajustes, nunca se copia al chat, código, URL, commits o logs. Acceder a campos de token o capturas sin revelarlos.
-4. Probar intercambio de cambios en dos navegadores y un conflicto real. No llamar terminada la fase por las pruebas simuladas. Si necesita participación del usuario, indicar exactamente qué hacer y qué comprobar.
-5. Tras validación real, resumir fase 5 y pedir aprobación para fase 6 (PWA/accesibilidad/revisión integrada). Fase 7: Pages HTTPS y puesta en marcha en Android.
+- `manifest.webmanifest`, PNG 192/512 y maskable, y generador `scripts/generate-icons.mjs` sin dependencias. `start_url` y `scope` relativos. Se omite `id` explícito: Chrome resolvía `id: ./` contra el origen; sin él la identidad conserva la URL de inicio bajo `/comidApp/`.
+- `src/pwa.js`: instalación desde Ajustes si el navegador la ofrece, instrucciones alternativas, aviso de actualización y recarga voluntaria. Bloquea recarga con modal abierto o personas por defecto modificadas sin guardar; otra pestaña no fuerza recarga.
+- `sw.js`, VERSION v2: navegación desde red, solo almacena `offline.html`; no guarda frontend, JSON, API ni autorización. Limpia solo cachés antiguas de su scope. No añade nuevo modo de edición offline.
+- Foco inicial y retorno al cerrar ventanas, ajustes de textos largos y zonas seguras móviles, retirada de textos de fase/prototipo. Corregidos singular «1 día» y un aviso obsoleto de Compra.
+- `scripts/dev.mjs`: MIME de manifiesto y `BASE_PATH` opcional para probar subruta. `scripts/subir-github.mjs` incluye los archivos PWA. No hay workflow Pages todavía.
+- Documentación: `docs/PWA.md`, README, DECISIONES y FASES. En la fase 7 se añade `docs/PUBLICAR.md` y el workflow de Pages.
 
-No hay PWA ni workflow de Pages todavía. El futuro despliegue debe funcionar bajo `/comidApp/` y excluir cambios solo de `data/` para evitar despliegues por cada edición. No añadir funcionalidades descartadas.
+## Pruebas y vista de revisión
 
-## Herramientas de interfaz y verificación previa
+`npm.cmd run check` y `npm.cmd test`: **57 pruebas** (48 anteriores, 8 de PWA y 1 HTTP de subdirectorio). Revisar el resultado final de estos comandos si se realizan cambios nuevos. Pruebas con navegador simulado para algunas políticas PWA y servidor HTTP real temporal para rutas/tipos. Los detalles y límites están en FASES y PWA.
 
-El navegador integrado no estaba disponible en la conversación anterior. Se pudo controlar Chrome nativo con `cua_repl`, aunque varias veces falló «failed to activate captured window» o la geometría de elementos. En este chat se leyó la habilidad computer-use y sus guías; dos intentos con `node_repl` y `@oai/sky` fallaron también con `failed to activate captured window`, tras refrescar la selección. No se completó la revisión interactiva de fase 5 ni se probaron Android físico o sincronización real. Leer las guías de herramientas vigentes antes de continuar; no usar métodos de UI alternativos no autorizados. La vista local sí responde HTTP 200; sintaxis y las 40 pruebas se han vuelto a comprobar satisfactoriamente.
+Revisión real en Chrome nativo: menú de escritorio, 390 y 320 px; recetario y formulario a 320; Ajustes 320/768; menú y compra a 768 y compra a 320. No se observó desbordamiento horizontal en esas vistas. Foco en Nombre, Tab y Escape con retorno al botón de apertura comprobados. Chrome ofrece instalación; no se instaló una PWA de escritorio.
+
+Recorrido aislado: añadir Arroz con verduras y huevo al lunes, generar 7 productos, marcar aceite y ver progreso 1/7. DevTools confirma identidad/inicio/scope en `/comidApp/`, worker activo y caché v2 con solo offline.html. Caída real del servidor de prueba → aviso sin conexión → reinicio y reintento conserva menú/compra. Actualización real v1→v2: bloquea recarga con personas 3 sin guardar, permite tras guardar, recarga manteniendo 3 y retira aviso/caché vieja.
+
+Vista de revisión activa: **http://127.0.0.1:4174/comidApp/**. Sesión de servidor de herramientas 59679 (puede no persistir tras reinicio de herramientas). Se arrancó con PORT=4174 y BASE_PATH=/comidApp/. Tiene almacenamiento separado, 10 recetas de ejemplo, un plato, compra y personas por defecto 3. No se configuró token ni se enviaron esos datos a GitHub. El servidor habitual de 4173 se conserva y su almacenamiento no se ha modificado. Chrome quedó en la vista de prueba de Ajustes, con DevTools y emulación cerrados.
+
+Si hay que arrancar de nuevo:
+
+```powershell
+Set-Location D:\comidApp\nuestro_menu
+$env:PORT = '4174'
+$env:BASE_PATH = '/comidApp/'
+npm.cmd run dev
+```
+
+Comprobar puerto antes de arrancar otro servidor. El servidor habitual de 4173 que venía de fase 5 necesita reiniciarse para cargar los MIME nuevos; los archivos JS/HTML nuevos sí se leen desde disco. No confundir los datos de prueba de 4174 con los compartidos de 4173 o de la futura URL HTTPS.
+
+## GitHub y herramientas
+
+El plugin GitHub lee la cuenta y el repositorio. Sus escrituras devolvieron 403 Resource not accessible by integration; no repetirlas sin un cambio de acceso. La terminal del agente no alcanza GitHub. El usuario ha subido código correctamente desde su PowerShell con la autenticación normal de Git, sin PAT en comandos.
+
+Para la próxima subida desde su terminal, incorporar antes commits de datos con `git pull --ff-only origin main` y ejecutar `node scripts/subir-github.mjs`. Si algo falla, revisar sin forzar ni descartar trabajo. El script conserva JSON/historial y rechaza divergencias. Sus pruebas usan repositorios temporales locales. `git -c safe.directory=D:/comidApp/nuestro_menu ...` evita el distinto propietario del sandbox sin tocar la configuración global. Usar `npm.cmd`, no npm.ps1.
+
+El host de automatización de navegador no está disponible. El control nativo con la habilidad computer-use y @oai/sky sí funcionó tras activar/restaurar la ventana minimizada. Seleccionar desde el inventario, activar y refrescar. Algunos clics por índice devuelven coordinate input geometry is unavailable; usar capturas nuevas y coordenadas. La propiedad de foco del árbol de accesibilidad podía quedarse en la barra de direcciones: comprobar foco visualmente antes de escribir. No leer ni revelar el token. Al envolver resultados de node_repl en functions, reenviar los bloques de imagen con image(), nunca serializar sus datos con text().
+
+## Próximo paso
+
+La fase 6 ya está aprobada. Continuar la publicación autorizada según la petición pendiente al principio de este documento. Falta verificar subida y despliegue real, HTTPS, instalación/icono/alcance en ambos Android y sincronización/actualización desde la URL definitiva. No se afirma una auditoría completa con lectores de pantalla ni instalación física realizada. Registrar resultados y esperar aprobación final al completar la fase 7.

@@ -26,7 +26,7 @@ button:disabled, input:disabled { cursor: default; }
 button:disabled { opacity: .65; }
 button, a { touch-action: manipulation; }
 a { color: var(--olive); text-underline-offset: 4px; }
-button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible { outline: 3px solid #314d28; outline-offset: 4px; }
+button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible, summary:focus-visible { outline: 3px solid #314d28; outline-offset: 4px; }
 main:focus { outline: none; }
 [hidden] { display: none !important; }
 h1, h2, h3, p { margin: 0; }
@@ -48,6 +48,8 @@ small, .small { font-size: .8rem; }
 .prototype-note { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; border-block: 1px solid var(--line); padding: 10px 0; color: var(--muted); font-size: .75rem; }
 .prototype-note strong { color: var(--olive); font-weight: 600; }
 .status-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--olive); }
+.update-notice { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; background: var(--lunch); border-radius: 10px; margin-top: 16px; padding: 16px; }
+.update-notice p { flex: 1 1 240px; }
 .page-heading { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 30px 0 24px; }
 .page-heading p.muted { margin-top: 8px; font-size: .9rem; }
 .eyebrow { text-transform: uppercase; font-size: .65rem; font-weight: 700; letter-spacing: .14em; color: var(--olive); margin-bottom: 7px; }
@@ -115,7 +117,7 @@ textarea { resize: vertical; }
 .recipe-card { position: relative; background: white; border: 1px solid transparent; border-radius: 14px; padding: 20px; text-align: left; min-width: 0; }
 .recipe-card:hover { border-color: #a8b89c; }
 .recipe-card-top { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
-.recipe-card-top h2 { font-size: 1rem; }
+.recipe-card-top h2 { font-size: 1rem; min-width: 0; overflow-wrap: anywhere; }
 .recipe-card-top > span { white-space: nowrap; font-size: .85rem; color: var(--muted); }
 .recipe-card-top small { display: block; font-size: .65rem; text-align: right; }
 .recipe-time { float: right; }
@@ -128,12 +130,12 @@ textarea { resize: vertical; }
 .shopping-progress span { font-size: .85rem; }
 .shopping-list { padding: 0; margin: 12px 0 0; list-style: none; }
 .shopping-list li { display: flex; gap: 8px; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--line); min-height: 64px; }
-.shopping-item { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.shopping-item { display: flex; align-items: center; gap: 12px; min-width: 0; flex: 1; }
 .shopping-item span { overflow-wrap: anywhere; }
 input[type="checkbox"], input[type="radio"] { width: 22px; height: 22px; flex-shrink: 0; accent-color: var(--olive); margin: 0; }
 .shopping-item input:disabled { opacity: 1; }
 .bought span { text-decoration: line-through; color: var(--muted); }
-.quantity-button { border: 0; background: transparent; color: var(--muted); font-size: .85rem; min-height: 44px; padding: 8px 0 8px 8px; display: flex; gap: 16px; white-space: nowrap; }
+.quantity-button { border: 0; background: transparent; color: var(--muted); font-size: .85rem; min-height: 44px; min-width: 0; max-width: 50%; padding: 8px 0 8px 8px; display: flex; gap: 16px; text-align: right; overflow-wrap: anywhere; }
 .quantity-button span { color: var(--olive); }
 .add-product { margin-top: 12px; }
 .shopping-actions > p { margin: 12px 0 18px; font-size: .85rem; }
@@ -150,7 +152,7 @@ input[type="checkbox"], input[type="radio"] { width: 22px; height: 22px; flex-sh
 .conflict-choice pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: .75rem; background: var(--background); padding: 12px; border-radius: 8px; }
 [data-sync-message][data-kind="error"], [data-sync-message][data-kind="auth-error"], [data-sync-message][data-kind="conflict"] { color: #913b28; }
 .sync-options { margin-top: 20px; }
-.sync-options > summary { cursor: pointer; color: var(--olive, #526b45); font-weight: 600; padding: 8px 0; }
+.sync-options > summary { cursor: pointer; color: var(--olive); font-weight: 600; padding: 8px 0; min-height: 44px; }
 .divider { border-top: 1px solid var(--line); margin-top: 24px; }
 .preview-caption { font-size: .75rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: 14px; margin-top: 20px; }
 .settings-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; align-items: start; }
@@ -164,7 +166,7 @@ input[type="checkbox"], input[type="radio"] { width: 22px; height: 22px; flex-sh
 .connection-state { background: var(--background); padding: 5px 8px; border-radius: 5px; font-size: .8rem; }
 .empty-state { padding: 28px 0; color: var(--muted); font-size: .9rem; }
 .return-week { margin-bottom: 12px; }
-dialog { border: 0; border-radius: 18px; width: min(580px, calc(100% - 32px)); max-height: calc(100dvh - 40px); padding: 24px; color: var(--ink); box-shadow: 0 24px 80px #24341c30; }
+dialog { border: 0; border-radius: 18px; width: min(580px, calc(100% - 32px)); max-height: calc(100vh - 40px); max-height: calc(100dvh - 40px); overflow-y: auto; overscroll-behavior: contain; padding: 24px; color: var(--ink); box-shadow: 0 24px 80px #24341c30; }
 dialog::backdrop { background: #24341c66; }
 .dialog-header { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 12px; }
 .dialog-header h2 { font-size: 1.4rem; }
@@ -173,7 +175,8 @@ dialog::backdrop { background: #24341c66; }
 .detail-nutrition { background: var(--background); border-radius: 10px; padding: 16px; margin-top: 20px; }
 .ingredient-list { list-style: none; padding: 0; margin: 0; }
 .ingredient-list li { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: .9rem; }
-.ingredient-list strong { white-space: nowrap; font-weight: 600; }
+.ingredient-list span { min-width: 0; overflow-wrap: anywhere; }
+.ingredient-list strong { max-width: 50%; overflow-wrap: anywhere; text-align: right; font-weight: 600; }
 .daily-nutrition li { flex-wrap: wrap; }
 .daily-nutrition strong { white-space: normal; }
 .steps { padding-left: 24px; }
@@ -222,7 +225,7 @@ fieldset { border: 1px solid var(--line); border-radius: 8px; padding: 12px; min
   .panel { padding: 20px; }
 }
 @media (max-width: 720px) {
-  .app-shell { padding: 0 16px 84px; }
+  .app-shell { padding: 0 16px calc(84px + env(safe-area-inset-bottom)); padding-left: max(16px, env(safe-area-inset-left)); padding-right: max(16px, env(safe-area-inset-right)); }
   .app-header { padding: 20px 0 18px; gap: 12px; }
   .brand { font-size: 1.6rem; }
   .brand span { font-size: .7rem; margin-top: 3px; }
@@ -236,7 +239,7 @@ fieldset { border: 1px solid var(--line); border-radius: 8px; padding: 12px; min
   .prototype-note > span:last-child { font-size: .65rem; }
   .page-heading { align-items: flex-start; flex-direction: column; padding: 24px 0 18px; gap: 16px; }
   .page-heading p.muted { font-size: .8rem; margin-top: 6px; }
-  .eyebrow { font-size: .6rem; }
+  .eyebrow { font-size: .7rem; }
   .week-nav { width: 100%; justify-content: space-between; }
   .panel { padding: 16px; border-radius: 14px; }
   .section-heading { gap: 8px; }
@@ -251,11 +254,11 @@ fieldset { border: 1px solid var(--line); border-radius: 8px; padding: 12px; min
   .meal h3 span { display: none; }
   .dish { padding: 7px 5px; }
   .dish > span { font-size: .75rem; }
-  .macro-legend { font-size: .6rem; gap: 10px; padding-block: 12px 4px; }
+  .macro-legend { font-size: .75rem; gap: 10px; padding-block: 12px 4px; }
   .summary-grid { grid-template-columns: 1fr; gap: 12px; margin-top: 12px; }
   .nutrition-stats { gap: 6px; margin-top: 14px; }
   .nutrition-stats strong { font-size: 1rem; }
-  .nutrition-stats span { font-size: .65rem; }
+  .nutrition-stats span { font-size: .75rem; }
   .nutrition-stats small { font-size: .7rem; }
   .app-footer { padding: 24px 0 12px; flex-wrap: wrap; gap: 6px; font-size: .65rem; }
   .recipe-grid, .shopping-layout, .settings-grid { grid-template-columns: 1fr; gap: 12px; }

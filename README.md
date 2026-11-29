@@ -6,9 +6,13 @@ Aplicación particular para dos personas: planificación de comidas y cenas, rec
 
 La sincronización es automática. Para comprobar los cambios en ese momento, usa **Sincronizar ahora**. Si hace falta conectar o resolver un conflicto, ese mismo botón cambia a **Conectar con GitHub** o **Revisar cambios**. Cambiar u olvidar el token está dentro de **Opciones de conexión** en Ajustes.
 
-Fase 5 en curso: controles de conexión GitHub, token recordado solo con consentimiento, sincronización manual/automática y resolución de conflictos implementados. Los datos compartidos se guardan mediante API en `data/shared.json`, dentro de **vicrg33/comidApp**, con una escritura conjunta y SHA esperado. Los estados distinguen guardado local, pendiente, sincronizando, confirmado en GitHub y conflicto/error.
+Para añadir o editar recetas directamente en el archivo compartido, sigue el [tutorial de edición del JSON](docs/EDITAR_RECETAS_JSON.md).
 
-Para ponerlo en marcha y verificarlo en dos navegadores sigue [docs/GITHUB.md](docs/GITHUB.md). Se ha confirmado mediante el plugin GitHub la cuenta `vicrg33`, el repositorio público y su rama `main`. La aplicación ya ha publicado `data/shared.json` con su PAT y el plugin ha verificado su lectura real: 11 recetas, menú y compra. El usuario confirma la importación en otro navegador. Corregidos la llamada al fetch nativo y un conflicto falso contra una escritura propia; pasan 48 pruebas automatizadas. El usuario confirma recepción sin conflicto y resolución de un conflicto deliberado; el rechazo de token inválido y la recuperación tras pérdida de conexión también están comprobados. La fase 5 espera aprobación del usuario tras verificar su subida final. La integración rechaza sus propias escrituras con `403 Resource not accessible by integration`; el frontend se ha subido desde la terminal del usuario y se ha verificado con el plugin. El PAT de la aplicación se introduce exclusivamente en Ajustes. No se ha publicado Pages.
+Fase 5 validada y aprobada al solicitar la siguiente fase. Lectura/escritura real en GitHub, intercambio entre navegadores, conflictos y recuperación ante errores comprobados con el usuario; el plugin confirma el código y los datos publicados.
+
+Fase 6 aprobada. Fase 7 en curso: despliegue de Pages preparado, pendiente de confirmar subida, publicación HTTPS y pruebas en los dos Android. Sigue [docs/PUBLICAR.md](docs/PUBLICAR.md) para publicar, conectar e instalar. Consulta [docs/PWA.md](docs/PWA.md) para actualizaciones, caché y pruebas realizadas.
+
+Los datos siguen en `data/shared.json`, dentro de **vicrg33/comidApp**, con una escritura conjunta y SHA esperado. El PAT se introduce exclusivamente desde Ajustes. El service worker no almacena JSON ni peticiones de GitHub.
 
 ### Compra
 
@@ -28,15 +32,15 @@ Los menús conservan una copia de cada receta. Editarla o borrarla del recetario
 
 El resumen muestra kcal promedio por persona en los días con platos y distribución porcentual ponderada por energía de los platos preparados, con desglose por día y aviso de cobertura incompleta. No muestra gramos de macronutrientes. Personas por defecto se guarda desde Ajustes y afecta a nuevas semanas; las comidas de semanas ya creadas se ajustan individualmente.
 
-El menú usa `nuestro-menu.menu.v1` en localStorage. Se retienen las cinco semanas anteriores, la actual y todas las futuras planificadas; las más antiguas se limpian al abrir y guardar. Los datos aún no se sincronizan entre navegadores. No hay publicación ni PWA todavía.
+El menú usa `nuestro-menu.menu.v1` en localStorage. Se retienen las cinco semanas anteriores, la actual y todas las futuras planificadas; las más antiguas se limpian al abrir y guardar. La sincronización entre navegadores funciona al configurar GitHub. La publicación HTTPS queda para la fase 7.
 
 ### Recetario
 
 Fase 2: recetario funcional con guardado local en este navegador. Permite crear, editar y eliminar recetas con confirmación, gestionar varias categorías por receta, añadir ingredientes y pasos ordenados, introducir kcal/ración y porcentajes P/HC/G, y consultar ingredientes y nutrientes escalados por raciones. Las categorías se crean y renombran desde Ajustes; renombrarlas actualiza las recetas asociadas.
 
-El recetario incorpora diez recetas iniciales de ejemplo en la siguiente carga de la aplicación, conservando las recetas existentes. Se guardan una sola vez en el navegador; las ediciones y borrados posteriores se respetan. Sus kcal y porcentajes son orientativos para pruebas. El menú utiliza exclusivamente las recetas guardadas. Los controles de futuras fases lo indican al pulsarlos.
+El recetario incorpora diez recetas iniciales de ejemplo en la siguiente carga de la aplicación, conservando las recetas existentes. Se guardan una sola vez en el navegador; las ediciones y borrados posteriores se respetan. Sus kcal y porcentajes son orientativos para pruebas. El menú utiliza exclusivamente las recetas guardadas.
 
-Las recetas se conservan al recargar usando localStorage (`nuestro-menu.recetario.v1`), solo en este navegador y origen. Borrar los datos del sitio, usar otro puerto o abrir otro navegador no conserva ese recetario. No se utiliza modo privado para pruebas de persistencia. Un fallo de escritura mantiene el formulario y muestra el error; si otra pestaña modifica el almacenamiento, se impide sobrescribir sus cambios y se pide recargar. La sincronización GitHub sustituirá esta persistencia provisional.
+Las recetas se conservan al recargar usando localStorage (`nuestro-menu.recetario.v1`), solo en este navegador y origen. Borrar los datos del sitio, usar otro puerto o abrir otro navegador no conserva ese recetario. No se utiliza modo privado para pruebas de persistencia. Un fallo de escritura mantiene el formulario y muestra el error; si otra pestaña modifica el almacenamiento, se impide sobrescribir sus cambios y se pide recargar. La sincronización GitHub utiliza estos datos locales y conserva los cambios pendientes.
 
 Macros: suma admitida de 99,9 % a 100,1 % (±0,1 puntos), normalizada a 100 % antes de calcular. Los ingredientes «al gusto» no tienen cantidad numérica. Se normalizan espacios y mayúsculas de ingredientes, sin fusionar singular y plural.
 
@@ -91,6 +95,10 @@ Para revisar el diseño, recorrer las tres pestañas y Ajustes. En las herramien
 - `src/sync.js`: cola de sincronización, reintentos y conflictos.
 - `src/sync-ui.js`: conexión, consentimiento, estado y resolución de conflictos.
 - `src/shared-state.js`: validación del archivo compartido.
+- `src/pwa.js`, `manifest.webmanifest`, `sw.js`, `offline.html`: instalación, actualizaciones y aviso sin conexión.
+- `icons/icon-*.png`, `scripts/generate-icons.mjs`: iconos instalables y su generador.
+- `tests/pwa.test.js`, `tests/dev.test.js`: políticas de instalación/caché y vista HTTP bajo subdirectorio.
+- `docs/PWA.md`: revisión, instalación y actualización de la PWA.
 - `tests/github.test.js`: pruebas con respuestas simuladas de GitHub.
 - `docs/GITHUB.md`: puesta en marcha de la conexión y token compartido.
 - `tests/shopping.test.js`: pruebas de compra y persistencia.
@@ -103,9 +111,9 @@ Para revisar el diseño, recorrer las tres pestañas y Ajustes. En las herramien
 - `docs/FASES.md`: plan, alcance y comprobaciones por fase.
 - `maquetas/`, `PROMPT_CODEX.md`, `ESPECIFICACIONES.md`: referencias originales, conservadas.
 
-## Publicación y mantenimiento pendientes
+## Publicación y mantenimiento
 
-El remoto `origin` apunta a `https://github.com/vicrg33/comidApp.git`. El código ya está subido; la integración sigue rechazando sus propias escrituras y [docs/GITHUB.md](docs/GITHUB.md) incluye la alternativa desde una terminal con acceso a GitHub. El workflow de Pages y las instrucciones definitivas se incorporarán en las fases 6–7, tras aprobar las fases previas. No se ha publicado la aplicación.
+El remoto `origin` apunta a `https://github.com/vicrg33/comidApp.git`. `.github/workflows/pages.yml` comprueba el proyecto y publica solo los recursos de la aplicación preparados en `dist` con `npm.cmd run build`. No se ejecuta por cambios exclusivos del JSON compartido. La URL prevista es **https://vicrg33.github.io/comidApp/**; su publicación debe confirmarse en Actions. Instrucciones completas en [docs/PUBLICAR.md](docs/PUBLICAR.md), incluida la primera conexión para importar los datos existentes en los móviles. No se ha confirmado todavía el despliegue remoto ni la instalación física.
 
 Se utilizará un único fine-grained PAT compartido, restringido al repositorio y con Contents lectura/escritura. Se configurará desde la aplicación en cada dispositivo, con consentimiento para recordarlo. Nunca debe guardarse en archivos, commits, capturas, logs o mensajes de chat.
 

@@ -34,3 +34,13 @@ Actualización tras probar la fase 2: el usuario confirma que funciona y solicit
 Decisión técnica de fase 5: usar inicialmente `data/shared.json` con recetas, preferencias y semanas en un único documento para que la escritura en Contents API sea conjunta. Las entidades se combinan por identificador y comida/cena; conflictos simultáneos requieren resolución. Sustituye la separación inicial propuesta de JSON para evitar actualizaciones parciales entre archivos en una misma operación. No cambia las reglas funcionales ni la retención de semanas.
 
 No se añaden funciones descartadas ni eliminación de categorías, otras ordenaciones, mover platos o deshacer sin aprobación.
+
+## Inicio de fase 6
+
+El usuario aprueba pasar de la fase 5 a la 6 con «Continua con la siguiente fase». Se mantiene la publicación de Pages y la instalación física en dos Android para la fase 7, pendiente de aprobación al cerrar la 6.
+
+La PWA conserva únicamente una pantalla de aviso sin conexión. El frontend se solicita a la red; API, JSON y autorización quedan fuera de Cache Storage. Las actualizaciones se ofrecen para aplicar voluntariamente, protegiendo formularios y cambios pendientes de personas por defecto. No se añade un nuevo modo de edición offline ni se cambian las reglas de sincronización, snapshots o nutrición.
+
+## Inicio de fase 7
+
+El usuario aprueba la fase 6 y autoriza publicar: «Si, subelo porque hasta que no esté subida no puedo comprobar el PWA con el movil». Se prepara un workflow de GitHub Actions para publicar únicamente el frontend en Pages, sin dispararlo por cambios exclusivos de `data/`. Los datos se siguen leyendo y escribiendo mediante Contents API. No se cambian los permisos del PAT ni se añade ningún secreto al workflow.

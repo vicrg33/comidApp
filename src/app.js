@@ -2,6 +2,7 @@ import { createSync } from './sync-ui.js';
 import { createRecipeBook } from './recipe-ui.js';
 import { createShopping } from './shopping-ui.js';
 import { createPlanner } from './menu-ui.js';
+import { createPwa } from './pwa.js';
 
 const content = document.querySelector('#content');
 const dialog = document.querySelector('#preview-dialog');
@@ -12,6 +13,11 @@ const book = createRecipeBook({ content, dialog, openDialog, macroBar, onPlan: (
 const planner = createPlanner({content, dialog, openDialog, macroBar, heading:weekHeading, state, book});
 const shopping = createShopping({content, dialog, openDialog, heading:weekHeading, state, planner});
 const sync = createSync({book,planner,dialog,openDialog,render});
+const pwa = createPwa({openDialog,canReload:()=>{
+  const people=document.querySelector('[data-default-people] input[name="people"]');
+  return !dialog.open&&(!people||Number(people.value)===planner.people())&&!document.activeElement?.matches('input,textarea,select,[contenteditable="true"]');
+}});
+let dialogOpener=null;
 
 function macroBar(recipe, compact = false) {
   const [protein, carbs, fat] = recipe.macros;
@@ -41,14 +47,19 @@ function renderRecipes() { book.render(); }
 function renderShopping() { shopping.render(); }
 
 function renderSettings() {
-  content.innerHTML = `<div class="page-heading"><div><p class="eyebrow">A vuestra manera</p><h1>Ajustes</h1><p class="muted">Preferencias y conexión</p></div></div><div class="settings-grid"><section class="panel"><h2>Preferencias generales</h2><form data-default-people><div class="setting-row"><label for="people">Personas por defecto</label><input id="people" name="people" type="number" min="1" step="1" value="${planner.people()}" required></div><p data-menu-error class="form-error" role="status"></p><button type="submit" class="secondary-button">Guardar personas</button></form><div class="setting-row"><span>Categorías de recetas</span><button class="text-button" data-categories>Ver categorías ↗</button></div><p class="muted small">El número de personas se podrá ajustar para cada comida o cena.</p></section><section class="panel">${sync.settingsMarkup()}</section><section class="panel"><h2>Instalar en Android</h2><p class="muted">Tendréis un acceso directo a vuestro menú desde la pantalla de inicio.</p><button class="secondary-button" disabled>Instalar aplicación</button><p class="muted small">Disponible cuando la aplicación esté publicada y preparada como PWA.</p></section></div>`;
+  content.innerHTML = `<div class="page-heading"><div><p class="eyebrow">A vuestra manera</p><h1>Ajustes</h1><p class="muted">Preferencias y conexión</p></div></div><div class="settings-grid"><section class="panel"><h2>Preferencias generales</h2><form data-default-people><div class="setting-row"><label for="people">Personas por defecto</label><input id="people" name="people" type="number" min="1" step="1" value="${planner.people()}" required></div><p data-menu-error class="form-error" role="status"></p><button type="submit" class="secondary-button">Guardar personas</button></form><div class="setting-row"><span>Categorías de recetas</span><button class="text-button" data-categories>Ver categorías ↗</button></div><p class="muted small">El número de personas se podrá ajustar para cada comida o cena.</p></section><section class="panel">${sync.settingsMarkup()}</section><section class="panel">${pwa.settingsMarkup()}</section></div>`;
 }
 
 function openDialog(title, body) {
+  if(!dialog.open)dialogOpener=document.activeElement;
   document.querySelector('#dialog-title').textContent = title;
   document.querySelector('#dialog-body').innerHTML = body;
-  dialog.showModal();
+  if(!dialog.open)dialog.showModal();
+  dialog.querySelector('#dialog-body input:not([disabled]), #dialog-body textarea, #dialog-body select, #dialog-body button')?.focus();
 }
+dialog.addEventListener('close',()=>{
+  if(!dialog.open)(dialogOpener?.isConnected?dialogOpener:content).focus();
+});
 
 function render() {
   const page = location.hash.slice(1) || 'menu';
@@ -66,7 +77,8 @@ function render() {
   else settings.removeAttribute('aria-current');
   pages[page]();
   sync.paint();
-  document.title = `${{ menu: 'Menú', recetario: 'Recetario', compra: 'Compra', ajustes: 'Ajustes' }[page]} · Nuestro menú · Prototipo`;
+  pwa.paint();
+  document.title = `${{ menu: 'Menú', recetario: 'Recetario', compra: 'Compra', ajustes: 'Ajustes' }[page]} · Nuestro menú`;
 }
 
 document.addEventListener('click', event => {
@@ -92,3 +104,4 @@ document.addEventListener('submit', event => event.preventDefault());
 window.addEventListener('hashchange', () => { render(); content.focus(); window.scrollTo({ top: 0 }); });
 render();
 sync.resume();
+void pwa.start();

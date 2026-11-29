@@ -223,3 +223,42 @@ Corregida la identificación de `GitHubError` (`name` explícito) para que la ve
 Comprobado con participación del usuario y lecturas del plugin: publicación y lectura reales; importación en otro navegador; recepción de cambios sin conflicto; conflicto deliberado, elección y convergencia; rechazo de token inválido sin romper la conexión previa; conservación local ante falta de red y recuperación; código subido conservando historial y JSON. Los límites de API, respuestas 409 y otros casos de concurrencia están cubiertos con respuestas simuladas, no provocados contra GitHub.
 
 Los últimos cambios de mensaje de error, comando de comprobación y documentación se preparan para una subida final desde la terminal del usuario. Tras verificarla con el plugin, la fase 5 queda lista para aprobación. No se ha empezado PWA ni configurado/publicado Pages; Android físico y revisión integrada corresponden a las fases 6–7. **Esperar aprobación expresa antes de iniciar la fase 6.**
+
+## Fase 6 — PWA y revisión integrada
+
+El usuario autoriza «Continua con la siguiente fase», aprobando la fase 5. Se comprueba además que Git local tiene el commit `6b28690` y que el plugin lee en GitHub la corrección final de `GitHubError.name`. Se conservan el tutorial de edición manual de recetas y su enlace en README, creados antes de esta fase.
+
+Objetivo y aceptación: preparar instalación PWA compatible con raíz y `/comidApp/`, gestionar actualizaciones sin recargar ediciones pendientes, mantener la API y JSON fuera de caché, revisar accesibilidad/responsive y un recorrido integrado de menú/compra. No configurar Pages ni instalar en los Android antes de la fase 7 y su autorización.
+
+Implementado:
+
+- `manifest.webmanifest`, iconos PNG de 192/512 px y maskable basados en el favicon existente; generador `scripts/generate-icons.mjs` sin dependencias. `start_url` y `scope` relativos. Se omite `id` explícito: la inspección real detectó que `id: "./"` resolvía a la raíz del origen; se corrigió para que la identidad utilice la URL de inicio bajo el subdirectorio.
+- `src/pwa.js`: instalación por petición del usuario cuando Chrome la ofrece, instrucciones alternativas, detección del modo instalado y aviso de actualización. El cambio de controlador desde otra pestaña no fuerza una recarga. Se protege el formulario modal y el valor de personas por defecto todavía sin guardar.
+- `sw.js`: navegación siempre desde red; solo se almacena `offline.html`. Se excluyen API, archivos de datos, escrituras y peticiones autenticadas. Se limpian únicamente las versiones anteriores de esa caché dentro del mismo scope. Sin precarga del frontend ni del recetario y sin nuevo modo de edición offline.
+- Integración en `index.html` y `src/app.js`, eliminación de etiquetas de prototipo/fase en la interfaz, foco al abrir ventanas y retorno al cerrar. Estilos de foco en desplegables, zonas seguras del móvil, cantidades y nombres largos y mejora de etiquetas pequeñas.
+- Corregidos dos textos encontrados en la revisión: «1 día con platos» y el aviso de Compra que aún decía que la sincronización llegaría en otra fase.
+- Servidor local con tipo de manifiesto correcto y opción `BASE_PATH` para revisar el subdirectorio; herramienta de subida ampliada para incluir manifiesto, worker y aviso. Sin dependencias de producción nuevas.
+
+Comprobaciones automáticas: **57 pruebas** (48 anteriores + ocho de PWA y una de HTTP bajo subruta) y sintaxis. Las pruebas PWA verifican rutas/iconos, protección de actualización, instalación solo tras interacción/confirmación, fallo de registro seguro y política de caché; el worker se ejecuta con entorno simulado. La prueba HTTP levanta un servidor real temporal, comprueba tipos, redirección de subruta y bloqueo de `.git`. Las pruebas de subida verifican también que se incorporan los archivos PWA conservando JSON e historial.
+
+Revisión real con Chrome nativo y una vista aislada en `http://127.0.0.1:4174/comidApp/`, sin configurar token:
+
+- Menú de escritorio, 390 y 320 px; recetario, formulario de receta y Ajustes a 320 px; Menú/Ajustes/Compra a 768 px; compra generada a 320 px. No se observó desbordamiento horizontal en esas vistas. Foco inicial en Nombre, avance con Tab y vuelta a Nueva receta tras Escape comprobados visualmente.
+- Se añade Arroz con verduras y huevo para dos raciones al lunes, se genera una compra de siete productos y se marca aceite de oliva. Resumen de un día, nutrición y progreso `1 / 7` correctos. Datos solo de prueba en ese puerto; el almacenamiento y el token del puerto habitual no se han modificado.
+- Chrome ofrece instalación; no se instala una PWA de escritorio. DevTools confirma identidad y URL de inicio en `/comidApp/`, worker activado en ese scope y caché de versión v2 con una sola entrada, `offline.html`.
+- Se detiene únicamente el servidor de prueba y se recarga: aparece el aviso sin conexión. Se reinicia y se pulsa Volver a intentarlo: se recuperan menú y compra marcada.
+- Actualización real de worker v1 a v2: aparece el aviso; con personas de 2 a 3 sin guardar se bloquea la actualización sin perder el valor. Se guarda y se actualiza; la recarga conserva personas 3 y desaparece el aviso. Las cachés antiguas se retiran y queda solo el aviso v2.
+
+Documentación en [PWA.md](PWA.md), README y CONTINUAR. No se afirma una auditoría completa con lectores de pantalla ni instalación física en Android. Esas pruebas, HTTPS, rutas y sincronización en el sitio publicado se comprobarán en fase 7.
+
+Estado: fase 6 implementada y verificada localmente, lista para revisión y aprobación. Cambios aún sin subir. La vista de prueba sigue en 4174; servidor habitual 4173 conservado. **Esperar aprobación del usuario antes de publicar Pages o iniciar fase 7.**
+
+## Fase 7 — Publicación y puesta en marcha
+
+El usuario aprueba la fase 6 y solicita subirla para probar desde el móvil. Objetivo: URL HTTPS bajo `/comidApp/`, instalación y sincronización en ambos Android e instrucciones de mantenimiento. La aceptación requiere publicación real y pruebas con participación del usuario; las pruebas locales no las sustituyen.
+
+Preparados `.github/workflows/pages.yml`, `scripts/build-pages.mjs` y `docs/PUBLICAR.md`. El workflow ejecuta sintaxis y pruebas y publica un artefacto con HTML, módulos, estilos, iconos, manifiesto y worker. No contiene datos compartidos, herramientas ni documentación. El filtro de rutas excluye commits exclusivos de datos; existe ejecución manual. Se usan acciones oficiales de GitHub y permisos de publicación/OIDC sin PAT en el workflow. La herramienta de subida incorpora también este workflow, conserva JSON e historial y actualiza su mensaje de commit para evitar la referencia obsoleta a fase 5.
+
+Pruebas nuevas: empaquetado real con recursos enlazados e iconos, ausencia de datos/secretos y residuos anteriores, rechazo de datos introducidos accidentalmente en src. La prueba de subida verifica que el workflow llega al remoto temporal y se conserva el JSON.
+
+El plugin confirma acceso de lectura al repositorio; las escrituras siguen documentadas con 403 y no se repiten sin cambios de acceso. El control nativo de Chrome falla dos veces con «failed to activate captured window» tras refrescar el inventario, por lo que no se configura Pages desde la interfaz. Se pide al usuario seleccionar GitHub Actions en Settings → Pages y ejecutar la subida desde su PowerShell habitual. No se modifica ninguna credencial ni se usa force. Estado: publicación remota e instalación física pendientes; no se da por cerrada la fase 7.

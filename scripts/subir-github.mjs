@@ -7,8 +7,8 @@ import { fileURLToPath } from 'node:url';
 // No recibe ni lee el PAT utilizado por la aplicación.
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const expectedRemote = 'https://github.com/vicrg33/comidApp.git';
-const paths = ['.gitignore', 'ESPECIFICACIONES.md', 'PROMPT_CODEX.md', 'README.md',
-  'index.html', 'package.json', 'data/README.md', 'docs', 'icons', 'maquetas', 'scripts', 'src', 'tests'];
+const paths = ['.gitignore', '.github/workflows/pages.yml', 'ESPECIFICACIONES.md', 'PROMPT_CODEX.md', 'README.md',
+  'index.html', 'package.json', 'manifest.webmanifest', 'sw.js', 'offline.html', 'data/README.md', 'docs', 'icons', 'maquetas', 'scripts', 'src', 'tests'];
 const checkOnly = process.argv.includes('--comprobar');
 if (process.argv.slice(2).some(arg => arg !== '--comprobar')) {
   console.error('Uso: node scripts/subir-github.mjs [--comprobar]');
@@ -40,7 +40,7 @@ function inspectSources() {
     if (!allowed(path) || !realpathSync(absolute).startsWith(realpathSync(root) + sep)) {
       throw new Error('Se encontró un archivo fuera de las rutas previstas. Revisa el proyecto antes de subir.');
     }
-    if (path !== '.gitignore' && !/\.(md|js|mjs|css|html|json|svg|png)$/i.test(path)) {
+    if (path !== '.gitignore' && !/\.(md|js|mjs|css|html|json|webmanifest|svg|png|yml)$/i.test(path)) {
       throw new Error(`Archivo no previsto para publicación: ${path}`);
     }
     if (!path.endsWith('.png')) {
@@ -100,11 +100,11 @@ try {
   git(['add', '--', ...paths]);
   console.log(git(['diff', '--cached', '--stat']).text || 'No hay cambios de código nuevos.');
   if (!git(['diff', '--cached', '--quiet'], true).ok) {
-    git(['commit', '-m', 'Incorporar comidApp hasta fase 5']);
+    git(['commit', '-m', 'Actualizar comidApp y preparar publicación PWA']);
   }
   // Una sincronización puede haber avanzado main: push rechazará ese caso, sin forzar.
   git(['push', '-u', 'origin', 'main']);
-  console.log('Código subido a https://github.com/vicrg33/comidApp. GitHub Pages sigue pendiente de su fase.');
+  console.log('Código subido a https://github.com/vicrg33/comidApp. Revisa el despliegue en Actions; Pages debe usar GitHub Actions.');
 } catch (error) {
   console.error(error.message);
   console.error('Subida detenida. No se ha forzado ni sustituido la rama remota.');

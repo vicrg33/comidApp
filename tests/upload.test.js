@@ -31,8 +31,9 @@ function fixture(t) {
  git(app,'config','user.name','Pruebas');git(app,'config','user.email','tests@example.invalid');
  git(app,'remote','add','origin','https://github.com/vicrg33/comidApp.git');
  git(app,'config',`url.${remote.replaceAll('\\','/')}.insteadOf`,'https://github.com/vicrg33/comidApp.git');
- for(const name of ['data','docs','icons','maquetas','scripts','src','tests'])mkdirSync(resolve(app,name));
- for(const name of ['.gitignore','ESPECIFICACIONES.md','PROMPT_CODEX.md','README.md','index.html','package.json','data/README.md']) {
+ for(const name of ['data','docs','icons','maquetas','scripts','src','tests','.github/workflows'])mkdirSync(resolve(app,name),{recursive:true});
+ writeFileSync(resolve(app,'.github/workflows/pages.yml'),'name: Publicar web\n');
+ for(const name of ['.gitignore','ESPECIFICACIONES.md','PROMPT_CODEX.md','README.md','index.html','package.json','manifest.webmanifest','sw.js','offline.html','data/README.md']) {
    writeFileSync(resolve(app,name),name==='package.json'?'{}':'Contenido del proyecto\n');
  }
  writeFileSync(resolve(app,'src/app.js'),'export const ejemplo = true;\n');
@@ -52,6 +53,7 @@ test('La subida conserva datos e historial remotos y --comprobar no crea commits
  assert.equal(f.git(f.seed,'--git-dir',f.remote,'show','main:data/shared.json'),f.shared.trim());
  assert.equal(readFileSync(resolve(f.app,'data/shared.json'),'utf8'),f.shared);
  assert.match(f.git(f.seed,'--git-dir',f.remote,'show','main:src/app.js'),/ejemplo/);
+ assert.match(f.git(f.seed,'--git-dir',f.remote,'show','main:.github/workflows/pages.yml'),/Publicar web/);
  // Simular que la aplicación avanza el remoto mientras el código local queda atrás.
  f.git(f.seed,'fetch',f.remote,'main');f.git(f.seed,'reset','--hard','FETCH_HEAD');
  writeFileSync(resolve(f.seed,'data/shared.json'),'Nueva versión compartida\n');
