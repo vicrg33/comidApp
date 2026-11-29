@@ -6682,44 +6682,7 @@
             "lunch": {
               "notes": "",
               "outside": false,
-              "dishes": [
-                {
-                  "id": "4cb1216b-897b-437b-9b5f-b9d8b8d4197a",
-                  "recipeId": "platos-20261129-albondigas-sin-receta",
-                  "servings": 1,
-                  "recipe": {
-                    "id": "platos-20261129-albondigas-sin-receta",
-                    "name": "Albóndigas SIN RECETA",
-                    "categories": [
-                      "Carnes"
-                    ],
-                    "minutes": null,
-                    "servings": 1,
-                    "kcal": 473,
-                    "macros": [
-                      21.1,
-                      23.7,
-                      55.2
-                    ],
-                    "ingredients": [],
-                    "steps": [],
-                    "isPreparedMeal": true,
-                    "nutritionEstimate": {
-                      "method": "Composición genérica de una ración habitual y factores 4/4/9; estimación orientativa.",
-                      "assumptions": "Ración de unos 300 g ya preparada.",
-                      "proteinGrams": 25,
-                      "carbGrams": 28,
-                      "fatGrams": 29,
-                      "residualAlcoholGrams": 0
-                    },
-                    "macrosGrams": [
-                      24.950750000000003,
-                      28.02525,
-                      29.01066666666667
-                    ]
-                  }
-                }
-              ]
+              "dishes": []
             },
             "dinner": {
               "notes": "",
