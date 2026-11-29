@@ -44,3 +44,9 @@ La PWA conserva únicamente una pantalla de aviso sin conexión. El frontend se 
 ## Inicio de fase 7
 
 El usuario aprueba la fase 6 y autoriza publicar: «Si, subelo porque hasta que no esté subida no puedo comprobar el PWA con el movil». Se prepara un workflow de GitHub Actions para publicar únicamente el frontend en Pages, sin dispararlo por cambios exclusivos de `data/`. Los datos se siguen leyendo y escribiendo mediante Contents API. No se cambian los permisos del PAT ni se añade ningún secreto al workflow.
+
+## Sustitución puntual por RecipeBox
+
+El usuario confirma que ya funciona el icono y solicita sustituir todas las recetas por las del CSV export_myrecipebox_csv_2026-11-29.csv. Autoriza estimar kcal y macros desde ingredientes. Se adapta el archivo como mantenimiento, sin añadir importador ni cálculo nutricional automático a la interfaz. Se conservan menú, snapshots, compra, preferencias y marcas de carga de ejemplos. Estimaciones, cantidades supuestas, raciones y alternativas se documentan por receta y se identifican en su detalle.
+
+El usuario pide expresamente no guardar copia de las recetas anteriores. Se elimina la copia adicional del proceso de sustitución y el archivo local de diagnóstico que contenía la versión remota anterior. Se conserva el historial Git ya existente y los snapshots del menú conforme a los acuerdos.

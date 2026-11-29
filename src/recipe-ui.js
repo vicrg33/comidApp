@@ -34,7 +34,8 @@ export function createRecipeBook({ content, dialog, openDialog, macroBar, onPlan
     if (!r) return;
     servings ??= r.servings;
     const scaled = scaleRecipe(r, servings);
-    openDialog(r.name, `${errorBox}${r.isExample ? '<p class="small muted">Receta de ejemplo para pruebas. Kcal y porcentajes orientativos.</p>' : ''}<p class="muted">${r.categories.map(esc).join(' · ')} · ${fmt(r.minutes)} min</p><label class="search-label">Raciones a preparar<input data-book-scale="${esc(id)}" type="number" min="0.01" step="any" value="${servings}"></label><p class="small muted">Solo cambia la consulta. Para guardar raciones distintas en esta receta, pulsa Editar receta. Las raciones del menú se guardan por separado.</p><div data-scaled></div><div class="detail-nutrition"><strong>${fmt(r.kcal)} kcal / ración</strong>${macroBar(r)}</div><h3>Preparación</h3><ol class="steps">${r.steps.map(step => `<li>${esc(step)}</li>`).join('')}</ol><div class="dialog-actions"><button class="primary-button" data-book-edit="${esc(id)}">Editar receta</button><button class="danger-button" data-book-delete="${esc(id)}">Eliminar receta</button></div><button class="secondary-button full-width" data-plan-book="${esc(id)}">Añadir al menú semanal</button>`);
+    const estimateNote = r.nutritionEstimate ? `<p class="small muted">Kcal y macronutrientes estimados a partir de los ingredientes al importar. No se recalculan automáticamente al editar la receta.</p><details><summary>Supuestos de la estimación inicial</summary><p class="small muted">${esc(r.nutritionEstimate.assumptions)}</p></details>` : '';
+    openDialog(r.name, `${errorBox}${estimateNote}${r.isExample ? '<p class="small muted">Receta de ejemplo para pruebas. Kcal y porcentajes orientativos.</p>' : ''}<p class="muted">${r.categories.map(esc).join(' · ')} · ${fmt(r.minutes)} min</p><label class="search-label">Raciones a preparar<input data-book-scale="${esc(id)}" type="number" min="0.01" step="any" value="${servings}"></label><p class="small muted">Solo cambia la consulta. Para guardar raciones distintas en esta receta, pulsa Editar receta. Las raciones del menú se guardan por separado.</p><div data-scaled></div><div class="detail-nutrition"><strong>${fmt(r.kcal)} kcal / ración</strong>${macroBar(r)}</div><h3>Preparación</h3><ol class="steps">${r.steps.map(step => `<li>${esc(step)}</li>`).join('')}</ol><div class="dialog-actions"><button class="primary-button" data-book-edit="${esc(id)}">Editar receta</button><button class="danger-button" data-book-delete="${esc(id)}">Eliminar receta</button></div><button class="secondary-button full-width" data-plan-book="${esc(id)}">Añadir al menú semanal</button>`);
     paintScaled(r, scaled);
   }
   function paintScaled(r, scaled) {
@@ -93,6 +94,10 @@ export function createRecipeBook({ content, dialog, openDialog, macroBar, onPlan
         const values=new FormData(form);
         const recipe=validateRecipe({id:editingId || crypto.randomUUID(),name:values.get('name'),minutes:Number(values.get('minutes')),servings:Number(values.get('servings')),kcal:Number(values.get('kcal')),macros:[0,1,2].map(i=>Number(values.get(`macro${i}`))),categories:values.getAll('category'),ingredients:[...form.querySelectorAll('[data-ingredient]')].map(row=>({name:row.querySelector('[data-ingredient-name]').value,quantity:row.querySelector('[data-quantity]').valueAsNumber,unit:row.querySelector('[data-unit]').value})),steps:[...form.querySelectorAll('[data-step] textarea')].map(t=>t.value)},data.categories,data.recipes);
         const index=data.recipes.findIndex(r=>r.id===editingId);
+        if(index>=0 && data.recipes[index].nutritionEstimate) {
+          recipe.nutritionEstimate=structuredClone(data.recipes[index].nutritionEstimate);
+          recipe.importSource=structuredClone(data.recipes[index].importSource);
+        }
         if(index<0) data.recipes.push(recipe); else data.recipes[index]=recipe;
         store.write(data); dialog.close(); if(location.hash==='#recetario') render(); detail(recipe.id);
       } else {

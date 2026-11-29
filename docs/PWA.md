@@ -47,6 +47,8 @@ Después de subir el gato y confirmar el despliegue:
 
 Si no aparece Nuestro menú, no hay botón Update o falla, anota únicamente esos mensajes y la versión de Chrome para continuar el diagnóstico. No compartas la página completa ni datos del token. Este procedimiento de diagnóstico de WebAPK está descrito por el [equipo de Chrome](https://web.dev/articles/manifest-updates#test-manifest-updates); su disponibilidad depende del navegador y la instalación. Todavía no se ha probado en el móvil del usuario.
 
+Resultado posterior del usuario: Update devuelve **Succeeded**, pero el icono sigue antiguo también en la ficha de Android. La ficha WebAPK apunta a URL, scope, inicio, identidad y manifiesto correctos; version code 1. No se considera resuelto. En el [código de Chromium](https://chromium.googlesource.com/chromium/src/+/main/chrome/android/java/src/org/chromium/chrome/browser/webapps/WebApkUpdateManager.java), una comprobación forzada sin cambios aplicables puede registrar SUCCESS sin instalar un paquete nuevo. Ese estado no confirma por sí solo que se haya sustituido el icono. Pendiente conocer la versión de Chrome del móvil; no se infiere a partir de Shell APK version.
+
 ## Qué se almacena en caché
 
 El service worker conserva únicamente `offline.html`, una pantalla explicativa para cuando no puede abrir la aplicación por falta de red.

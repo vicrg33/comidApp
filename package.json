@@ -7,7 +7,7 @@
   "scripts": {
     "build": "node scripts/build-pages.mjs",
     "dev": "node scripts/dev.mjs",
-    "check": "node --check src/app.js && node --check src/demo.js && node --check src/recipes.js && node --check src/recipe-ui.js && node --check scripts/dev.mjs && node --check src/menu.js && node --check src/menu-ui.js && node --check src/example-recipes.js && node --check src/shopping.js && node --check src/shopping-ui.js && node --check src/github.js && node --check src/sync.js && node --check src/shared-state.js && node --check src/sync-ui.js && node --check scripts/subir-github.mjs && node --check src/pwa.js && node --check sw.js && node --check scripts/generate-icons.mjs && node --check scripts/build-pages.mjs",
+    "check": "node --check src/app.js && node --check src/demo.js && node --check src/recipes.js && node --check src/recipe-ui.js && node --check scripts/dev.mjs && node --check src/menu.js && node --check src/menu-ui.js && node --check src/example-recipes.js && node --check src/shopping.js && node --check src/shopping-ui.js && node --check src/github.js && node --check src/sync.js && node --check src/shared-state.js && node --check src/sync-ui.js && node --check scripts/subir-github.mjs && node --check src/pwa.js && node --check sw.js && node --check scripts/generate-icons.mjs && node --check scripts/build-pages.mjs && node --check scripts/preparar-recipebox.mjs && node --check scripts/publicar-recetario-recipebox.mjs",
     "test": "node --test"
   },
   "engines": {
