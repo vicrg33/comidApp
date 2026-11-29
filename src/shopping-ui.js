@@ -4,14 +4,14 @@ import { generate, manualItem, editQuantity, restoreQuantity, formatAmount, sort
 const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const errorBox='<p data-shopping-error class="form-error" role="alert" tabindex="-1"></p>';
 export function createShopping({content,dialog,openDialog,heading,state,planner}) {
-  const pendingCompletions=new Set(),completionTimers=new Map();
+  const pendingPositions=new Map(),positionTimers=new Map();
   const week=()=>planner.week();
   const label=()=>{const date=new Date();date.setHours(12,0,0,0);date.setDate(date.getDate()-(date.getDay()+6)%7+state.offset*7);return date.toLocaleDateString('es-ES',{day:'numeric',month:'long',year:'numeric'});};
   function fail(error) {const box=(dialog.open?dialog:content).querySelector('[data-shopping-error]');if(box){box.textContent=error.message;box.focus();}}
   function change(action) {planner.change(w=>{action(w);});document.querySelector('#announcement').textContent='Compra guardada en este navegador.';}
   function render() {
     try {
-      const w=week(),list=w.shopping,items=sortedItems(list).sort((a,b)=>Number(a.bought&&!pendingCompletions.has(a.id))-Number(b.bought&&!pendingCompletions.has(b.id))||a.name.localeCompare(b.name,'es')||a.unit.localeCompare(b.unit,'es')),bought=items.filter(i=>i.bought).length;
+      const w=week(),list=w.shopping,items=sortedItems(list).sort((a,b)=>Number(pendingPositions.get(a.id)??a.bought)-Number(pendingPositions.get(b.id)??b.bought)||a.name.localeCompare(b.name,'es')||a.unit.localeCompare(b.unit,'es')),bought=items.filter(i=>i.bought).length;
       const stale=list&&list.signature!==signature(w);
       content.innerHTML=`${heading('Lista de la compra','Ingredientes del menú y productos que quieras añadir.')}${errorBox}<div class="purchase-toolbar"><button class="primary-button" data-shopping-generate>Generar lista</button><button class="danger-button" data-shopping-clear ${!items.length?'disabled':''}>Borrar lista</button></div>${stale?'<p class="purchase-notice">El menú ha cambiado o aún no has generado sus ingredientes. Pulsa Generar para actualizar la lista.</p>':''}<div class="shopping-layout"><section class="panel shopping-panel"><div class="shopping-progress"><strong>${bought} / ${items.length}</strong><span class="muted">productos comprados</span></div><progress max="${items.length||1}" value="${bought}" aria-label="Productos comprados"></progress>${items.length?`<ul class="shopping-list">${items.map(item=>`<li><label class="shopping-item ${item.bought?'bought':''}"><input type="checkbox" data-shopping-check="${esc(item.id)}" ${item.bought?'checked':''}><span>${esc(item.name)}${item.manual?'<small class="item-kind">Añadido manualmente</small>':item.override?'<small class="item-kind">Cantidad editada</small>':''}</span></label><button class="quantity-button" data-shopping-edit="${esc(item.id)}" aria-label="Editar cantidad de ${esc(item.name)}">${esc(formatAmount(item.quantity,item.unit))}<span aria-hidden="true">›</span></button></li>`).join('')}</ul>`:'<p class="empty-state">La lista está vacía. Genera los ingredientes del menú o añade un producto.</p>'}<button class="text-button add-product" data-shopping-add>+ Añadir producto manualmente</button></section><aside class="panel shopping-actions"><h2>Compartir la compra</h2><p class="muted">Comparte los pendientes o la lista completa.</p><button class="secondary-button" data-shopping-share ${!items.length?'disabled':''}>Compartir lista</button><p class="muted small">Generar vuelve a calcular las cantidades del menú. Conserva los productos manuales y desmarca las cantidades que cambien.</p><p class="muted small">Los cambios se guardan primero en este navegador. El estado superior indica cuándo están guardados también en GitHub.</p></aside></div>`;
     } catch(error) {content.innerHTML=`<h1>Compra</h1>${errorBox}`;fail(error);}
@@ -69,19 +69,19 @@ export function createShopping({content,dialog,openDialog,heading,state,planner}
     if(input.dataset.shoppingCheck) {
       const id=input.dataset.shoppingCheck;
       try {
+        const previousPosition=pendingPositions.get(id)??!input.checked;
         change(w=>{w.shopping.items.find(i=>i.id===id).bought=input.checked;});
-        clearTimeout(completionTimers.get(id));completionTimers.delete(id);
-        if(input.checked) {
-          pendingCompletions.add(id);
-          completionTimers.set(id,setTimeout(()=>{
-            pendingCompletions.delete(id);completionTimers.delete(id);
-            const checkbox=()=>[...content.querySelectorAll('[data-shopping-check]')].find(item=>item.dataset.shoppingCheck===id);
-            const focused=checkbox()===document.activeElement;
-            render();if(focused)checkbox()?.focus();
-          },3000));
-        } else {pendingCompletions.delete(id);render();[...content.querySelectorAll('[data-shopping-check]')].find(item=>item.dataset.shoppingCheck===id)?.focus();}
+        clearTimeout(positionTimers.get(id));
+        pendingPositions.set(id,previousPosition);
+        positionTimers.set(id,setTimeout(()=>{
+          pendingPositions.delete(id);positionTimers.delete(id);
+          const checkbox=()=>[...content.querySelectorAll('[data-shopping-check]')].find(item=>item.dataset.shoppingCheck===id);
+          const focused=checkbox()===document.activeElement;
+          render();if(focused)checkbox()?.focus();
+        },input.checked?1500:500));
+        render();[...content.querySelectorAll('[data-shopping-check]')].find(item=>item.dataset.shoppingCheck===id)?.focus();
       }
-      catch(error){input.checked=!input.checked;pendingCompletions.delete(id);clearTimeout(completionTimers.get(id));completionTimers.delete(id);fail(error);}
+      catch(error){input.checked=!input.checked;pendingPositions.delete(id);clearTimeout(positionTimers.get(id));positionTimers.delete(id);fail(error);}
     }
   });
   document.addEventListener('submit',event=>{
