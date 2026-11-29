@@ -1,6 +1,6 @@
 // Cambiar esta versión al publicar una nueva versión del frontend.
 // No se guarda el frontend, ni JSON, ni peticiones a GitHub en Cache Storage.
-const VERSION = 'v3';
+const VERSION = 'v4';
 const SCOPE = new URL(self.registration.scope);
 const CACHE_PREFIX = `nuestro-menu-offline:${SCOPE.pathname}:`;
 const CACHE_NAME = `${CACHE_PREFIX}${VERSION}`;

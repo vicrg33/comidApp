@@ -28,7 +28,9 @@ Al abrir o volver a la aplicación, el navegador puede detectar una nueva versi�
 - La activación desde otra pestaña no fuerza la recarga de un formulario que estés usando.
 - Si no elegiste recordar el token, una recarga puede pedirlo de nuevo. Se introduce exclusivamente desde Ajustes.
 
-El frontend se solicita a la red. Al publicar una nueva versión de código, actualiza también `VERSION` en `sw.js` para que se pueda ofrecer el aviso de actualización. La actualización que muestra las notas en el menú prepara `v3` (pendiente de subir). Los cambios exclusivos de recetas o menús en `data/shared.json` no necesitan cambiar esta versión ni volver a desplegar Pages.
+El frontend se solicita a la red. Al publicar una nueva versión de código, actualiza también `VERSION` en `sw.js` para que se pueda ofrecer el aviso de actualización. La versión v3 de notas ya fue probada por el usuario en el móvil; se prepara v4 con el nuevo icono VP, pendiente de subir. Los cambios exclusivos de recetas o menús en `data/shared.json` no necesitan cambiar esta versión ni volver a desplegar Pages.
+
+El cambio de icono utiliza nuevas URL `icon-vp-*.png` en el manifiesto, además del favicon VP. Chrome puede pedir revisar y aceptar la actualización de identidad de la app instalada; es distinta del botón de actualización del código. No hace falta borrar datos ni reinstalar. El momento y la presentación dependen de la versión de Chrome. Véase la [documentación de Chrome sobre cambios de icono](https://developer.chrome.com/blog/improvements-to-web-app-updates).
 
 ## Qué se almacena en caché
 

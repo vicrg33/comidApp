@@ -274,3 +274,9 @@ Se pide comprobar la primera conexión en Android usando los datos ya compartido
 El usuario responde «Si funciona» a la comprobación de conexión, importación, instalación y apertura en el primer Android. Indica que de momento no dispone del segundo móvil. Su validación queda pendiente hasta que esté disponible, sin bloquear los cambios solicitados en la web. La fase 7 no se declara completamente validada en ambos dispositivos.
 
 Solicita mostrar las notas de cada comida directamente en el menú con «Nota: [texto]», y Opciones debajo. Se sustituye el indicador «Nota · Opciones» por el texto completo, escapado como contenido y respetando saltos de línea y palabras largas; Opciones conserva la edición. Se prepara worker v3 para ofrecer la actualización sin reinstalar ni borrar datos. Cambio local, pendiente de subida y revisión en el móvil. Comprobación de sintaxis, 58 pruebas y build satisfactorios.
+
+El código de notas llega al commit `25da821`; el plugin confirma el texto y el worker v3 en main. El usuario inicialmente ve la versión anterior en móvil y, tras volver a abrir/actualizar, confirma «Ah ya funciona». Actualización móvil validada sin reinstalación.
+
+### Icono VP solicitado
+
+Sustituido el monograma por V y P en crema sobre verde oliva, manteniendo nombre, inicio y alcance de la aplicación. SVG y generador de PNG actualizados; iconos 192/512 y maskable con nombres nuevos `icon-vp-*` para que el cambio sea detectable en el manifiesto. Favicon VP con URL nueva y apple-touch-icon actualizado. Worker v4 preparado. Revisado visualmente el PNG generado. Los recursos anteriores se conservan sin referencias activas por compatibilidad con instalaciones previas. La actualización de identidad puede requerir aceptación del usuario en Chrome, separada de la actualización del código; documentado en PWA. Pendiente de subida y comprobación del icono en Android.
