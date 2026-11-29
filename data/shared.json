@@ -6682,7 +6682,95 @@
             "lunch": {
               "notes": "",
               "outside": false,
-              "dishes": []
+              "dishes": [
+                {
+                  "id": "0c334105-86e8-47da-88af-6acff5d71bca",
+                  "recipeId": "recipebox-20261129-f49178ce8931",
+                  "servings": 2,
+                  "recipe": {
+                    "id": "recipebox-20261129-f49178ce8931",
+                    "name": "Alubias con setas",
+                    "categories": [
+                      "Legumbres",
+                      "Verduras"
+                    ],
+                    "minutes": 30,
+                    "servings": 2,
+                    "kcal": 333,
+                    "macros": [
+                      22.6,
+                      46.4,
+                      31
+                    ],
+                    "ingredients": [
+                      {
+                        "name": "alubias cocidas escurridas",
+                        "quantity": 400,
+                        "unit": "g"
+                      },
+                      {
+                        "name": "cebolla",
+                        "quantity": 1,
+                        "unit": "unidades"
+                      },
+                      {
+                        "name": "diente de ajo",
+                        "quantity": 2,
+                        "unit": "unidades"
+                      },
+                      {
+                        "name": "setas",
+                        "quantity": 250,
+                        "unit": "g"
+                      },
+                      {
+                        "name": "pimentón",
+                        "quantity": null,
+                        "unit": "al gusto"
+                      },
+                      {
+                        "name": "pimienta",
+                        "quantity": null,
+                        "unit": "al gusto"
+                      },
+                      {
+                        "name": "cayena",
+                        "quantity": null,
+                        "unit": "al gusto"
+                      },
+                      {
+                        "name": "aceite de oliva virgen extra",
+                        "quantity": 20,
+                        "unit": "g"
+                      }
+                    ],
+                    "steps": [
+                      "Hacemos un sofrito con la cebolla picada en una cama de AOVE. Cuando este dorada añadimos el ajo y las setas. Cuando esté hecho añadimos las especias y sofreimos unos segundos. Después, añadimos las alubias con el caldo del bote, añadimos agua (opcional, al gusto) y cuando se caliente y empiece a hervir (unos 5 minutos), apagamos, dejamos reposar un rato y listo"
+                    ],
+                    "nutritionEstimate": {
+                      "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+                      "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. alubias cocidas escurridas 400 g comestibles; cebolla 150 g comestibles; diente de ajo 6 g comestibles; setas 250 g comestibles; aceite de oliva virgen extra 20 g comestibles",
+                      "proteinGrams": 37.53,
+                      "carbGrams": 77.18,
+                      "fatGrams": 22.93,
+                      "residualAlcoholGrams": 0
+                    },
+                    "importSource": {
+                      "file": "export_myrecipebox_csv_2026-11-29.csv",
+                      "originalServings": "2 raciones",
+                      "originalMinutes": "30",
+                      "originalIngredients": "- 1 bote de alubias (blancas o pintas)\n- 1 cebolla\n- 2 dientes de ajo\n- Setas\n- Pimentón\n- Pimienta\n- Cayena (opcional)\n- AOVE",
+                      "notes": "",
+                      "source": ""
+                    },
+                    "macrosGrams": [
+                      18.8145,
+                      38.628,
+                      11.47
+                    ]
+                  }
+                }
+              ]
             },
             "dinner": {
               "notes": "",
