@@ -28,6 +28,14 @@ test('Pages publica recursos completos sin datos, secretos ni archivos residuale
   const output = resolve(dir, 'dist');
   assert.deepEqual(readdirSync(output).sort(), ['.nojekyll', 'icons', 'index.html', 'manifest.webmanifest', 'offline.html', 'src', 'sw.js'].sort());
   const html = readFileSync(resolve(output, 'index.html'), 'utf8');
+  assert.match(html, /src\/app\.[a-f0-9]{12}\.js/);
+  for (const file of readdirSync(resolve(output, 'src')).filter(name => name.endsWith('.js'))) {
+    const source = readFileSync(resolve(output, 'src', file), 'utf8');
+    for (const [, dependency] of source.matchAll(/from\s*['"]\.\/([^'"]+)['"]/g)) {
+      assert.match(dependency, /\.[a-f0-9]{12}\.js$/);
+      assert.ok(existsSync(resolve(output, 'src', dependency)));
+    }
+  }
   for (const [, link] of html.matchAll(/(?:src|href)="(\.\/[^"#]+)"/g)) {
     assert.ok(existsSync(resolve(output, link)), `Falta el recurso ${link}`);
   }

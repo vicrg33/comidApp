@@ -1,4 +1,4 @@
-import { GitHubClient, equal, validateConfig } from './github.js';
+import { GitHubClient, GitHubError, equal, validateConfig } from './github.js';
 import { SyncEngine } from './sync.js';
 import { emptyShared, validateShared } from './shared-state.js';
 
@@ -49,6 +49,8 @@ export function createSync({book,planner,dialog,openDialog,render}) {
   }
   function setStatus(next) {status=next;paint();}
   function showError(error) {
+    if(error?.name==='QuotaExceededError')error=new GitHubError('El almacenamiento de este navegador está lleno. No se pudo guardar la conexión. Tus datos se conservan.');
+    if(error?.name==='SecurityError')error=new GitHubError('El navegador ha bloqueado el almacenamiento de esta web. Revisa los permisos del sitio para guardar la conexión.');
     // No se muestran respuestas HTTP, cabeceras ni excepciones que puedan reflejar un token.
     const text=error?.message?.startsWith('No se pudo')||error?.name==='GitHubError'?error.message:'No se pudo completar la operación. Revisa la conexión y el almacenamiento del navegador.';
     const node=dialog.querySelector('[data-sync-error]');if(node){node.textContent=text;node.focus();}else setStatus({kind:'error',message:text});
@@ -80,8 +82,10 @@ export function createSync({book,planner,dialog,openDialog,render}) {
     const client=new GitHubClient(candidate,token);
     form.querySelector('button[type="submit"]').disabled=true;
     try {
-      await client.verifyRepository();const remote=await client.read(true);if(remote.value)validateShared(remote.value);
-      const local=snapshot();
+      await client.verifyRepository();const remote=await client.read(true);
+      try {if(remote.value)validateShared(remote.value);}catch {throw new GitHubError('GitHub ha respondido, pero esta versión de la aplicación no puede leer los datos compartidos. Actualiza la aplicación y vuelve a intentarlo.');}
+      let local;
+      try {local=snapshot();}catch {throw new GitHubError('La conexión con GitHub funciona, pero no se pudieron validar los datos de este navegador. Conserva sus datos e informa de este mensaje.');}
       const previous=equal(config,candidate)?cached():null;
       stage={client,config:candidate,remember,remote,resumeBase:previous?.base};
       const resuming=!!(previous?.base&&remote.value);
