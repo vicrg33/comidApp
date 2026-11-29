@@ -23,7 +23,7 @@ La URL `127.0.0.1` del ordenador no permite instalar esta aplicación en los mó
 Al abrir o volver a la aplicación, el navegador puede detectar una nueva versión. Si hay una actualización preparada, aparece **Actualizar aplicación**.
 
 - Termina y guarda o cierra los formularios antes de pulsarlo.
-- Si queda un formulario abierto o un cambio sin guardar en personas por defecto, la aplicación explica que debes terminarlo y conserva la edición.
+- Si queda un formulario abierto, la aplicación explica que debes terminarlo y conserva la edición.
 - Al actualizar, se activa la nueva versión y se recarga esa pestaña. Los datos guardados localmente se conservan.
 - La activación desde otra pestaña no fuerza la recarga de un formulario que estés usando.
 - Si no elegiste recordar el token, una recarga puede pedirlo de nuevo. Se introduce exclusivamente desde Ajustes.

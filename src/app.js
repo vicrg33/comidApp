@@ -15,8 +15,7 @@ const planner = createPlanner({content, dialog, openDialog, macroBar, heading:we
 const shopping = createShopping({content, dialog, openDialog, heading:weekHeading, state, planner});
 const sync = createSync({book,planner,dialog,openDialog,render});
 const pwa = createPwa({openDialog,canReload:()=>{
-  const people=document.querySelector('[data-default-people] input[name="people"]');
-  return !dialog.open&&(!people||Number(people.value)===planner.people())&&!document.activeElement?.matches('input,textarea,select,[contenteditable="true"]');
+  return !dialog.open&&!document.activeElement?.matches('input,textarea,select,[contenteditable="true"]');
 }});
 let dialogOpener=null;
 
@@ -49,7 +48,7 @@ function renderRecipes() { book.render(); }
 function renderShopping() { shopping.render(); }
 
 function renderSettings() {
-  content.innerHTML = `<div class="page-heading"><div><p class="eyebrow">A vuestra manera</p><h1>Ajustes</h1><p class="muted">Preferencias y conexión</p></div></div><div class="settings-grid"><section class="panel"><h2>Preferencias generales</h2><form data-default-people><div class="setting-row"><label for="people">Personas por defecto</label><input id="people" name="people" type="number" min="1" step="1" value="${planner.people()}" required></div><p data-menu-error class="form-error" role="status"></p><button type="submit" class="secondary-button">Guardar personas</button></form><div class="setting-row"><span>Categorías de recetas</span><button class="text-button" data-categories>Ver categorías ↗</button></div><p class="muted small">El número de personas se podrá ajustar para cada comida o cena.</p></section><section class="panel">${sync.settingsMarkup()}</section><section class="panel">${pwa.settingsMarkup()}</section></div>`;
+  content.innerHTML = `<div class="page-heading"><div><p class="eyebrow">A vuestra manera</p><h1>Ajustes</h1><p class="muted">Preferencias y conexión</p></div></div><div class="settings-grid"><section class="panel"><h2>Preferencias generales</h2><div class="setting-row"><span>Categorías de recetas</span><button class="text-button" data-categories>Ver categorías ↗</button></div></section><section class="panel">${sync.settingsMarkup()}</section><section class="panel">${pwa.settingsMarkup()}</section></div>`;
 }
 
 function openDialog(title, body) {

@@ -28,11 +28,11 @@ El resumen de compra de Menú refleja la lista guardada de esa misma semana. La 
 
 ### Menú semanal
 
-Fase 3: menú semanal funcional con guardado local. Permite seleccionar varias recetas, ajustar y guardar las raciones de cada plato, consultar su receta conservada, quitar platos directamente, guardar notas y personas por comida/cena, marcar fuera de casa y vaciar semana con confirmación. Para marcar fuera de casa hay que quitar primero sus platos.
+Fase 3: menú semanal funcional con guardado local. Permite seleccionar varias recetas, ajustar y guardar las raciones de cada plato, consultar su receta conservada, quitar platos directamente, guardar notas, marcar fuera de casa y vaciar semana con confirmación. Para marcar fuera de casa hay que quitar primero sus platos.
 
 Los menús conservan una copia de cada receta. Editarla o borrarla del recetario no modifica lo planificado, tampoco en semanas actuales o futuras. La consulta de raciones en el Recetario sigue siendo temporal; las raciones guardadas en el Menú persisten al recargar. Desde una receta se puede iniciar la selección de día y comida/cena de la semana que esté abierta en Menú.
 
-El resumen muestra kcal promedio por persona en los días con platos y distribución porcentual ponderada por energía de los platos preparados, con desglose por día y aviso de cobertura incompleta. No muestra gramos de macronutrientes. Personas por defecto se guarda desde Ajustes y afecta a nuevas semanas; las comidas de semanas ya creadas se ajustan individualmente.
+El resumen muestra kcal y gramos de macros por persona, asumiendo una ración planificada de cada plato por persona. Incluye desglose por día y aviso de cobertura incompleta. La lista de la compra sí escala según las raciones que se preparan.
 
 El menú usa `nuestro-menu.menu.v1` en localStorage. Se retienen las cinco semanas anteriores, la actual y todas las futuras planificadas; las más antiguas se limpian al abrir y guardar. La sincronización entre navegadores funciona al configurar GitHub. La publicación HTTPS queda para la fase 7.
 

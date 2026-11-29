@@ -64,3 +64,7 @@ Los platos con la marca SIN RECETA conservan esa expresión al final del nombre 
 ## Actualización solicitada: macronutrientes en gramos
 
 Esta decisión sustituye el acuerdo anterior de mostrar porcentajes. La receta guarda y la interfaz muestra gramos de proteínas, hidratos y grasas por ración en el orden P/HC/G. Las recetas existentes se convierten usando la fórmula ya acordada: P = kcal * P% / 400; HC = kcal * HC% / 400; G = kcal * G% / 900. No se recalculan ingredientes ni kcal. El campo antiguo «macros» se conserva como porcentajes derivados para compatibilidad temporal con versiones anteriores; el campo principal es «macrosGrams». Los resúmenes del menú agregan gramos consumidos por persona y día, ajustando raciones y personas. Las barras representan proporciones de gramos y su longitud escala con las kcal (tope visual de 800 kcal).
+
+## Actualización solicitada: quitar el número de personas
+
+Se elimina el número de personas de la interfaz del menú y de Ajustes. Para el resumen nutricional se asume una ración por persona: se divide kcal y macros totales del plato entre sus raciones planificadas. Si hay varios platos en una comida, se suma una ración de cada uno por persona. Las raciones planificadas siguen determinando la lista de la compra. Los campos antiguos `people` y `defaultPeople` se conservan temporalmente en los datos compartidos, sin mostrarse ni intervenir en los cálculos, para que versiones anteriores aún instaladas puedan leerlos sin romper la sincronización.

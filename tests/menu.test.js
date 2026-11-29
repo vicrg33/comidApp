@@ -13,16 +13,16 @@ test('Snapshot independiente de receta editada o eliminada',()=>{
 test('Añadir desde selector usa las raciones base, sin depender de un control eliminado',()=>{
  const r=recipe();assert.equal(selectedServings(r),4);assert.equal(selectedServings(r,'r',2),2);assert.equal(selectedServings(r,'otra',3),4);
 });
-test('Promedio solo en días planificados y personas independientes de raciones',()=>{
+test('Resumen por persona usa una ración por plato y promedia solo días planificados',()=>{
  const w=emptyWeek();w.days[0].lunch.dishes=[planDish(recipe(),2,'a')];w.days[0].dinner.outside=true;
- w.days[1].lunch.people=4;w.days[1].lunch.dishes=[planDish(recipe(),2,'b')];
- const n=nutrition(w);assert.equal(n.count,2);assert.equal(n.kcal,300);assert.equal(n.days[0].incomplete,false);assert.equal(n.days[1].incomplete,true);assert.deepEqual(n.macros,[15,37.5,10]);
+ w.days[1].lunch.people=4;w.days[1].lunch.dishes=[planDish(recipe(),4,'b')];
+ const n=nutrition(w);assert.equal(n.count,2);assert.equal(n.kcal,400);assert.equal(n.days[0].kcal,400);assert.equal(n.days[1].kcal,400);assert.equal(n.days[0].incomplete,false);assert.equal(n.days[1].incomplete,true);assert.deepEqual(n.macros,[20,50,40/3]);
  assert.equal(nutrition(emptyWeek()).kcal,null);assert.equal(nutrition(emptyWeek()).macros,null);
 });
-test('Suma gramos por persona y excluye las comidas fuera de casa',()=>{
- const w=emptyWeek(),r=recipe();r.kcal=100;r.macrosGrams=[25,0,0];w.days[0].lunch.dishes=[planDish(r,1,'a')];
- r.kcal=300;r.macrosGrams=[0,75,0];w.days[0].dinner.dishes=[planDish(r,1,'b')];assert.deepEqual(nutrition(w).macros,[12.5,37.5,0]);
- w.days[0].dinner.outside=true;assert.deepEqual(nutrition(w).macros,[12.5,0,0]);
+test('Resume una ración de cada plato por persona y excluye las comidas fuera de casa',()=>{
+ const w=emptyWeek(),r=recipe();r.kcal=100;r.macrosGrams=[25,0,0];w.days[0].lunch.dishes=[planDish(r,3,'a')];
+ r.kcal=300;r.macrosGrams=[0,75,0];w.days[0].dinner.dishes=[planDish(r,2,'b')];assert.deepEqual(nutrition(w).macros,[25,75,0]);assert.equal(nutrition(w).kcal,400);
+ w.days[0].dinner.outside=true;assert.deepEqual(nutrition(w).macros,[25,0,0]);assert.equal(nutrition(w).kcal,100);
 });
 test('Fuera de casa impide pérdida silenciosa de platos y valida personas',()=>{
  const w=emptyWeek();w.days[0].lunch.dishes=[planDish(recipe(),2,'d')];

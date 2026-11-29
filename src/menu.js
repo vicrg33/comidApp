@@ -22,13 +22,14 @@ export function selectedServings(recipe, targetRecipeId = null, targetServings =
   return recipe.id === targetRecipeId && Number.isFinite(targetServings) ? targetServings : recipe.servings;
 }
 export function setMeal(week, day, type, {people, notes, outside}) {
-  if (!Number.isInteger(people) || people < 1) throw new Error('Introduce un número entero de personas mayor que cero.');
+  if (people !== undefined && (!Number.isInteger(people) || people < 1)) throw new Error('Introduce un número entero de personas mayor que cero.');
   const meal=week.days[day][type];
   if (outside && meal.dishes.length) throw new Error('Quita primero los platos antes de marcar fuera de casa.');
-  Object.assign(meal,{people,notes,outside});
+  Object.assign(meal,{notes,outside});
+  if(people!==undefined)meal.people=people;
 }
 export function nutrition(week) {
-  const macrosPerPerson=[0,0,0];
+  const plannedMacros=[0,0,0];
   const days=week.days.map(day => {
     const dayMacros=[0,0,0];
     let kcal=0, planned=0, covered=0;
@@ -38,14 +39,15 @@ export function nutrition(week) {
       planned++; covered++;
       for(const dish of meal.dishes) {
         const total=dish.recipe.kcal*dish.servings;
-        kcal+=total/meal.people;
-        macroGrams(dish.recipe).forEach((grams,index)=>{const value=grams*dish.servings/meal.people;macrosPerPerson[index]+=value;dayMacros[index]+=value;});
+        // Cada ración planificada corresponde a una persona; se divide el lote entre sus raciones.
+        kcal+=total/dish.servings;
+        macroGrams(dish.recipe).forEach((grams,index)=>{const value=grams*dish.servings/dish.servings;plannedMacros[index]+=value;dayMacros[index]+=value;});
       }
     }
     return {kcal,planned:planned>0,incomplete:covered<2,macros:planned?dayMacros:null};
   });
   const plannedDays=days.filter(day=>day.planned);
-  return { days, count:plannedDays.length, kcal:plannedDays.length ? plannedDays.reduce((sum,day)=>sum+day.kcal,0)/plannedDays.length : null, macros:plannedDays.length ? macrosPerPerson.map(value=>value/plannedDays.length) : null };
+  return { days, count:plannedDays.length, kcal:plannedDays.length ? plannedDays.reduce((sum,day)=>sum+day.kcal,0)/plannedDays.length : null, macros:plannedDays.length ? plannedMacros.map(value=>value/plannedDays.length) : null };
 }
 export function pruneWeeks(data, now = new Date()) {
   const oldest=weekKey(-5,now);
