@@ -82,9 +82,22 @@ Si se revoca o caduca el token compartido, ambos dispositivos necesitan el nuevo
 
 El plugin GitHub está conectado y sus herramientas funcionan para lectura autenticada. Se han confirmado la cuenta, el repositorio público y `main`. Aunque la cuenta tiene permisos de escritura, los intentos de crear un objeto Git y escribir `.gitignore` mediante el plugin devolvieron `403 Resource not accessible by integration`. Ninguno modificó el repositorio. No es un rechazo del PAT de la aplicación: son conexiones independientes.
 
-La terminal del agente tampoco conecta con GitHub por HTTPS. No se ha subido el frontend ni publicado Pages. La vista local responde HTTP 200 en `http://127.0.0.1:4173/`; no iniciar otro servidor si sigue accesible. Tras corregir el receptor del fetch nativo y el conflicto contra escritura propia, el usuario confirma recepción de un cambio en el segundo navegador sin conflicto. El plugin lee el JSON publicado con 11 recetas, menú y compra. Pasan 46 pruebas automatizadas y la comprobación de sintaxis; faltan conflicto deliberado entre ediciones y recuperación real ante errores.
+La terminal del agente tampoco conecta con GitHub por HTTPS. El frontend ya se ha subido desde la terminal del usuario, commit cdbbd99, y el plugin ha verificado sus archivos. Pages sigue pendiente. La vista local responde HTTP 200 en `http://127.0.0.1:4173/`; no iniciar otro servidor si sigue accesible. Tras corregir el receptor del fetch nativo y el conflicto contra escritura propia, el usuario confirma recepción de un cambio en el segundo navegador sin conflicto. El plugin lee el JSON publicado con 11 recetas, menú y compra. El usuario confirma el conflicto deliberado y el plugin verifica la nota elegida Prueba B. Pasan 48 pruebas automatizadas y la comprobación de sintaxis; el usuario confirma también rechazo de token inválido y recuperación tras pérdida de conexión. La fase 5 espera su aprobación tras verificar la última subida.
 
 ### Alternativa de subida desde PowerShell del usuario
+
+Está preparada una herramienta para esta subida, sin dependencias adicionales ni PAT en comandos. En otra terminal, manteniendo el servidor abierto:
+
+```powershell
+Set-Location D:\comidApp\nuestro_menu
+node scripts/subir-github.mjs
+```
+
+Comprueba el remoto acordado, la rama, la identidad de Git y los archivos previstos; rechaza posibles credenciales. Recupera la rama remota y, si el repositorio local aún no tiene commits, conserva su historial y `data/shared.json` al incorporar el código. Solo prepara código, documentación, pruebas y referencias; no prepara cambios del JSON compartido. El push no se fuerza y se detiene si el remoto ha avanzado. Utiliza la autenticación normal de Git. El modo opcional `--comprobar` consulta y revisa, sin preparar archivos, crear commits ni subirlos.
+
+Si falta identidad de commits, configurar `user.name` y `user.email` localmente antes de repetir. Si el remoto avanza, no forzar ni resetear: integrar sus nuevos commits conservando el JSON. Si falla tras preparar archivos, revisar `git status` y los cambios antes de continuar. La herramienta se ha probado contra repositorios temporales locales, conservando datos e historial y rechazando credenciales y avances remotos; la subida real se ha confirmado también mediante el plugin, conservando el JSON compartido.
+
+Los comandos manuales equivalentes se conservan a continuación como referencia.
 
 Solo para el estado comprobado: Git local sin commits y remoto con el README inicial más los datos publicados por la aplicación. Si ya hay código u otros archivos remotos, revisar antes de ejecutar. La terminal debe tener acceso a GitHub y autenticación propia de Git; no introducir el PAT de la aplicación en comandos ni URLs. Conservar el servidor local abierto en su terminal.
 

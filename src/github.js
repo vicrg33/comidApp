@@ -63,7 +63,7 @@ export function fromBase64(value) {
   return JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(Uint8Array.from(binary,c=>c.charCodeAt(0))));
 }
 export class GitHubError extends Error {
-  constructor(message,status=0,retryAt=0) {super(message);this.status=status;this.retryAt=retryAt;}
+  constructor(message,status=0,retryAt=0) {super(message);this.name='GitHubError';this.status=status;this.retryAt=retryAt;}
 }
 export class GitHubClient {
   // fetch del navegador debe ejecutarse con el contexto global, no con el cliente como receptor.

@@ -199,3 +199,27 @@ El usuario indica que hay demasiados botones y no se entienden. Se reorganiza `s
 La primera conexión muestra una acción principal: publicar si aún no hay datos, cargar GitHub en un navegador nuevo o reanudar una conexión anterior conservando los cambios pendientes. Las alternativas de cargar/combinar quedan en «Otras opciones para conectar», con explicación de sus efectos. Se mantiene el consentimiento explícito de datos públicos y no se preselecciona recordar el token. Estilos de los desplegables en `src/styles.css` y guía de GitHub actualizados.
 
 Sintaxis correcta y 46 pruebas satisfactorias. No se ha verificado visualmente esta reorganización en navegador real; se solicita recargar para revisarla. Siguen pendientes el conflicto deliberado entre dos ediciones, recuperación real ante errores y subida del frontend; no se cierra la fase 5 ni se inicia la 6.
+
+### Conflicto deliberado y preparación de la subida
+
+El usuario confirma que el conflicto deliberado se detecta correctamente. El plugin lee después la nota elegida `Prueba B`, SHA `5d21318307b2d5cd2b4960248e65cf4235e05e8e`. Solicita igualar el selector de «Este dispositivo» al de «GitHub»: los radios estaban incluidos por error en la regla de campos de texto. Se excluye `type=radio` de esa regla y se fija el mismo tamaño de 22 px para ambos selectores, manteniendo sus etiquetas táctiles de 44 px. Pendiente confirmar visualmente tras recargar; no se añaden pruebas que reproduzcan este ajuste de CSS.
+
+Se consulta el catálogo mediante la habilidad de gestión de plugins: GitHub sigue instalado y conectado; no se solicitan cambios en ajustes generales ni se repiten escrituras rechazadas sin un cambio de acceso. Los permisos administrables por esa herramienta no son los alcances de integración que causan el 403.
+
+Nueva herramienta `scripts/subir-github.mjs`: comprueba remoto/rama/identidad y archivos previstos, detecta patrones de credenciales sin imprimir su contenido, preserva los commits y el JSON remoto al incorporar la primera versión local y sube sin force. El modo `--comprobar` no crea commits ni prepara/sube archivos. El intento desde el agente vuelve a detenerse en fetch por falta de acceso HTTPS, sin preparar cambios. Se solicita al usuario ejecutar la herramienta desde su PowerShell con la autenticación normal de Git; no se requiere ni solicita el PAT de la aplicación.
+
+Dos nuevas pruebas en `tests/upload.test.js` usan repositorios temporales locales sin red: verifican comprobación sin commit, conservación exacta de datos y ascendencia, publicación de código, rechazo de un avance remoto y rechazo de credenciales sin revelarlas. Sintaxis correcta y **48 pruebas satisfactorias**. La prueba local de subida no acredita que el código esté ya en GitHub. Pendientes resultado de la terminal del usuario y recuperación real ante errores antes del cierre de fase 5.
+
+El usuario confirma **«Aparece Código subido»**. Git local muestra el commit `cdbbd99` («Incorporar comidApp hasta fase 5»), con los commits de datos anteriores conservados. El plugin verifica realmente en `main` los módulos `src/sync.js`, `src/sync-ui.js`, `src/styles.css` y la herramienta de subida. `data/shared.json` mantiene el SHA `5d21318307b2d5cd2b4960248e65cf4235e05e8e`, las 11 recetas y la nota elegida `Prueba B`. Frontend subido; Pages aún no configurado ni publicado. Los cambios posteriores del registro de fase están pendientes de incluir en una próxima subida de documentación.
+
+Se solicitan las comprobaciones finales con participación del usuario: rechazo de un texto de token inválido sin reemplazar la conexión anterior y recuperación tras guardar una nota con Red/Network en Offline. No se revoca ni sustituye el PAT real en GitHub. Pendientes sus resultados para cerrar la fase 5 y pedir aprobación antes de la 6.
+
+### Validación final de la fase 5 — 29/11/2026
+
+El usuario confirma el rechazo del texto de token inválido y que la conexión anterior vuelve a sincronizar al cerrar la ventana. Confirma también el recorrido Offline → guardado local → No throttling → recuperación y sincronización. No se ha revocado ni cambiado el PAT real de GitHub.
+
+Corregida la identificación de `GitHubError` (`name` explícito) para que la ventana de conexión muestre los mensajes seguros específicos de la API en vez de sustituirlos por un aviso genérico. La prueba de errores verifica ese nombre y la ausencia de secretos. El comando de comprobación incluye ahora la herramienta de subida. Revisión final: `npm.cmd run check` y **48 pruebas satisfactorias**.
+
+Comprobado con participación del usuario y lecturas del plugin: publicación y lectura reales; importación en otro navegador; recepción de cambios sin conflicto; conflicto deliberado, elección y convergencia; rechazo de token inválido sin romper la conexión previa; conservación local ante falta de red y recuperación; código subido conservando historial y JSON. Los límites de API, respuestas 409 y otros casos de concurrencia están cubiertos con respuestas simuladas, no provocados contra GitHub.
+
+Los últimos cambios de mensaje de error, comando de comprobación y documentación se preparan para una subida final desde la terminal del usuario. Tras verificarla con el plugin, la fase 5 queda lista para aprobación. No se ha empezado PWA ni configurado/publicado Pages; Android físico y revisión integrada corresponden a las fases 6–7. **Esperar aprobación expresa antes de iniciar la fase 6.**

@@ -42,7 +42,7 @@ test('La API envía token solo en cabecera, SHA esperado y conserva ETag',async(
  const first=await client.read();await client.read();assert.equal(calls[1].options.headers['If-None-Match'],'"v1"');await client.write(first.value,first.sha);assert.equal(JSON.parse(calls[2].options.body).sha,'old');assert.equal(calls[2].options.headers.Authorization,'Bearer test-only');assert.ok(!calls[2].url.includes('test-only'));assert.ok(!calls[2].options.body.includes('test-only'));
 });
 test('Token inválido, límites y errores no reflejan respuestas ni secretos',async()=>{
- for(const status of [401,403,429]){const client=new GitHubClient(config,'test-only',async()=>response({message:'test-only'},status));await assert.rejects(client.read(),error=>error instanceof GitHubError&&!error.message.includes('test-only'));}
+ for(const status of [401,403,429]){const client=new GitHubClient(config,'test-only',async()=>response({message:'test-only'},status));await assert.rejects(client.read(),error=>error instanceof GitHubError&&error.name==='GitHubError'&&!error.message.includes('test-only'));}
  const client=new GitHubClient(config,'test-only',async()=>{throw new Error('test-only');});await assert.rejects(client.read(),error=>!error.message.includes('test-only'));
 });
 function engineSetup(base,local,remote) {

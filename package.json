@@ -6,7 +6,7 @@
   "description": "Planificador semanal compartido",
   "scripts": {
     "dev": "node scripts/dev.mjs",
-    "check": "node --check src/app.js && node --check src/demo.js && node --check src/recipes.js && node --check src/recipe-ui.js && node --check scripts/dev.mjs && node --check src/menu.js && node --check src/menu-ui.js && node --check src/example-recipes.js && node --check src/shopping.js && node --check src/shopping-ui.js && node --check src/github.js && node --check src/sync.js && node --check src/shared-state.js && node --check src/sync-ui.js",
+    "check": "node --check src/app.js && node --check src/demo.js && node --check src/recipes.js && node --check src/recipe-ui.js && node --check scripts/dev.mjs && node --check src/menu.js && node --check src/menu-ui.js && node --check src/example-recipes.js && node --check src/shopping.js && node --check src/shopping-ui.js && node --check src/github.js && node --check src/sync.js && node --check src/shared-state.js && node --check src/sync-ui.js && node --check scripts/subir-github.mjs",
     "test": "node --test"
   },
   "engines": {
