@@ -181,12 +181,12 @@ dialog::backdrop { background: #24341c66; }
 .daily-nutrition strong { white-space: normal; }
 .steps { padding-left: 24px; }
 .steps li { padding: 4px 0 4px 4px; font-size: .9rem; }
-.selector-list { margin-top: 16px; }
-.selector-item { display: flex; align-items: center; gap: 12px; background: var(--background); border-radius: 9px; padding: 12px; margin-bottom: 8px; }
-.selector-item > span:not(.servings) { flex: 1; min-width: 0; }
-.selector-item strong { display: block; font-size: .9rem; }
-.selector-item small, .servings { display: block; color: var(--muted); font-size: .75rem; }
-.servings { white-space: nowrap; }
+.selector-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: start; gap: 6px; flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 4px 2px 10px; }
+.menu-select-form { display: flex; flex-direction: column; min-height: 0; max-height: min(46dvh, 430px); }
+.selector-item { display: flex; align-items: center; gap: 8px; min-width: 0; min-height: 42px; background: var(--background); border-radius: 8px; padding: 7px 8px; margin: 0; font-size: .78rem; line-height: 1.2; }
+.selector-item input { flex: 0 0 18px; width: 18px; height: 18px; margin: 0; }
+.selector-item span { min-width: 0; overflow-wrap: anywhere; }
+.menu-select-form > button { flex: 0 0 auto; position: sticky; bottom: 0; margin-top: auto; box-shadow: 0 -8px 14px var(--background); }
 .recipe-form { margin-top: 20px; }
 .recipe-form [hidden] { display: none !important; }
 .prepared-toggle { display: flex !important; align-items: flex-start; gap: 10px; padding: 12px; border-radius: 9px; background: var(--background); }
@@ -195,10 +195,6 @@ dialog::backdrop { background: #24341c66; }
 .meal-note { margin: 8px 0 0; font-size: .8rem; line-height: 1.5; white-space: pre-wrap; overflow-wrap: anywhere; }
 .meal-options { font-size: .65rem; display: block; }
 .dish small { font-size: .65rem; color: var(--muted); }
-.selector-item > label:first-child { display: flex; align-items: center; gap: 8px; flex: 1; min-width: 0; }
-.selector-item .servings { width: 80px; white-space: normal; }
-.selector-item .servings input { padding: 8px; }
-.selector-item > label:first-child span { overflow-wrap: anywhere; }
 [data-menu-meal] > label { display: block; margin-top: 16px; }
 [data-menu-meal] > label.category-choice { display: flex; align-items: center; gap: 8px; min-height: 44px; }
 .form-error { color: #913b28; margin-block: 12px; overflow-wrap: anywhere; }
