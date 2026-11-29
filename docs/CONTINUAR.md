@@ -4,7 +4,7 @@ La versión publicada conserva el resumen nutricional de una ración por plato y
 
 El número de personas ya no aparece en la interfaz ni interviene en el resumen: cada plato aporta una ración por persona y la compra conserva las raciones planificadas. La app purga los campos heredados de datos locales y remotos, deja de generarlos y todavía acepta el formato antiguo para facilitar la actualización. La limpieza del JSON ya está en `main`; la app instalada debe cargar la versión compatible antes de sincronizarlo.
 
-Comprobaciones del cambio de compatibilidad: `npm.cmd run check`, `npm.cmd test` (70/70), `npm.cmd run build`, validación de `data/shared.json` con `validateShared` y búsqueda sin campos de personas. GitHub plugin confirmó el código y los datos limpios en `main`. Cambios de interfaz posteriores, pendientes de aprobación/publicación: papelera arriba en el detalle del plato y papelera junto a cada plato de la vista semanal, con acciones independientes. `npm.cmd run check` y `npm.cmd run build` pasan para estos cambios.
+Comprobaciones del cambio de compatibilidad: `npm.cmd run check`, `npm.cmd test` (70/70), `npm.cmd run build`, validación de `data/shared.json` con `validateShared` y búsqueda sin campos de personas. GitHub plugin confirmó el código y los datos limpios en `main`. Cambios de interfaz posteriores, pendientes de publicación: papelera arriba en el detalle del plato y papelera junto a cada plato en la vista semanal. La tarjeta blanca del plato ahora envuelve ambas acciones y llega hasta el icono. `npm.cmd run check` y `npm.cmd run build` pasan para estos cambios.
 
 ## Registro histórico: reconstrucción del recetario
 
