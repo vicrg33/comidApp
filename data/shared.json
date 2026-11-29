@@ -7,7 +7,8 @@
         "id": "recipebox-20261129-f49178ce8931",
         "name": "Alubias con setas",
         "categories": [
-          "Primero"
+          "Legumbres",
+          "Verduras"
         ],
         "minutes": 30,
         "servings": 2,
@@ -83,7 +84,7 @@
         "id": "recipebox-20261129-83adbc7d221a",
         "name": "Alubias verdes en salsa",
         "categories": [
-          "Primero"
+          "Verduras"
         ],
         "minutes": 20,
         "servings": 2,
@@ -169,8 +170,9 @@
         "id": "recipebox-20261129-f7202aa69c65",
         "name": "Arroz con tofu",
         "categories": [
-          "Primero",
-          "Segundo"
+          "Arroces",
+          "Legumbres",
+          "Verduras"
         ],
         "minutes": 90,
         "servings": 4,
@@ -258,8 +260,8 @@
         "id": "recipebox-20261129-508b25d6673a",
         "name": "Arroz meloso de verduras",
         "categories": [
-          "Primero",
-          "Segundo"
+          "Arroces",
+          "Verduras"
         ],
         "minutes": 25,
         "servings": 2,
@@ -345,7 +347,7 @@
         "id": "recipebox-20261129-e5dc3d135689",
         "name": "Bizcocho de cacao",
         "categories": [
-          "Postre"
+          "Postres"
         ],
         "minutes": 55,
         "servings": 6,
@@ -421,7 +423,7 @@
         "id": "recipebox-20261129-09bbcc1349d8",
         "name": "Carne guisada",
         "categories": [
-          "Segundo"
+          "Carnes"
         ],
         "minutes": 40,
         "servings": 2,
@@ -499,8 +501,7 @@
         "id": "recipebox-20261129-1488af356f1b",
         "name": "Champiñones en salsa",
         "categories": [
-          "Primero",
-          "Segundo"
+          "Verduras"
         ],
         "minutes": 30,
         "servings": 2,
@@ -576,7 +577,7 @@
         "id": "recipebox-20261129-8194e5e903b8",
         "name": "Chorizos al vino",
         "categories": [
-          "Segundo"
+          "Carnes"
         ],
         "minutes": 30,
         "servings": 1.5,
@@ -634,7 +635,9 @@
         "id": "recipebox-20261129-11b5ed47062d",
         "name": "Ensaladilla rusa",
         "categories": [
-          "Primero"
+          "Ensaladas",
+          "Verduras",
+          "Pescados"
         ],
         "minutes": 90,
         "servings": 4,
@@ -722,7 +725,8 @@
         "id": "recipebox-20261129-f8bcb62fb815",
         "name": "Garbanzos con callos",
         "categories": [
-          "Primero"
+          "Legumbres",
+          "Carnes"
         ],
         "minutes": 10,
         "servings": 2,
@@ -768,8 +772,7 @@
         "id": "recipebox-20261129-e6affe6b5426",
         "name": "Mejillones a la marinera",
         "categories": [
-          "Primero",
-          "Segundo"
+          "Pescados"
         ],
         "minutes": 25,
         "servings": 4,
@@ -866,8 +869,8 @@
         "id": "recipebox-20261129-39fc5726f79c",
         "name": "Noodles con verduras",
         "categories": [
-          "Primero",
-          "Segundo"
+          "Pastas",
+          "Verduras"
         ],
         "minutes": 30,
         "servings": 4,
@@ -993,7 +996,7 @@
         "id": "recipebox-20261129-c32b79021f7d",
         "name": "Pizza Burrata",
         "categories": [
-          "Segundo"
+          "Otros"
         ],
         "minutes": 30,
         "servings": 2,
@@ -1064,7 +1067,7 @@
         "id": "recipebox-20261129-eef26657be22",
         "name": "Pollo asado al romero",
         "categories": [
-          "Segundo"
+          "Carnes"
         ],
         "minutes": 780,
         "servings": 3,
@@ -1142,7 +1145,8 @@
         "id": "recipebox-20261129-fc36c282bc80",
         "name": "Porrusalda",
         "categories": [
-          "Primero"
+          "Sopas y cremas",
+          "Verduras"
         ],
         "minutes": 20,
         "servings": 2.5,
@@ -1208,7 +1212,7 @@
         "id": "recipebox-20261129-2358be45b31b",
         "name": "Pulled pork",
         "categories": [
-          "Segundo"
+          "Carnes"
         ],
         "minutes": 140,
         "servings": 4.5,
@@ -1314,8 +1318,8 @@
         "id": "recipebox-20261129-2c482b7648f4",
         "name": "Quiche vegetal",
         "categories": [
-          "Primero",
-          "Segundo"
+          "Huevos",
+          "Verduras"
         ],
         "minutes": 45,
         "servings": 2.5,
@@ -1419,7 +1423,9 @@
         "id": "recipebox-20261129-8930b1916b28",
         "name": "Ramen",
         "categories": [
-          "Primero"
+          "Sopas y cremas",
+          "Pastas",
+          "Verduras"
         ],
         "minutes": 40,
         "servings": 4,
@@ -1526,7 +1532,7 @@
         "id": "recipebox-20261129-628427738e72",
         "name": "Red velvet",
         "categories": [
-          "Postre"
+          "Postres"
         ],
         "minutes": 90,
         "servings": 6,
@@ -1652,7 +1658,8 @@
         "id": "recipebox-20261129-007ec31fa0f1",
         "name": "Salmorejo",
         "categories": [
-          "Primero"
+          "Sopas y cremas",
+          "Verduras"
         ],
         "minutes": 10,
         "servings": 4,
@@ -1886,8 +1893,7 @@
         "id": "recipebox-20261129-3d9bbb668e19",
         "name": "Sepia al ajillo",
         "categories": [
-          "Primero",
-          "Segundo"
+          "Pescados"
         ],
         "minutes": 15,
         "servings": 1.5,
@@ -1953,7 +1959,7 @@
         "id": "recipebox-20261129-51090be32e82",
         "name": "Solomillo Wellington",
         "categories": [
-          "Segundo"
+          "Carnes"
         ],
         "minutes": 40,
         "servings": 3.5,
@@ -2040,7 +2046,7 @@
         "id": "recipebox-20261129-9c01f8692b7b",
         "name": "Sopa de cebolla",
         "categories": [
-          "Primero"
+          "Sopas y cremas"
         ],
         "minutes": 45,
         "servings": 6,
@@ -2125,8 +2131,9 @@
         "id": "recipebox-20261129-2a2a690df0b9",
         "name": "Sopa de fideos china",
         "categories": [
-          "Primero",
-          "Segundo"
+          "Sopas y cremas",
+          "Pastas",
+          "Verduras"
         ],
         "minutes": 20,
         "servings": 2.5,
@@ -2227,7 +2234,7 @@
         "id": "recipebox-20261129-ac56bbd17546",
         "name": "Sopas de Ajo Diego",
         "categories": [
-          "Primero"
+          "Sopas y cremas"
         ],
         "minutes": 30,
         "servings": 2,
@@ -2295,7 +2302,8 @@
         "id": "recipebox-20261129-670bd9ced0c6",
         "name": "Sushi",
         "categories": [
-          "Segundo"
+          "Arroces",
+          "Pescados"
         ],
         "minutes": 20,
         "servings": 2.5,
@@ -2377,7 +2385,7 @@
         "id": "recipebox-20261129-79de2a935198",
         "name": "Tarta de queso",
         "categories": [
-          "Postre"
+          "Postres"
         ],
         "minutes": 220,
         "servings": 8,
@@ -2457,8 +2465,7 @@
         "id": "recipebox-20261129-108646d331cb",
         "name": "Tartaleta de espinacas",
         "categories": [
-          "Primero",
-          "Segundo"
+          "Verduras"
         ],
         "minutes": 40,
         "servings": 2,
@@ -2553,7 +2560,8 @@
         "id": "recipebox-20261129-5b4bb280f00c",
         "name": "Tortilla de patatas",
         "categories": [
-          "Segundo"
+          "Huevos",
+          "Verduras"
         ],
         "minutes": 50,
         "servings": 3.5,
@@ -2622,10 +2630,7 @@
       "Sopas y cremas",
       "Ensaladas",
       "Postres",
-      "Otros",
-      "Primero",
-      "Segundo",
-      "Postre"
+      "Otros"
     ],
     "seedBatches": [
       "recetas-iniciales-v1",
