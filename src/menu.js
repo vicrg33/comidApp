@@ -11,8 +11,9 @@ export function dateKey(date) {
   return `${date.getFullYear()}-${String(date.getMonth()+1).padStart(2,'0')}-${String(date.getDate()).padStart(2,'0')}`;
 }
 export const weekKey = (offset = 0, date = new Date()) => dateKey(monday(date, offset));
-export function emptyWeek(people = 2) {
-  return { days: Array.from({length:7}, () => ({ lunch: {people, notes:'', outside:false, dishes:[]}, dinner:{people, notes:'', outside:false, dishes:[]} })), shopping: null };
+export function emptyWeek() {
+  const meal=()=>({notes:'',outside:false,dishes:[]});
+  return { days: Array.from({length:7}, () => ({ lunch: meal(), dinner:meal() })), shopping: null };
 }
 export function planDish(recipe, servings, id) {
   if (!Number.isFinite(servings) || servings <= 0) throw new Error('Las raciones deben ser mayores que cero.');
@@ -21,12 +22,10 @@ export function planDish(recipe, servings, id) {
 export function selectedServings(recipe, targetRecipeId = null, targetServings = null) {
   return recipe.id === targetRecipeId && Number.isFinite(targetServings) ? targetServings : recipe.servings;
 }
-export function setMeal(week, day, type, {people, notes, outside}) {
-  if (people !== undefined && (!Number.isInteger(people) || people < 1)) throw new Error('Introduce un número entero de personas mayor que cero.');
+export function setMeal(week, day, type, {notes, outside}) {
   const meal=week.days[day][type];
   if (outside && meal.dishes.length) throw new Error('Quita primero los platos antes de marcar fuera de casa.');
   Object.assign(meal,{notes,outside});
-  if(people!==undefined)meal.people=people;
 }
 export function nutrition(week) {
   const plannedMacros=[0,0,0];
@@ -55,7 +54,7 @@ export function pruneWeeks(data, now = new Date()) {
   return data;
 }
 export function validateMenuState(value) {
-    if(!value || value.schemaVersion!==1 || !Number.isInteger(value.defaultPeople) || value.defaultPeople<1 || !value.weeks || typeof value.weeks!=='object' || Array.isArray(value.weeks)) throw new Error('El menú local tiene un formato no reconocido. No se ha sobrescrito.');
+    if(!value || value.schemaVersion!==1 || (value.defaultPeople!==undefined&&(!Number.isInteger(value.defaultPeople)||value.defaultPeople<1)) || !value.weeks || typeof value.weeks!=='object' || Array.isArray(value.weeks)) throw new Error('El menú local tiene un formato no reconocido. No se ha sobrescrito.');
     for(const [key,week] of Object.entries(value.weeks)) {
       validateShopping(week.shopping);
       const date=new Date(`${key}T12:00:00`);
@@ -63,7 +62,7 @@ export function validateMenuState(value) {
       const ids=new Set();
       for(const day of week.days) for(const type of ['lunch','dinner']) {
         const meal=day[type];
-        if(!meal || !Number.isInteger(meal.people) || meal.people<1 || typeof meal.notes!=='string' || typeof meal.outside!=='boolean' || !Array.isArray(meal.dishes) || (meal.outside && meal.dishes.length)) throw new Error('Comida local no válida.');
+        if(!meal || (meal.people!==undefined&&(!Number.isInteger(meal.people)||meal.people<1)) || typeof meal.notes!=='string' || typeof meal.outside!=='boolean' || !Array.isArray(meal.dishes) || (meal.outside && meal.dishes.length)) throw new Error('Comida local no válida.');
         for(const dish of meal.dishes) {
           if(typeof dish.id!=='string' || ids.has(dish.id) || !Number.isFinite(dish.servings) || dish.servings<=0) throw new Error('Plato planificado no válido.');
           ids.add(dish.id); validateRecipe(dish.recipe,dish.recipe.categories);
@@ -74,6 +73,8 @@ export function validateMenuState(value) {
 
 export function normalizeMenuState(value) {
   const data=structuredClone(value);
+  delete data.defaultPeople;
+  for(const week of Object.values(data.weeks))for(const day of week.days)for(const type of ['lunch','dinner'])delete day[type].people;
   for(const week of Object.values(data.weeks))for(const day of week.days)for(const type of ['lunch','dinner'])for(const dish of day[type].dishes)dish.recipe=validateRecipe(dish.recipe,dish.recipe.categories);
   return data;
 }
@@ -81,7 +82,7 @@ export function normalizeMenuState(value) {
 export function openMenuStore(storage, now = () => new Date()) {
   const key='nuestro-menu.menu.v1';
   let raw=storage.getItem(key);
-  let data=raw ? JSON.parse(raw) : {schemaVersion:1, defaultPeople:2, weeks:{}};
+  let data=raw ? JSON.parse(raw) : {schemaVersion:1, weeks:{}};
   validateMenuState(data);
   data=normalizeMenuState(data);
   function write(next) {

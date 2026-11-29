@@ -8,14 +8,15 @@ export function createPlanner({content,dialog,openDialog,macroBar,heading,state,
   let store,startupError,target=null;
   try {store=openMenuStore(localStorage);} catch(error) {startupError=error.message;}
   const data=()=>store.read();
-  const current=()=>data().weeks[weekKey(state.offset)] || emptyWeek(data().defaultPeople);
+  const newWeek=()=>emptyWeek();
+  const current=()=>data().weeks[weekKey(state.offset)] || newWeek();
   function fail(error) {
     const box=(dialog.open ? dialog : content).querySelector('[data-menu-error]');
     if(box) {box.textContent=error.message;box.focus();}
   }
   function change(action) {
     const next=data(); const key=weekKey(state.offset);
-    next.weeks[key] ??= emptyWeek(next.defaultPeople);
+    next.weeks[key] ??= newWeek();
     action(next.weeks[key]); store.write(next);
   }
   function render() {
@@ -60,7 +61,7 @@ export function createPlanner({content,dialog,openDialog,macroBar,heading,state,
       else if(b.dataset.planned)dishDetail(day,type,b.dataset.planned);
       else if(b.hasAttribute('data-menu-remove')) {change(w=>{const m=w.days[target.day][target.type];m.dishes=m.dishes.filter(d=>d.id!==target.id);});dialog.close();if(location.hash==='#menu'||!location.hash)render();}
       else if(b.hasAttribute('data-menu-clear'))openDialog('Vaciar semana',`${errorBox}<p>Se quitarán todos los platos, notas y marcas de fuera de casa de esta semana. El recetario se conserva.</p><div class="dialog-actions"><button class="danger-button" data-menu-confirm-clear>Vaciar semana</button><button class="secondary-button" data-close>Cancelar</button></div>`);
-      else if(b.hasAttribute('data-menu-confirm-clear')) {change(w=>{w.days=emptyWeek(data().defaultPeople).days;});dialog.close();render();}
+      else if(b.hasAttribute('data-menu-confirm-clear')) {change(w=>{w.days=newWeek().days;});dialog.close();render();}
       else if(b.hasAttribute('data-menu-daily')) {const n=nutrition(current());openDialog('Nutrición por día',`<p class="muted small">Por persona · Una ración de cada plato · Solo comidas y cenas</p><ul class="ingredient-list daily-nutrition">${n.days.map((d,i)=>`<li><span>${['Lunes','Martes','Miércoles','Jueves','Viernes','Sábado','Domingo'][i]}${d.planned&&d.incomplete?' · Incompleto':''}</span><strong>${d.planned?`${fmt(d.kcal)} kcal<br><small>P ${fmt(d.macros[0])} g / HC ${fmt(d.macros[1])} g / G ${fmt(d.macros[2])} g</small>`:'Sin platos'}</strong></li>`).join('')}</ul>`);}
     } catch(error) {fail(error);}
   });

@@ -113,7 +113,7 @@ test('La subida detiene conflictos de JSON por defecto y --preferir-local conser
  assert.equal(f.git(f.app,'merge-base','--is-ancestor',before,'HEAD'),'');
 });
 
-test('La subida normal combina recetas locales con cambios remotos de menú y --comprobar conserva el archivo',t=>{
+test('La subida normal combina recetas y purga los campos heredados del menú',t=>{
  const f=fixture(t);
  assert.equal(f.run().status,0);
  f.git(f.app,'config','core.autocrlf','true');
@@ -138,7 +138,7 @@ test('La subida normal combina recetas locales con cambios remotos de menú y --
  assert.equal(result.status,0,result.stderr);
  const published=JSON.parse(f.git(f.seed,'--git-dir',f.remote,'show','main:data/shared.json'));
  assert.equal(published.recipes.recipes[0].kcal,650);
- assert.equal(published.menu.defaultPeople,5);
+ assert.equal('defaultPeople' in published.menu,false);
  assert.deepEqual(JSON.parse(readFileSync(resolve(f.app,'data/shared.json'),'utf8')),published);
 });
 
@@ -153,7 +153,8 @@ test('La opción de categorías es explícita y una subida normal conserva las r
  const updated=JSON.parse(f.git(f.seed,'--git-dir',f.remote,'show','main:data/shared.json'));
  assert.deepEqual(updated.recipes.recipes[0].categories,['Arroces','Pescados']);
  assert.equal(updated.recipes.recipes[0].kcal,original.recipes.recipes[0].kcal);
- assert.deepEqual(updated.menu,original.menu);
+ assert.equal('defaultPeople' in updated.menu,false);
+ assert.deepEqual(updated.menu.weeks,original.menu.weeks);
  const after=f.git(f.app,'rev-parse','HEAD');assert.equal(f.run().status,0);
  assert.equal(f.git(f.app,'rev-parse','HEAD'),after);
 });

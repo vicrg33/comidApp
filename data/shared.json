@@ -6651,13 +6651,11 @@
   },
   "menu": {
     "schemaVersion": 1,
-    "defaultPeople": 2,
     "weeks": {
       "2026-11-23": {
         "days": [
           {
             "lunch": {
-              "people": 2,
               "notes": "",
               "outside": false,
               "dishes": [
@@ -6723,7 +6721,6 @@
               ]
             },
             "dinner": {
-              "people": 2,
               "notes": "Hola",
               "outside": false,
               "dishes": []
@@ -6731,13 +6728,11 @@
           },
           {
             "lunch": {
-              "people": 2,
               "notes": "",
               "outside": false,
               "dishes": []
             },
             "dinner": {
-              "people": 2,
               "notes": "",
               "outside": false,
               "dishes": []
@@ -6745,13 +6740,11 @@
           },
           {
             "lunch": {
-              "people": 2,
               "notes": "",
               "outside": false,
               "dishes": []
             },
             "dinner": {
-              "people": 2,
               "notes": "",
               "outside": false,
               "dishes": []
@@ -6759,13 +6752,11 @@
           },
           {
             "lunch": {
-              "people": 2,
               "notes": "",
               "outside": false,
               "dishes": []
             },
             "dinner": {
-              "people": 2,
               "notes": "",
               "outside": false,
               "dishes": []
@@ -6773,13 +6764,11 @@
           },
           {
             "lunch": {
-              "people": 2,
               "notes": "",
               "outside": false,
               "dishes": []
             },
             "dinner": {
-              "people": 2,
               "notes": "",
               "outside": false,
               "dishes": []
@@ -6787,13 +6776,11 @@
           },
           {
             "lunch": {
-              "people": 2,
               "notes": "",
               "outside": false,
               "dishes": []
             },
             "dinner": {
-              "people": 2,
               "notes": "",
               "outside": false,
               "dishes": []
@@ -6801,13 +6788,11 @@
           },
           {
             "lunch": {
-              "people": 2,
               "notes": "",
               "outside": false,
               "dishes": []
             },
             "dinner": {
-              "people": 2,
               "notes": "",
               "outside": false,
               "dishes": []

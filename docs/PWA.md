@@ -2,13 +2,13 @@
 
 ## Estado
 
-La fase 6 está aprobada. El usuario confirma la subida y apertura de **https://vicrg33.github.io/comidApp/**; el plugin verifica el manifiesto, worker y workflow en GitHub. La fase 7 está en curso, pendiente de validar instalación y funcionamiento en los dos Android. Sigue [PUBLICAR.md](PUBLICAR.md) para conectar e instalar.
+La fase 6 está aprobada y **https://vicrg33.github.io/comidApp/** está publicada. El usuario confirmó que abre y sincroniza desde la web y que el icono de gato ya aparece en la PWA instalada. Un Android está verificado; la prueba en un segundo Android queda pendiente hasta tener ese dispositivo disponible.
 
 La aplicación mantiene el diseño claro, las tres pestañas y el mismo modelo de sincronización de GitHub. No se han añadido dependencias de producción.
 
 ## Instalar cuando esté publicada
 
-1. Abre en Chrome de Android la dirección HTTPS que se confirme en la fase 7.
+1. Abre en Chrome de Android **https://vicrg33.github.io/comidApp/**.
 2. Entra en **Ajustes → Instalar aplicación**.
 3. Si aparece **Instalar aplicación**, pulsa y completa la confirmación del navegador.
 4. Si aparece **Cómo instalar**, sigue las instrucciones del menú de Chrome: **Instalar aplicación** o **Añadir a pantalla de inicio**, según lo que ofrezca ese navegador.
@@ -32,7 +32,7 @@ El frontend se solicita a la red. Al publicar una nueva versión de código, act
 
 El cambio de icono utiliza nuevas URL `icon-cat-*.png` en el manifiesto, además del favicon del gato. Las rutas antiguas de iconos también generan el gato para evitar entregar imágenes anteriores a clientes con referencias antiguas. Chrome puede pedir revisar y aceptar la actualización de identidad de la app instalada; es distinta del botón de actualización del código. No hace falta borrar datos ni reinstalar. El momento y la presentación dependen de la versión de Chrome. Véase la [documentación de Chrome sobre cambios de icono](https://developer.chrome.com/blog/improvements-to-web-app-updates).
 
-### Si Android conserva el icono anterior
+### Historial del cambio de icono
 
 El usuario confirmó que el PNG VP directo se veía nuevo en el móvil, pero la instalación conservaba el icono viejo incluso después de reinstalar. No se ha determinado la causa exacta de esa instalación. No cambiar la URL del manifiesto, inicio ni alcance para forzar una aplicación distinta.
 
@@ -47,7 +47,7 @@ Después de subir el gato y confirmar el despliegue:
 
 Si no aparece Nuestro menú, no hay botón Update o falla, anota únicamente esos mensajes y la versión de Chrome para continuar el diagnóstico. No compartas la página completa ni datos del token. Este procedimiento de diagnóstico de WebAPK está descrito por el [equipo de Chrome](https://web.dev/articles/manifest-updates#test-manifest-updates); su disponibilidad depende del navegador y la instalación. Todavía no se ha probado en el móvil del usuario.
 
-Resultado posterior del usuario: Update devuelve **Succeeded**, pero el icono sigue antiguo también en la ficha de Android. La ficha WebAPK apunta a URL, scope, inicio, identidad y manifiesto correctos; version code 1. No se considera resuelto. En el [código de Chromium](https://chromium.googlesource.com/chromium/src/+/main/chrome/android/java/src/org/chromium/chrome/browser/webapps/WebApkUpdateManager.java), una comprobación forzada sin cambios aplicables puede registrar SUCCESS sin instalar un paquete nuevo. Ese estado no confirma por sí solo que se haya sustituido el icono. Pendiente conocer la versión de Chrome del móvil; no se infiere a partir de Shell APK version.
+Incidencia histórica: Android mostró **Succeeded** mientras seguía usando el icono anterior. El usuario después confirmó que el icono de gato ya funciona. No hace falta repetir el diagnóstico salvo que reaparezca el problema.
 
 ## Qué se almacena en caché
 
@@ -114,6 +114,6 @@ Verificado en Chrome nativo, con la vista aislada bajo `/comidApp/`:
 
 Las pruebas automatizadas comprueban también la activación desde otra pestaña sin recarga forzada, la ausencia de intervención en API/datos/autorización y los tipos HTTP de la vista con subdirectorio. No sustituyen la instalación física ni una auditoría completa con lectores de pantalla.
 
-Pendiente para fase 7: publicar HTTPS, instalar y abrir en los dos Android, comprobar icono y alcance, conectar el token desde la dirección definitiva y validar sincronización y una actualización tras el despliegue.
+Pendiente: comprobar instalación y actualización en un segundo Android cuando esté disponible. La publicación HTTPS, sincronización desde la URL definitiva y el icono actual están confirmados.
 
 Referencias: [instalación de PWA](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Guides/Making_PWAs_installable), [identidad del manifiesto](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Manifest/Reference/id), [actualización de PWA](https://web.dev/learn/pwa/update).
