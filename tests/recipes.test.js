@@ -3,11 +3,11 @@ import assert from 'node:assert/strict';
 import { validateRecipe, scaleRecipe, openRecipeStore } from '../src/recipes.js';
 const recipe = () => ({ id:'a',name:' Lentejas  caseras ',minutes:45,servings:4,kcal:400,macros:[30,40,30],categories:['Legumbres','Verduras'],ingredients:[{name:' LENTEJAS ',quantity:400,unit:'g'},{name:'Sal',quantity:null,unit:'al gusto'}],steps:[' Cocer. '] });
 const categories=['Legumbres','Verduras'];
-test('Normaliza porcentajes redondeados y rechaza los que exceden la tolerancia',()=>{
- const r=validateRecipe({...recipe(),macros:[33.3,33.3,33.3]},categories);
+test('Convierte porcentajes antiguos a gramos por ración y mantiene compatibilidad',()=>{
+ const r=validateRecipe(recipe(),categories);
+ assert.deepEqual(r.macrosGrams,[30,40,400*30/9/100]);
  assert.ok(Math.abs(r.macros.reduce((a,b)=>a+b,0)-100)<1e-9);
- assert.throws(()=>validateRecipe({...recipe(),macros:[33.2,33.3,33.3]},categories));
- assert.doesNotThrow(()=>validateRecipe({...recipe(),macros:[30,40,30.1]},categories));
+ assert.throws(()=>validateRecipe({...recipe(),macros:[30,40,20]},categories),/porcentajes antiguos/);
 });
 test('Escala de 4 a 2 sin mutar la receta y mantiene macros por ración',()=>{
  const r=validateRecipe(recipe(),categories); const before=structuredClone(r); const scaled=scaleRecipe(r,2);
@@ -26,7 +26,7 @@ test('Reutiliza nombres canónicos sin fusionar singular y plural',()=>{
  const different=recipe(); different.ingredients[0].name='lenteja';assert.equal(validateRecipe(different,categories,[r]).ingredients[0].name,'lenteja');
 });
 test('Rechaza macros incompletos, valores no finitos, cantidades cero y pasos vacíos',()=>{
- for (const patch of [{macros:[30,40,20]},{macros:[NaN,50,50]},{kcal:0},{servings:0},{minutes:Infinity},{categories:[]},{steps:[' ']},{ingredients:[{name:'lentejas',quantity:0,unit:'g'}]},{ingredients:[]}]) assert.throws(()=>validateRecipe({...recipe(),...patch},categories));
+ for (const patch of [{macrosGrams:[30,40]},{macrosGrams:[NaN,50,50]},{kcal:0},{servings:0},{minutes:Infinity},{categories:[]},{steps:[' ']},{ingredients:[{name:'lentejas',quantity:0,unit:'g'}]},{ingredients:[]}]) assert.throws(()=>validateRecipe({...recipe(),...patch},categories));
  assert.throws(()=>scaleRecipe(recipe(),0));
 });
 function memory() { const items=new Map(); return { getItem:k=>items.get(k)??null,setItem:(k,v)=>items.set(k,v) }; }

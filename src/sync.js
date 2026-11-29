@@ -22,6 +22,8 @@ export class SyncEngine {
       let remote=await this.client.read(!!choices);
       if(this.stopped)return;
       if(!remote.value)throw new GitHubError('El archivo compartido ya no existe. Revisa la conexión antes de publicar datos.');
+      remote.value=this.adapter.normalize?this.adapter.normalize(remote.value):remote.value;
+      if(this.base&&this.adapter.normalize)this.base=this.adapter.normalize(this.base);
       this.adapter.validate(remote.value);
       let source=this.adapter.snapshot();
       this.adapter.validate(source);
@@ -42,7 +44,7 @@ export class SyncEngine {
           try {this.lastWrite=Date.now();remote=await this.client.write(merged.value,remote.sha);}
           catch(error) {
             if((error.status===409||error.status===422)&&attempt<2) {
-              remote=await this.client.read(true);if(!remote.value)throw error;this.adapter.validate(remote.value);source=this.adapter.snapshot();selected=null;continue;
+              remote=await this.client.read(true);if(!remote.value)throw error;if(this.adapter.normalize)remote.value=this.adapter.normalize(remote.value);this.adapter.validate(remote.value);source=this.adapter.snapshot();selected=null;continue;
             }
             throw error;
           }

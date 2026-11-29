@@ -2,8 +2,23 @@ export const units = ['g', 'kg', 'ml', 'L', 'unidades', 'cucharada', 'cucharadit
 export const clean = value => String(value ?? '').trim().replace(/\s+/g, ' ');
 export const key = value => clean(value).toLocaleLowerCase('es');
 export const initialCategories = ['Carnes', 'Pescados', 'Legumbres', 'Verduras', 'Arroces', 'Pastas', 'Huevos', 'Sopas y cremas', 'Ensaladas', 'Postres', 'Otros'];
-// Tolerancia aprobada: ±0,1 puntos porcentuales. Se normaliza antes de calcular.
-export const macroTolerance = 0.1;
+const macroFactors = [4, 4, 9];
+
+// Convierte recetas antiguas sin modificar su significado: porcentaje energético -> g/ración.
+export function macroGrams(recipe) {
+  if (Array.isArray(recipe.macrosGrams)) return [...recipe.macrosGrams];
+  if (!Array.isArray(recipe.macros) || recipe.macros.length !== 3) return [0, 0, 0];
+  return recipe.macros.map((percent, index) => recipe.kcal * percent / macroFactors[index] / 100);
+}
+
+function macroPercentages(grams) {
+  const energy = grams.map((value, index) => value * macroFactors[index]);
+  const total = energy.reduce((sum, value) => sum + value, 0);
+  if (total <= 0) throw new Error('Los macronutrientes deben sumar una cantidad mayor que cero.');
+  const result = energy.map(value => Math.round(value / total * 1000) / 10);
+  result[2] = Math.round((100 - result[0] - result[1]) * 10) / 10;
+  return result;
+}
 
 export function validateRecipe(input, categories, existing = []) {
   const recipe = structuredClone(input);
@@ -14,10 +29,16 @@ export function validateRecipe(input, categories, existing = []) {
   if (preparedMeal ? recipe.minutes !== null : (!Number.isFinite(recipe.minutes) || recipe.minutes <= 0)) throw new Error('El tiempo debe ser mayor que cero.');
   if (!Number.isFinite(recipe.servings) || recipe.servings <= 0) throw new Error('Las raciones originales deben ser mayores que cero.');
   if (!Number.isFinite(recipe.kcal) || recipe.kcal <= 0) throw new Error('Introduce las kcal por ración, mayores que cero.');
-  if (!Array.isArray(recipe.macros) || recipe.macros.length !== 3 || recipe.macros.some(value => !Number.isFinite(value) || value < 0 || value > 100)) throw new Error('Cada porcentaje debe estar entre 0 y 100.');
-  const total = recipe.macros.reduce((sum, value) => sum + value, 0);
-  if (Math.abs(total - 100) > macroTolerance + 1e-8) throw new Error(`Los porcentajes deben sumar entre 99,9 % y 100,1 %. Ahora suman ${Number(total.toFixed(4))} %.`);
-  recipe.macros = recipe.macros.map(value => value * 100 / total);
+  const legacy=Array.isArray(recipe.macros)?recipe.macros:null;
+  if(!Array.isArray(recipe.macrosGrams)&&legacy?.length===3) {
+    const total=legacy.reduce((sum,value)=>sum+value,0);
+    if(legacy.some(value=>!Number.isFinite(value)||value<0||value>100)||Math.abs(total-100)>0.1)throw new Error('Los porcentajes antiguos de macros deben sumar 100 %.');
+    recipe.macrosGrams=macroGrams(recipe);
+  }
+  if(!Array.isArray(recipe.macrosGrams)||recipe.macrosGrams.length!==3||recipe.macrosGrams.some(value=>!Number.isFinite(value)||value<0))throw new Error('Introduce gramos válidos de proteínas, hidratos y grasas por ración.');
+  recipe.macrosGrams=[...recipe.macrosGrams];
+  // Mantener el campo porcentual para que versiones anteriores de la app sigan leyendo recetas.
+  recipe.macros=macroPercentages(recipe.macrosGrams);
   if (!Array.isArray(recipe.categories) || !recipe.categories.length || recipe.categories.some(category => !categories.includes(category))) throw new Error('Selecciona al menos una categoría válida.');
   recipe.categories = [...new Set(recipe.categories)];
   if (!Array.isArray(recipe.ingredients) || (preparedMeal ? recipe.ingredients.length !== 0 : !recipe.ingredients.length)) throw new Error(preparedMeal ? 'Una comida preparada no puede tener ingredientes.' : 'Añade al menos un ingrediente.');
@@ -54,20 +75,28 @@ export function validateRecipeState(data) {
   if (new Set(ids).size !== ids.length) throw new Error('El recetario contiene identificadores duplicados.');
 }
 
+export function normalizeRecipeState(value) {
+  const data=structuredClone(value);
+  data.recipes=data.recipes.map(recipe=>validateRecipe(recipe,data.categories,data.recipes));
+  return data;
+}
+
 export function openRecipeStore(storage) {
   const storageKey = 'nuestro-menu.recetario.v1';
   let raw = storage.getItem(storageKey);
   let data = raw ? JSON.parse(raw) : { schemaVersion: 1, recipes: [], categories: initialCategories };
   validateRecipeState(data);
+  data=normalizeRecipeState(data);
   return {
     read: () => structuredClone(data),
     write(next) {
       validateRecipeState(next);
       if (storage.getItem(storageKey) !== raw) throw new Error('Otra pestaña ha cambiado el recetario. Recarga antes de guardar para evitar perder cambios.');
-      const serialized = JSON.stringify(next);
+      const normalized=normalizeRecipeState(next);
+      const serialized = JSON.stringify(normalized);
       storage.setItem(storageKey, serialized);
       raw = serialized;
-      data = structuredClone(next);
+      data = normalized;
       globalThis.dispatchEvent?.(new Event('nuestro-menu:change'));
     },
   };

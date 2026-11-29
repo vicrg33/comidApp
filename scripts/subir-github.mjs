@@ -2,7 +2,7 @@ import { spawnSync } from 'node:child_process';
 import { readFileSync, writeFileSync, existsSync, realpathSync } from 'node:fs';
 import { dirname, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { validateShared } from '../src/shared-state.js';
+import { validateShared, normalizeShared } from '../src/shared-state.js';
 import { mergeShared } from '../src/github.js';
 import { prepareRecipes, replaceRecipeBook, reassignRecipeCategories } from './preparar-recipebox.mjs';
 
@@ -65,12 +65,12 @@ function inspectSources() {
 }
 
 function validateData(text) {
-  try {return validateShared(JSON.parse(text));}
+  try {return normalizeShared(JSON.parse(text));}
   catch {throw new Error('data/shared.json no contiene un JSON compartido válido. Corrígelo antes de publicar.');}
 }
 function proposedData(text,replacement) {
   const current=validateData(text);
-  return categoriesOnly?reassignRecipeCategories(current):replacement?replaceRecipeBook(current,replacement):current;
+  return normalizeShared(categoriesOnly?reassignRecipeCategories(current):replacement?replaceRecipeBook(current,replacement):current);
 }
 
 try {

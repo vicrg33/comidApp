@@ -1,6 +1,6 @@
 import { GitHubClient, GitHubError, equal, validateConfig } from './github.js';
 import { SyncEngine } from './sync.js';
-import { emptyShared, validateShared } from './shared-state.js';
+import { emptyShared, validateShared, normalizeShared } from './shared-state.js';
 
 const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const keys={config:'nuestro-menu.github.config.v1',token:'nuestro-menu.github.token.v1',cache:'nuestro-menu.github.cache.v1',recipes:'nuestro-menu.recetario.v1',menu:'nuestro-menu.menu.v1',backup:'nuestro-menu.antes-de-conectar.v1'};
@@ -16,7 +16,7 @@ export function createSync({book,planner,dialog,openDialog,render}) {
     book.reload();planner.reload();return true;
   }
   function apply(value) {
-    validateShared(value);
+    value=normalizeShared(value);
     const oldRecipes=localStorage.getItem(keys.recipes),oldMenu=localStorage.getItem(keys.menu);
     applying=true;
     try {
@@ -31,7 +31,7 @@ export function createSync({book,planner,dialog,openDialog,render}) {
       throw error;
     } finally {applying=false;}
   }
-  const adapter={snapshot,canApply,apply,validate:validateShared};
+  const adapter={snapshot,canApply,apply,validate:validateShared,normalize:normalizeShared};
   function actionHelp() {
     if(!engine||engine.stopped)return 'Conecta este navegador con GitHub para compartir el menú, las recetas y la compra.';
     if(engine.pending)return 'Hay dos versiones de un mismo cambio. Revísalas y elige cuál conservar para continuar.';
@@ -56,7 +56,7 @@ export function createSync({book,planner,dialog,openDialog,render}) {
     const node=dialog.querySelector('[data-sync-error]');if(node){node.textContent=text;node.focus();}else setStatus({kind:'error',message:text});
   }
   function cached() {
-    try {const cache=JSON.parse(localStorage.getItem(keys.cache)||'null');if(cache&&equal(cache.config,config)){validateShared(cache.base);return cache;}}catch{}
+    try {const cache=JSON.parse(localStorage.getItem(keys.cache)||'null');if(cache&&equal(cache.config,config)){cache.base=normalizeShared(cache.base);return cache;}}catch{}
     return null;
   }
   function saveCache(base) {
@@ -99,7 +99,7 @@ export function createSync({book,planner,dialog,openDialog,render}) {
     const candidate=stage;stage=null;engine?.stop();engine=null;dialog.close();
     setStatus({kind:'syncing',message:'Preparando la conexión…'});
     try {
-      const remote=await candidate.client.read(true);if(remote.value)validateShared(remote.value);
+      const remote=await candidate.client.read(true);if(remote.value)remote.value=normalizeShared(remote.value);
       if(mode==='publish'&&remote.value)throw new Error('Ya hay datos compartidos. Comprueba de nuevo la conexión para combinarlos.');
       if(mode!=='publish'&&!remote.value)throw new Error('Los datos compartidos han desaparecido. Comprueba la conexión de nuevo.');
       if(!canApply())throw new Error('Termina de editar antes de conectar.');

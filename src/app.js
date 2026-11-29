@@ -3,6 +3,7 @@ import { createRecipeBook } from './recipe-ui.js';
 import { createShopping } from './shopping-ui.js';
 import { createPlanner } from './menu-ui.js';
 import { createPwa } from './pwa.js';
+import { macroGrams } from './recipes.js';
 
 const content = document.querySelector('#content');
 const dialog = document.querySelector('#preview-dialog');
@@ -20,9 +21,10 @@ const pwa = createPwa({openDialog,canReload:()=>{
 let dialogOpener=null;
 
 function macroBar(recipe, compact = false) {
-  const [protein, carbs, fat] = recipe.macros;
+  const [protein, carbs, fat] = macroGrams(recipe);
   const format = value => new Intl.NumberFormat('es-ES', {maximumFractionDigits:1}).format(value);
-  return `<div class="macro-bar ${compact ? 'compact' : ''}" role="img" aria-label="Proteínas ${format(protein)} %, hidratos ${format(carbs)} %, grasas ${format(fat)} %"><span class="protein" style="width:${protein}%"></span><span class="carbs" style="width:${carbs}%"></span><span class="fat" style="width:${fat}%"></span></div>${compact ? '' : `<div class="macro-values"><span>P ${format(protein)}%</span><span>HC ${format(carbs)}%</span><span>G ${format(fat)}%</span></div>`}`;
+  const total=protein+carbs+fat,grams=[protein,carbs,fat],length=Math.max(4,Math.min(100,recipe.kcal/8));
+  return `<div class="macro-bar ${compact ? 'compact' : ''}" role="img" aria-label="${format(recipe.kcal)} kcal. Proteínas ${format(protein)} g, hidratos ${format(carbs)} g, grasas ${format(fat)} g" style="width:${length}%">${grams.map((value,index)=>`<span class="${['protein','carbs','fat'][index]}" style="width:${total?value/total*100:0}%"></span>`).join('')}</div>${compact ? '' : `<div class="macro-values"><span>P ${format(protein)} g</span><span>HC ${format(carbs)} g</span><span>G ${format(fat)} g</span></div>`}`;
 }
 
 function weekStart() {

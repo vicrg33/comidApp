@@ -12,7 +12,7 @@ test('Diez recetas completas se guardan una sola vez sin reemplazar datos previo
   assert.equal(reopened.read().recipes.length,11);
   assert.equal(addExampleRecipes(reopened),0);
   assert.equal(reopened.read().recipes.find(r=>r.id==='personal').name,'Mi receta personal');
-  for (const r of reopened.read().recipes) { assert.ok(r.steps.length>=4); assert.ok(r.ingredients.length>=6); assert.ok(Math.abs(r.macros.reduce((a,b)=>a+b,0)-100)<1e-8); }
+  for (const r of reopened.read().recipes) { assert.ok(r.steps.length>=4); assert.ok(r.ingredients.length>=6); assert.equal(r.macrosGrams.length,3);assert.ok(r.macrosGrams.every(n=>n>0));assert.ok(Math.abs(r.macros.reduce((a,b)=>a+b,0)-100)<1e-8); }
 });
 test('No reaparecen recetas borradas ni se pierden ediciones al abrir de nuevo', () => {
   const storage=memory(),store=openRecipeStore(storage);addExampleRecipes(store);

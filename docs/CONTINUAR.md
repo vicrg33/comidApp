@@ -151,3 +151,19 @@ El host de automatización de navegador no está disponible. El control nativo c
 ## Próximo paso
 
 La fase 6 ya está aprobada. Continuar la publicación autorizada según la petición pendiente al principio de este documento. Falta verificar subida y despliegue real, HTTPS, instalación/icono/alcance en ambos Android y sincronización/actualización desde la URL definitiva. No se afirma una auditoría completa con lectores de pantalla ni instalación física realizada. Registrar resultados y esperar aprobación final al completar la fase 7.
+
+
+
+## Actualización vigente: macros en gramos por ración
+
+El usuario aprueba sustituir la visualización de porcentajes por gramos. Implementación local: modelo principal «macrosGrams» (P/HC/G por ración); migración de las 111 recetas de data/shared.json y sus snapshots guardados, conservando «macros» como porcentajes derivados para versiones anteriores. Conversión aplicada desde los porcentajes ya auditados mediante P=kcal*P%/400, HC=kcal*HC%/400 y G=kcal*G%/900; no se recalcularon las kcal ni ingredientes. Formulario y detalle de recetas muestran gramos. En menú, las barras segmentan según gramos y la longitud total escala con kcal (máximo visual 800 kcal); el resumen nutricional y la vista por día indican gramos por persona y día. Recetas antiguas de almacenamiento local se convierten al leerlas y mantienen compatibilidad.
+
+Fase pendiente de revisión del usuario. Los cambios locales aún no están publicados. El usuario preguntó si los porcentajes se han pasado a gramos: sí, los datos compartidos locales ya incluyen «macrosGrams» para las recetas y snapshots. Después de entregar el resumen de cambios y comprobaciones, esperar aprobación antes de iniciar otra fase.
+
+### Regresión corregida al añadir platos
+
+El usuario reporta `Cannot read properties of null (reading 'valueAsNumber')`. Causa: el selector compacto ya no incluye el campo `data-for` de raciones, pero el submit aún lo consultaba. Ahora la selección normal usa las raciones base de la receta; la selección desde el recetario conserva las raciones elegidas. `selectedServings` tiene una prueba de regresión.
+
+La primera suite detectó además que la validación estaba mutando snapshots para añadir gramos. Se separó normalización de validación, sin alterar datos al validar; el flujo de sincronización y el publicador normalizan explícitamente antes de combinar o guardar. Validación sintáctica y `npm.cmd test`: **69/69 pruebas pasan**. `npm.cmd run build` también pasó tras la corrección de selección. GitHub `main` aún contiene la versión anterior, confirmado con el plugin.
+
+El usuario aprueba la publicación. Intento local de `node scripts/subir-github.mjs` se detuvo en `git fetch` por falta de acceso de red en el terminal del agente; no se modificó el remoto. El plugin GitHub sigue siendo de solo lectura (sus escrituras ya habían devuelto 403). La habilidad computer-use prohíbe automatizar terminales Windows. Pendiente que el usuario ejecute desde su PowerShell autenticado: `Set-Location D:\comidApp\nuestro_menu` y `node scripts/subir-github.mjs`. No usar `--force`; si falla, revisar su salida completa.

@@ -1,4 +1,4 @@
-import { validateRecipe } from './recipes.js';
+import { validateRecipe, macroGrams } from './recipes.js';
 import { validateShopping } from './shopping.js';
 
 export function monday(date = new Date(), offset = 0) {
@@ -18,6 +18,9 @@ export function planDish(recipe, servings, id) {
   if (!Number.isFinite(servings) || servings <= 0) throw new Error('Las raciones deben ser mayores que cero.');
   return { id, recipeId:recipe.id, servings, recipe:structuredClone(recipe) };
 }
+export function selectedServings(recipe, targetRecipeId = null, targetServings = null) {
+  return recipe.id === targetRecipeId && Number.isFinite(targetServings) ? targetServings : recipe.servings;
+}
 export function setMeal(week, day, type, {people, notes, outside}) {
   if (!Number.isInteger(people) || people < 1) throw new Error('Introduce un número entero de personas mayor que cero.');
   const meal=week.days[day][type];
@@ -25,9 +28,9 @@ export function setMeal(week, day, type, {people, notes, outside}) {
   Object.assign(meal,{people,notes,outside});
 }
 export function nutrition(week) {
-  const energy=[0,0,0];
+  const macrosPerPerson=[0,0,0];
   const days=week.days.map(day => {
-    const dayEnergy=[0,0,0];
+    const dayMacros=[0,0,0];
     let kcal=0, planned=0, covered=0;
     for(const meal of [day.lunch,day.dinner]) {
       if(meal.outside) { covered++; continue; }
@@ -36,15 +39,13 @@ export function nutrition(week) {
       for(const dish of meal.dishes) {
         const total=dish.recipe.kcal*dish.servings;
         kcal+=total/meal.people;
-        dish.recipe.macros.forEach((percent,index)=>{const value=total*percent/100;energy[index]+=value;dayEnergy[index]+=value;});
+        macroGrams(dish.recipe).forEach((grams,index)=>{const value=grams*dish.servings/meal.people;macrosPerPerson[index]+=value;dayMacros[index]+=value;});
       }
     }
-    const total=dayEnergy.reduce((a,b)=>a+b,0);
-    return {kcal,planned:planned>0,incomplete:covered<2,macros:total?dayEnergy.map(value=>value*100/total):null};
+    return {kcal,planned:planned>0,incomplete:covered<2,macros:planned?dayMacros:null};
   });
   const plannedDays=days.filter(day=>day.planned);
-  const total=energy.reduce((a,b)=>a+b,0);
-  return { days, count:plannedDays.length, kcal:plannedDays.length ? plannedDays.reduce((sum,day)=>sum+day.kcal,0)/plannedDays.length : null, macros:total ? energy.map(value=>value*100/total) : null };
+  return { days, count:plannedDays.length, kcal:plannedDays.length ? plannedDays.reduce((sum,day)=>sum+day.kcal,0)/plannedDays.length : null, macros:plannedDays.length ? macrosPerPerson.map(value=>value/plannedDays.length) : null };
 }
 export function pruneWeeks(data, now = new Date()) {
   const oldest=weekKey(-5,now);
@@ -69,17 +70,24 @@ export function validateMenuState(value) {
     }
   }
 
+export function normalizeMenuState(value) {
+  const data=structuredClone(value);
+  for(const week of Object.values(data.weeks))for(const day of week.days)for(const type of ['lunch','dinner'])for(const dish of day[type].dishes)dish.recipe=validateRecipe(dish.recipe,dish.recipe.categories);
+  return data;
+}
+
 export function openMenuStore(storage, now = () => new Date()) {
   const key='nuestro-menu.menu.v1';
   let raw=storage.getItem(key);
   let data=raw ? JSON.parse(raw) : {schemaVersion:1, defaultPeople:2, weeks:{}};
   validateMenuState(data);
+  data=normalizeMenuState(data);
   function write(next) {
     if(storage.getItem(key)!==raw) throw new Error('Otra pestaña ha cambiado el menú. Recarga antes de guardar.');
     const candidate=pruneWeeks(structuredClone(next),now());
     validateMenuState(candidate);
-    const serialized=JSON.stringify(candidate);
-    storage.setItem(key,serialized); raw=serialized; data=candidate;globalThis.dispatchEvent?.(new Event('nuestro-menu:change'));
+    const normalized=normalizeMenuState(candidate),serialized=JSON.stringify(normalized);
+    storage.setItem(key,serialized); raw=serialized; data=normalized;globalThis.dispatchEvent?.(new Event('nuestro-menu:change'));
   }
   const cleaned=pruneWeeks(structuredClone(data),now());
   if(Object.keys(cleaned.weeks).length!==Object.keys(data.weeks).length) write(cleaned);

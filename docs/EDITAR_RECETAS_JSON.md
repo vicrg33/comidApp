@@ -66,7 +66,7 @@ Añade cada receta como un nuevo objeto dentro de esa lista, separado del anteri
   "minutes": 30,
   "servings": 4,
   "kcal": 400,
-  "macros": [25, 50, 25],
+  "macrosGrams": [25, 50, 11.11],
   "ingredients": [
     {
       "name": "ingrediente de ejemplo",
@@ -92,7 +92,9 @@ Ten en cuenta estas reglas:
 - **`categories`:** una o varias categorías ya presentes en `recipes.categories`. Si añades una nueva, inclúyela también en esa lista, sin duplicados ni variantes de mayúsculas.
 - **`minutes` y `servings`:** valores mayores que cero. `servings` son las raciones originales a las que corresponden los ingredientes.
 - **`kcal`:** calorías **por ración**, mayores que cero.
-- **`macros`:** porcentajes de energía en este orden: **proteínas, hidratos, grasas**. Para la edición manual, haz que sumen exactamente 100. La aplicación admite una tolerancia de ±0,1 puntos, pero no necesitas usarla aquí.
+- **`macrosGrams`:** gramos por ración en este orden: **proteínas, hidratos, grasas**. Ya no introduzcas porcentajes. Por ejemplo, con 400 kcal y `[25, 50, 11.11]`, la energía aproximada de los macros es 100 + 200 + 100 = 400 kcal.
+- **`macros`:** campo antiguo de porcentajes, conservado temporalmente para que versiones anteriores de la web puedan leer el archivo. La aplicación lo calcula a partir de `macrosGrams`; no lo edites ni lo uses en recetas nuevas. Si una receta antigua solo tiene `macros`, la aplicación la convierte con las kcal por ración.
+- **`nutritionEstimate`:** si existe, conserva sus gramos acumulados para la receta completa; no los copies a `macrosGrams`, que siempre son por ración.
 - **`ingredients`:** al menos uno, con nombre, cantidad positiva y unidad. Para `al gusto`, usa `quantity: null`. Reutiliza los nombres de ingredientes existentes cuando sean el mismo producto.
 - **`steps`:** al menos un paso, sin textos vacíos.
 

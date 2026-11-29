@@ -3,7 +3,8 @@ import { validateRecipe, key } from './recipes.js';
 const ingredient = (name, quantity, unit = 'g') => ({ name, quantity, unit });
 const taste = name => ingredient(name, null, 'al gusto');
 const recipe = (id, name, categories, minutes, servings, kcal, macros, ingredients, steps) => ({
-  id: `ejemplo-inicial-v1-${id}`, name, categories, minutes, servings, kcal, macros, ingredients, steps, isExample: true,
+  id: `ejemplo-inicial-v1-${id}`, name, categories, minutes, servings, kcal, macros,
+  macrosGrams: macros.map((percent,index)=>kcal*percent/(index===2?9:4)/100), ingredients, steps, isExample: true,
 });
 
 // Datos orientativos para probar planificación y escalado; no calculados desde ingredientes.

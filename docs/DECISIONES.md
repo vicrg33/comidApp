@@ -58,3 +58,9 @@ El usuario solicita un único MJS para publicar código y recetas si tiene senti
 ## Platos listos SIN RECETA desde platos.csv
 
 Los platos con la marca SIN RECETA conservan esa expresión al final del nombre y usan `isPreparedMeal: true`, `minutes: null`, `ingredients: []` y `steps: []`. Deben tener categoría y estimación nutricional por ración. El recetario y el detalle del menú indican que ya están preparados; se pueden añadir al planificador y sus ingredientes vacíos no generan compra. El modelo y las vistas distinguen explícitamente este caso de una receta incompleta.
+
+
+
+## Actualización solicitada: macronutrientes en gramos
+
+Esta decisión sustituye el acuerdo anterior de mostrar porcentajes. La receta guarda y la interfaz muestra gramos de proteínas, hidratos y grasas por ración en el orden P/HC/G. Las recetas existentes se convierten usando la fórmula ya acordada: P = kcal * P% / 400; HC = kcal * HC% / 400; G = kcal * G% / 900. No se recalculan ingredientes ni kcal. El campo antiguo «macros» se conserva como porcentajes derivados para compatibilidad temporal con versiones anteriores; el campo principal es «macrosGrams». Los resúmenes del menú agregan gramos consumidos por persona y día, ajustando raciones y personas. Las barras representan proporciones de gramos y su longitud escala con las kcal (tope visual de 800 kcal).

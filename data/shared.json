@@ -14,9 +14,9 @@
         "servings": 2,
         "kcal": 333,
         "macros": [
-          22.569171980650186,
-          46.40828831104017,
-          31.022539708309658
+          22.6,
+          46.4,
+          31
         ],
         "ingredients": [
           {
@@ -78,7 +78,12 @@
           "originalIngredients": "- 1 bote de alubias (blancas o pintas)\n- 1 cebolla\n- 2 dientes de ajo\n- Setas\n- Pimentón\n- Pimienta\n- Cayena (opcional)\n- AOVE",
           "notes": "",
           "source": ""
-        }
+        },
+        "macrosGrams": [
+          18.8145,
+          38.628,
+          11.47
+        ]
       },
       {
         "id": "recipebox-20261129-83adbc7d221a",
@@ -90,9 +95,9 @@
         "servings": 2,
         "kcal": 471,
         "macros": [
-          9.998503345182735,
-          52.30012493352623,
-          37.70137172129103
+          10,
+          52.3,
+          37.7
         ],
         "ingredients": [
           {
@@ -157,7 +162,12 @@
           "carbGrams": 123.18,
           "fatGrams": 39.47,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          11.775,
+          61.58325,
+          19.729666666666667
+        ]
       },
       {
         "id": "recipebox-20261129-f7202aa69c65",
@@ -171,9 +181,9 @@
         "servings": 4,
         "kcal": 467,
         "macros": [
-          17.641766104672335,
-          59.87703249855395,
-          22.48120139677371
+          17.6,
+          59.9,
+          22.5
         ],
         "ingredients": [
           {
@@ -247,7 +257,12 @@
           "originalIngredients": "- Un pimiento verde, uno rojo y uno amarillo\n- Una cebolla\n- Dos packs de tofu\n- Arroz\n- Salsa de soja",
           "notes": "",
           "source": ""
-        }
+        },
+        "macrosGrams": [
+          20.548000000000002,
+          69.93325,
+          11.675
+        ]
       },
       {
         "id": "recipebox-20261129-508b25d6673a",
@@ -260,9 +275,9 @@
         "servings": 2,
         "kcal": 450,
         "macros": [
-          11.04031613533434,
-          69.89832164106207,
-          19.061362223603595
+          11,
+          69.9,
+          19.1
         ],
         "ingredients": [
           {
@@ -334,7 +349,12 @@
           "originalIngredients": "- Una medida de arroz\n- Dos medidas y media de caldo de verduras\n- Media cebolla morada\n- Medio pimiento rojo o verde\n- Una zanahoria pequeña \n- Un calabacín pequeño \n- Trigueros (Cortarlos por la mitad cortando el troncho, y congelarlos antes de hacer la receta) \n- Champiñones \n- Tres cucharadas de tomate natural triturado",
           "notes": "",
           "source": ""
-        }
+        },
+        "macrosGrams": [
+          12.375,
+          78.6375,
+          9.55
+        ]
       },
       {
         "id": "recipebox-20261129-e5dc3d135689",
@@ -346,9 +366,9 @@
         "servings": 6,
         "kcal": 346,
         "macros": [
-          9.901156981013953,
-          53.030904997531934,
-          37.06793802145411
+          9.9,
+          53,
+          37.1
         ],
         "ingredients": [
           {
@@ -410,7 +430,12 @@
           "originalIngredients": "-1 yogur (que será nuestra medida) \n-1/2 medida de aceite de girasol o un aceite suave\n-1 medida de azúcar \n-3 medidas de harina (sin aplastar) \n-3 huevos\n-1 sobre de levadura o 2 de gasificante\n-Cacao puro o colacao al gusto\n-Un chorrito de limón (opcional) ",
           "notes": "",
           "source": ""
-        }
+        },
+        "macrosGrams": [
+          8.5635,
+          45.845,
+          14.26288888888889
+        ]
       },
       {
         "id": "recipebox-20261129-09bbcc1349d8",
@@ -423,9 +448,9 @@
         "servings": 2,
         "kcal": 530,
         "macros": [
-          29.7969488796826,
-          6.979226626519016,
-          63.22382449379839
+          29.8,
+          7,
+          63.2
         ],
         "ingredients": [
           {
@@ -475,7 +500,12 @@
           "carbGrams": 18.5,
           "fatGrams": 74.5,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          39.485,
+          9.275,
+          37.217777777777776
+        ]
       },
       {
         "id": "recipebox-20261129-1488af356f1b",
@@ -487,9 +517,9 @@
         "servings": 2,
         "kcal": 154,
         "macros": [
-          18.15850705161689,
-          31.991751066730888,
-          49.84974188165222
+          18.2,
+          32,
+          49.8
         ],
         "ingredients": [
           {
@@ -551,7 +581,12 @@
           "originalIngredients": "- Vino blanco/vinagre/limón \n- Champiñones\n- 2 Ajos\n- 1 cayena\n- 1 cucharada de harina\n- Perejil\n- Agua",
           "notes": "",
           "source": ""
-        }
+        },
+        "macrosGrams": [
+          7.007,
+          12.32,
+          8.521333333333333
+        ]
       },
       {
         "id": "recipebox-20261129-8194e5e903b8",
@@ -563,9 +598,9 @@
         "servings": 1.5,
         "kcal": 793,
         "macros": [
-          18.952446588559614,
-          3.5148173673328738,
-          77.53273604410751
+          19,
+          3.5,
+          77.5
         ],
         "ingredients": [
           {
@@ -609,7 +644,12 @@
           "originalIngredients": "-250g de chorizos de cocer\n-1 vaso de vino blanco\n-1 hoja de laurel\n-AOVE",
           "notes": "",
           "source": ""
-        }
+        },
+        "macrosGrams": [
+          37.6675,
+          6.93875,
+          68.28611111111111
+        ]
       },
       {
         "id": "recipebox-20261129-11b5ed47062d",
@@ -623,9 +663,9 @@
         "servings": 2,
         "kcal": 373,
         "macros": [
-          19.646534089003655,
-          62.564136959656594,
-          17.789328951339748
+          19.6,
+          62.6,
+          17.8
         ],
         "ingredients": [
           {
@@ -699,7 +739,12 @@
           "originalIngredients": "-Sal\n-3 patatas\n-2 zanahorias\n-1 huevo cocido\n-1 lata de atún\n-1/2 cebolla\n-1 tomate\n-Aceitunas\n-Pepinillos y/o cebolletas\n",
           "notes": "",
           "source": ""
-        }
+        },
+        "macrosGrams": [
+          18.277,
+          58.3745,
+          7.3771111111111125
+        ]
       },
       {
         "id": "recipebox-20261129-f8bcb62fb815",
@@ -712,9 +757,9 @@
         "servings": 2,
         "kcal": 432,
         "macros": [
-          26.882966396292005,
-          40.78794901506373,
-          32.329084588644264
+          26.9,
+          40.8,
+          32.3
         ],
         "ingredients": [
           {
@@ -746,7 +791,12 @@
           "originalIngredients": "- 1 bote de garbanzos\n- Callos precocinados",
           "notes": "",
           "source": ""
-        }
+        },
+        "macrosGrams": [
+          29.052,
+          44.06399999999999,
+          15.503999999999998
+        ]
       },
       {
         "id": "recipebox-20261129-e6affe6b5426",
@@ -758,9 +808,9 @@
         "servings": 2,
         "kcal": 207,
         "macros": [
-          33.294077365799154,
-          29.095334748481587,
-          37.610587885719255
+          33.3,
+          29.1,
+          37.6
         ],
         "ingredients": [
           {
@@ -810,7 +860,12 @@
           "carbGrams": 29.09,
           "fatGrams": 16.72,
           "residualAlcoholGrams": 2
-        }
+        },
+        "macrosGrams": [
+          17.23275,
+          15.059250000000002,
+          8.648000000000001
+        ]
       },
       {
         "id": "recipebox-20261129-39fc5726f79c",
@@ -823,9 +878,9 @@
         "servings": 2,
         "kcal": 372,
         "macros": [
-          11.39587657693507,
-          71.56838493885847,
-          17.035738484206448
+          11.4,
+          71.6,
+          17
         ],
         "ingredients": [
           {
@@ -880,7 +935,12 @@
           "carbGrams": 133.09,
           "fatGrams": 14.08,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          10.602,
+          66.588,
+          7.026666666666666
+        ]
       },
       {
         "id": "recipebox-20261129-c32b79021f7d",
@@ -892,9 +952,9 @@
         "servings": 2,
         "kcal": 767,
         "macros": [
-          16.553162370882074,
-          34.38365538140702,
-          49.063182247710905
+          16.6,
+          34.4,
+          49
         ],
         "ingredients": [
           {
@@ -951,7 +1011,12 @@
           "originalIngredients": "-Masa espelta congelada (Carrefour, comprar el día antes y ver preparación) \n-Champis\n-Tomate triturado \n-Queso rallado\n-Burrata con trufa (Sacar del bote y secar con un papel de cocina) \n-Orégano \n-Nueces",
           "notes": "",
           "source": ""
-        }
+        },
+        "macrosGrams": [
+          31.8305,
+          65.962,
+          41.75888888888889
+        ]
       },
       {
         "id": "recipebox-20261129-eef26657be22",
@@ -963,9 +1028,9 @@
         "servings": 3,
         "kcal": 436,
         "macros": [
-          40.93731542432894,
-          1.1812842947334918,
-          57.881400280937555
+          40.9,
+          1.2,
+          57.9
         ],
         "ingredients": [
           {
@@ -1029,7 +1094,12 @@
           "originalIngredients": "-Sal\n-Pimienta\n-4 dientes de ajo laminados\n-Medio vaso de vinagre (terminando de llenar el vaso con agua para que se cubra el pollo)\n-Romero\n-Tomillo\n-1 hoja de laurel\n-1 Kilo de pollo",
           "notes": "",
           "source": ""
-        }
+        },
+        "macrosGrams": [
+          44.580999999999996,
+          1.3079999999999998,
+          28.04933333333333
+        ]
       },
       {
         "id": "recipebox-20261129-fc36c282bc80",
@@ -1042,9 +1112,9 @@
         "servings": 2.5,
         "kcal": 299,
         "macros": [
-          8.523495715210252,
-          65.48705546683871,
-          25.98944881795104
+          8.5,
+          65.5,
+          26
         ],
         "ingredients": [
           {
@@ -1096,7 +1166,12 @@
           "originalIngredients": "-1 puerro gordo\n-3 patatas\n-3 zanahorias\n-AOVE\n-Pimienta \n-Cayena",
           "notes": "",
           "source": ""
-        }
+        },
+        "macrosGrams": [
+          6.35375,
+          48.96125,
+          8.637777777777778
+        ]
       },
       {
         "id": "recipebox-20261129-2358be45b31b",
@@ -1108,9 +1183,9 @@
         "servings": 4.5,
         "kcal": 593,
         "macros": [
-          30.12079865368181,
-          14.427833495731344,
-          55.451367850586834
+          30.1,
+          14.4,
+          55.5
         ],
         "ingredients": [
           {
@@ -1202,7 +1277,12 @@
           "originalIngredients": "-1 kg de aguja de cerdo\n-1 hoja de laurel\n-1 cebolla picada\n-8 dientes de ajo\n-180 ml de vinagre\n-50 gr de azucar\n-1 cucharadita de pimenton dulce\n-1 cucharadita de pimenton picante\n-1 cucharadita de comino\n-2 cayenas\n-3 cucharadas de mostaza\n-2 cucharadas de tomate frito\n-80 ml de ketchup\n-2 cucharaditas de bovril",
           "notes": "",
           "source": ""
-        }
+        },
+        "macrosGrams": [
+          44.62325,
+          21.348000000000003,
+          36.568333333333335
+        ]
       },
       {
         "id": "recipebox-20261129-2c482b7648f4",
@@ -1215,9 +1295,9 @@
         "servings": 2.5,
         "kcal": 841,
         "macros": [
-          14.893950997226886,
-          22.736677876451367,
-          62.36937112632175
+          14.9,
+          22.7,
+          62.4
         ],
         "ingredients": [
           {
@@ -1307,7 +1387,12 @@
           "originalIngredients": "-4 huevos\n-2 lonchas de queso Gouda\n-1 bola de Mozzarela\n-Medio Calabacín\n-1/5 Cebolla\n-6 Champiñones\n-Un chorrito de nata líquida\n-Una masa quebrada\n-Pimienta negra\n-Nuez moscada\n-Sal",
           "notes": "",
           "source": ""
-        }
+        },
+        "macrosGrams": [
+          31.32725,
+          47.72675,
+          58.309333333333335
+        ]
       },
       {
         "id": "recipebox-20261129-8930b1916b28",
@@ -1321,9 +1406,9 @@
         "servings": 4,
         "kcal": 428,
         "macros": [
-          16.41878943241291,
-          59.06499423209399,
-          24.51621633549309
+          16.4,
+          59.1,
+          24.5
         ],
         "ingredients": [
           {
@@ -1416,7 +1501,12 @@
           "originalIngredients": "- 1 cebolla\n- 2 ajos\n- 1 cebolletas\n- 1 litro de caldo de verdura\n- 1 sobre de sopa de miso\n- Sriracha o guindilla para darle picante (opcional) \n- 0.5 litros de leche de avena\n- Fideos\n- Toppings: puerro, tofu (marinado en Sriracha, a la plancha...), nueces, zanahoria, espinacas, brotes de soja, calabacín, champiñones o setas",
           "notes": "",
           "source": ""
-        }
+        },
+        "macrosGrams": [
+          17.548,
+          63.236999999999995,
+          11.651111111111112
+        ]
       },
       {
         "id": "recipebox-20261129-628427738e72",
@@ -1428,9 +1518,9 @@
         "servings": 6,
         "kcal": 1302,
         "macros": [
-          4.3816743066403765,
-          50.43278957207612,
-          45.18553612128352
+          4.4,
+          50.4,
+          45.2
         ],
         "ingredients": [
           {
@@ -1542,7 +1632,12 @@
           "originalIngredients": "Bizcocho\n- 330 gr harina\n- 30 gr cacao\n- 300 gr azúcar\n- 3 huevos\n- 200 ml aceite girasol\n- 250 ml leche\n- 1 cucharada de vinagre\n- 1/2 cucharada bicarbonato\n- 1/2 cucharada impulsor (levadura) 5 gr\n- 1 o 2 cucharadas colorante rojo\n- 1/2 cucharada sal\n- Filipinos blancos\n\nCrema de queso (frosting) \n- 225 gr queso crema\n- 115 gr mantequilla\n- 350 gr azúcar glass\n- Vainilla",
           "notes": "",
           "source": ""
-        }
+        },
+        "macrosGrams": [
+          14.322000000000001,
+          164.05200000000002,
+          65.38933333333334
+        ]
       },
       {
         "id": "recipebox-20261129-007ec31fa0f1",
@@ -1555,9 +1650,9 @@
         "servings": 4,
         "kcal": 412,
         "macros": [
-          11.831282330420995,
-          21.059401295459587,
-          67.1093163741194
+          11.8,
+          21.1,
+          67.1
         ],
         "ingredients": [
           {
@@ -1610,7 +1705,12 @@
           "originalIngredients": "- 1 kg. de tomates\n- 1 diente de ajo\n- 100 gr. de pan del día anterior\n- 100 gr. de aceite\n- Huevos cocidos\n- Taquitos de jamón",
           "notes": "",
           "source": ""
-        }
+        },
+        "macrosGrams": [
+          12.154000000000002,
+          21.733,
+          30.716888888888885
+        ]
       },
       {
         "id": "recipebox-20261129-1269ce9bfd24",
@@ -1622,9 +1722,9 @@
         "servings": 10,
         "kcal": 111,
         "macros": [
-          1.1768073878152903,
-          4.585875790644958,
-          94.23731682153976
+          1.2,
+          4.6,
+          94.2
         ],
         "ingredients": [
           {
@@ -1699,7 +1799,12 @@
           "originalIngredients": "- 4 dientes de ajo\n- 1 cucharada de guindilla cayena (polvo)\n- 2 cucharadas de orégano\n- 1 cucharadita de tomillo\n- 1 cucharadita de comino\n- 1 cucharada de perejil picado\n- 1 cucharada de pimentón dulce\n- 125 ml de aceite de oliva virgen extra\n- 125 ml de vinagre\n- Sal\n",
           "notes": "",
           "source": ""
-        }
+        },
+        "macrosGrams": [
+          0.33299999999999996,
+          1.2765,
+          11.618000000000002
+        ]
       },
       {
         "id": "recipebox-20261129-6885187869f8",
@@ -1711,9 +1816,9 @@
         "servings": 8,
         "kcal": 62,
         "macros": [
-          11.694178343486211,
-          18.493175570115415,
-          69.81264608639836
+          11.7,
+          18.5,
+          69.8
         ],
         "ingredients": [
           {
@@ -1777,7 +1882,12 @@
           "originalIngredients": "- 300 gr de yogur\n- 1 pepino\n- 1-3 dientes de ajo\n- 3 cucharadas de vinagre de vino\n- Eneldo (opcional)\n- 2 cucharadas de AOVE\n- Sal\n- Pimienta",
           "notes": "",
           "source": ""
-        }
+        },
+        "macrosGrams": [
+          1.8135,
+          2.8675,
+          4.808444444444444
+        ]
       },
       {
         "id": "recipebox-20261129-3d9bbb668e19",
@@ -1789,9 +1899,9 @@
         "servings": 1.5,
         "kcal": 312,
         "macros": [
-          41.44648790103607,
-          4.579604298242988,
-          53.97390780072094
+          41.4,
+          4.6,
+          54
         ],
         "ingredients": [
           {
@@ -1843,7 +1953,12 @@
           "originalIngredients": "-1 sepia\n-2 dientes de ajo (sin los corazones para que no repitan) \n-Perejil\n-Limón \n-Vinagre\n-AOVE\n",
           "notes": "",
           "source": ""
-        }
+        },
+        "macrosGrams": [
+          32.292,
+          3.5879999999999996,
+          18.72
+        ]
       },
       {
         "id": "recipebox-20261129-51090be32e82",
@@ -1855,9 +1970,9 @@
         "servings": 3.5,
         "kcal": 707,
         "macros": [
-          32.78598357823454,
-          18.319793791201164,
-          48.8942226305643
+          32.8,
+          18.3,
+          48.9
         ],
         "ingredients": [
           {
@@ -1930,7 +2045,12 @@
           "originalIngredients": "-Solomillo de cerdo\n-Hojaldre\n-Queso\n-Jamon york\n-1/3 de cebolla mediana\n-Sal y pimienta",
           "notes": "",
           "source": ""
-        }
+        },
+        "macrosGrams": [
+          57.974,
+          32.34525,
+          38.413666666666664
+        ]
       },
       {
         "id": "recipebox-20261129-9c01f8692b7b",
@@ -1942,9 +2062,9 @@
         "servings": 6,
         "kcal": 245,
         "macros": [
-          13.758030507328138,
-          35.56770148088635,
-          50.67426801178551
+          13.8,
+          35.6,
+          50.6
         ],
         "ingredients": [
           {
@@ -2015,7 +2135,12 @@
           "originalIngredients": "50 gr de AOVE\n500 gr de cebollas en cuartos\n1 litro de agua\n2 pastillas de caldo\nPimienta blanca\n1 cucharadita de Jerez\n6 rebanadas de pan tostado\n50 gr de queso Emmental rallado\n50 gr de queso Parmesano rallado",
           "notes": "",
           "source": ""
-        }
+        },
+        "macrosGrams": [
+          8.4525,
+          21.805,
+          13.774444444444443
+        ]
       },
       {
         "id": "recipebox-20261129-2a2a690df0b9",
@@ -2029,9 +2154,9 @@
         "servings": 2.5,
         "kcal": 502,
         "macros": [
-          9.252099146478557,
-          45.87169851006212,
-          44.876202343459326
+          9.3,
+          45.9,
+          44.8
         ],
         "ingredients": [
           {
@@ -2118,7 +2243,12 @@
           "originalIngredients": "-1 cucharadita de pasta de curry rojo\n-Fideos de arroz\n-1 cucharadita de mantequilla de cacahuete\n-Un poco de leche de coco\n-Un puñadito de cacahuetes\n-1 pastilla de estarlux\n-Un poco de jengibre rallado\n-1 diente de Ajo\n-Verduras: Alubias verdes, champiñones, brócoli...",
           "notes": "",
           "source": ""
-        }
+        },
+        "macrosGrams": [
+          11.671500000000002,
+          57.6045,
+          24.988444444444443
+        ]
       },
       {
         "id": "recipebox-20261129-ac56bbd17546",
@@ -2130,9 +2260,9 @@
         "servings": 2,
         "kcal": 201,
         "macros": [
-          25.001121282947032,
-          22.904072998011593,
-          52.094805719041375
+          25,
+          22.9,
+          52.1
         ],
         "ingredients": [
           {
@@ -2186,7 +2316,12 @@
           "originalIngredients": "- 2 ajos\n- 1 rebanada de pan\n- Tacos de jamón\n- 1 huevo\n- 1 cucharadita de pimentón \n",
           "notes": "",
           "source": ""
-        }
+        },
+        "macrosGrams": [
+          12.5625,
+          11.507249999999999,
+          11.635666666666665
+        ]
       },
       {
         "id": "recipebox-20261129-670bd9ced0c6",
@@ -2199,9 +2334,9 @@
         "servings": 2.5,
         "kcal": 508,
         "macros": [
-          15.74666639897869,
-          48.57780921799288,
-          35.67552438302843
+          15.7,
+          48.6,
+          35.7
         ],
         "ingredients": [
           {
@@ -2269,7 +2404,12 @@
           "originalIngredients": "- Un vaso de arroz redondo\n- Vinagre\n- Sal\n- Azúcar \n- 2 algas Nori\n- Relleno: salmón marinado, salmón sin marinar, atún rojo, atún normal, lata de atún, queso filadelfia, bacalao, aguacate, surimi, gambas ",
           "notes": "",
           "source": ""
-        }
+        },
+        "macrosGrams": [
+          19.939,
+          61.722,
+          20.15066666666667
+        ]
       },
       {
         "id": "recipebox-20261129-79de2a935198",
@@ -2281,9 +2421,9 @@
         "servings": 8,
         "kcal": 483,
         "macros": [
-          7.794224200393335,
-          23.734603043163236,
-          68.47117275644344
+          7.8,
+          23.7,
+          68.5
         ],
         "ingredients": [
           {
@@ -2349,7 +2489,12 @@
           "originalIngredients": "- 400gr de queso crema\n- 100gr de queso fresco\n- 250g de nata 35% mg\n- 4 huevos M\n- 90g de azúcar\n- 10g de harina\n- Galletas oreo\n- Mantequilla",
           "notes": "",
           "source": ""
-        }
+        },
+        "macrosGrams": [
+          9.4185,
+          28.61775,
+          36.76166666666666
+        ]
       },
       {
         "id": "recipebox-20261129-108646d331cb",
@@ -2361,9 +2506,9 @@
         "servings": 2,
         "kcal": 1050,
         "macros": [
-          13.163747110570657,
-          25.614168956537938,
-          61.222083932891415
+          13.2,
+          25.6,
+          61.2
         ],
         "ingredients": [
           {
@@ -2444,7 +2589,12 @@
           "originalIngredients": "- Una lamina de masa de hojaldre\n- 300g de espinacas\n- Una bandeja de champiñones\n- Una cebolla mediana\n- 50g de salsa de tomate\n- 50g de jamón\n- Cuatro ajos tiernos o un diente de ajo normal\n- 100g de queso feta o 3/4 lonchas de queso\n- Un huevo\n- Tres cucharadas de AOVE",
           "notes": "",
           "source": ""
-        }
+        },
+        "macrosGrams": [
+          34.65,
+          67.2,
+          71.4
+        ]
       },
       {
         "id": "recipebox-20261129-5b4bb280f00c",
@@ -2457,9 +2607,9 @@
         "servings": 3.5,
         "kcal": 424,
         "macros": [
-          11.967816277847414,
-          36.65143735090769,
-          51.380746371244896
+          12,
+          36.7,
+          51.3
         ],
         "ingredients": [
           {
@@ -2506,7 +2656,12 @@
           "originalIngredients": "-AOVE\n-1 cebolla\n-4 patatas\n-4/5 huevos\n-Queso y jamón york (opcional) ",
           "notes": "",
           "source": ""
-        }
+        },
+        "macrosGrams": [
+          12.72,
+          38.902,
+          24.167999999999996
+        ]
       },
       {
         "id": "platos-20261129-puerros-con-patatas",
@@ -2518,9 +2673,9 @@
         "servings": 2,
         "kcal": 290,
         "macros": [
-          7.958197486367902,
-          59.06337341734514,
-          32.978429096286945
+          8,
+          59.1,
+          32.9
         ],
         "ingredients": [
           {
@@ -2555,7 +2710,12 @@
           "carbGrams": 85.67,
           "fatGrams": 21.26,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          5.8,
+          42.8475,
+          10.601111111111111
+        ]
       },
       {
         "id": "platos-20261129-raviolis-de-calabacin-y-requeson",
@@ -2567,9 +2727,9 @@
         "servings": 2,
         "kcal": 159,
         "macros": [
-          24.929178470254953,
-          23.79603399433427,
-          51.27478753541076
+          24.9,
+          23.8,
+          51.3
         ],
         "ingredients": [
           {
@@ -2604,7 +2764,12 @@
           "carbGrams": 18.9,
           "fatGrams": 18.1,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          9.89775,
+          9.460500000000001,
+          9.062999999999999
+        ]
       },
       {
         "id": "platos-20261129-pimientos-a-la-airfryer",
@@ -2616,9 +2781,9 @@
         "servings": 2,
         "kcal": 60,
         "macros": [
-          14.9812734082397,
-          74.9063670411985,
-          10.112359550561797
+          15,
+          74.9,
+          10.1
         ],
         "ingredients": [
           {
@@ -2637,7 +2802,12 @@
           "carbGrams": 22.5,
           "fatGrams": 1.35,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          2.25,
+          11.235,
+          0.6733333333333333
+        ]
       },
       {
         "id": "platos-20261129-lentejas",
@@ -2649,9 +2819,9 @@
         "servings": 2,
         "kcal": 399,
         "macros": [
-          21.922925062202694,
-          63.57522922555293,
-          14.501845712244371
+          21.9,
+          63.6,
+          14.5
         ],
         "ingredients": [
           {
@@ -2691,7 +2861,12 @@
           "carbGrams": 126.8,
           "fatGrams": 12.86,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          21.845249999999997,
+          63.441,
+          6.428333333333334
+        ]
       },
       {
         "id": "platos-20261129-risotto-de-coliflor",
@@ -2703,9 +2878,9 @@
         "servings": 1,
         "kcal": 377,
         "macros": [
-          21.44936542352572,
-          13.72966563259904,
-          64.82096894387524
+          21.4,
+          13.7,
+          64.9
         ],
         "ingredients": [
           {
@@ -2756,7 +2931,12 @@
           "carbGrams": 12.94,
           "fatGrams": 27.14,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          20.1695,
+          12.912249999999998,
+          27.185888888888893
+        ]
       },
       {
         "id": "platos-20261129-coliflor-o-brocoli-en-la-airfryer",
@@ -2768,9 +2948,9 @@
         "servings": 2,
         "kcal": 45,
         "macros": [
-          35.24229074889868,
-          52.863436123348016,
-          11.894273127753305
+          35.2,
+          52.9,
+          11.9
         ],
         "ingredients": [
           {
@@ -2789,7 +2969,12 @@
           "carbGrams": 12,
           "fatGrams": 1.2,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          3.9600000000000004,
+          5.95125,
+          0.595
+        ]
       },
       {
         "id": "platos-20261129-verduras-con-pollo-al-curry",
@@ -2802,9 +2987,9 @@
         "servings": 2,
         "kcal": 530,
         "macros": [
-          27.26045629170954,
-          40.7207785465495,
-          32.018765161740966
+          27.3,
+          40.7,
+          32
         ],
         "ingredients": [
           {
@@ -2880,7 +3065,12 @@
           "carbGrams": 107.85,
           "fatGrams": 37.69,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          36.1725,
+          53.9275,
+          18.844444444444445
+        ]
       },
       {
         "id": "platos-20261129-berenjena-a-la-plancha",
@@ -2892,9 +3082,9 @@
         "servings": 2,
         "kcal": 49,
         "macros": [
-          14.76923076923077,
-          30.76923076923077,
-          54.46153846153846
+          14.8,
+          30.8,
+          54.4
         ],
         "ingredients": [
           {
@@ -2918,7 +3108,12 @@
           "carbGrams": 7.5,
           "fatGrams": 5.9,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          1.8130000000000002,
+          3.773,
+          2.9617777777777774
+        ]
       },
       {
         "id": "platos-20261129-arroz-con-verduras-y-tofu",
@@ -2932,9 +3127,9 @@
         "servings": 2,
         "kcal": 573,
         "macros": [
-          19.289464045904044,
-          39.5381690705827,
-          41.17236688351327
+          19.3,
+          39.5,
+          41.2
         ],
         "ingredients": [
           {
@@ -3010,7 +3205,12 @@
           "carbGrams": 113.35,
           "fatGrams": 52.46,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          27.64725,
+          56.58375,
+          26.23066666666667
+        ]
       },
       {
         "id": "platos-20261129-pisto",
@@ -3022,9 +3222,9 @@
         "servings": 2,
         "kcal": 121,
         "macros": [
-          11.572656209802386,
-          45.467047074073434,
-          42.96029671612417
+          11.6,
+          45.5,
+          42.9
         ],
         "ingredients": [
           {
@@ -3064,7 +3264,12 @@
           "carbGrams": 27.5,
           "fatGrams": 11.55,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          3.509,
+          13.76375,
+          5.767666666666667
+        ]
       },
       {
         "id": "platos-20261129-patatas-a-la-riojana",
@@ -3077,9 +3282,9 @@
         "servings": 2,
         "kcal": 414,
         "macros": [
-          14.723202852074182,
-          34.78615026538721,
-          50.49064688253863
+          14.7,
+          34.8,
+          50.5
         ],
         "ingredients": [
           {
@@ -3124,7 +3329,12 @@
           "carbGrams": 72.04,
           "fatGrams": 46.48,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          15.214499999999997,
+          36.018,
+          23.23
+        ]
       },
       {
         "id": "platos-20261129-risotto-de-setas",
@@ -3137,9 +3347,9 @@
         "servings": 2,
         "kcal": 434,
         "macros": [
-          13.091461764756678,
-          64.8931209377033,
-          22.015417297540026
+          13.1,
+          64.9,
+          22
         ],
         "ingredients": [
           {
@@ -3185,7 +3395,12 @@
           "carbGrams": 140.9,
           "fatGrams": 21.25,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          14.2135,
+          70.4165,
+          10.60888888888889
+        ]
       },
       {
         "id": "platos-20261129-pasta-al-pesto",
@@ -3197,9 +3412,9 @@
         "servings": 2,
         "kcal": 408,
         "macros": [
-          10.885020838440795,
-          56.680558960529545,
-          32.43442020102966
+          10.9,
+          56.7,
+          32.4
         ],
         "ingredients": [
           {
@@ -3228,7 +3443,12 @@
           "carbGrams": 115.6,
           "fatGrams": 29.4,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          11.118,
+          57.834,
+          14.687999999999999
+        ]
       },
       {
         "id": "platos-20261129-arroz-con-verduras",
@@ -3241,9 +3461,9 @@
         "servings": 2,
         "kcal": 390,
         "macros": [
-          9.01774603542436,
-          75.48161393721377,
-          15.50064002736187
+          9,
+          75.5,
+          15.5
         ],
         "ingredients": [
           {
@@ -3292,7 +3512,12 @@
           "carbGrams": 147.15,
           "fatGrams": 13.43,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          8.775,
+          73.6125,
+          6.716666666666666
+        ]
       },
       {
         "id": "platos-20261129-alcachofas-con-jamon",
@@ -3305,9 +3530,9 @@
         "servings": 2,
         "kcal": 187,
         "macros": [
-          30.162920642053365,
-          22.61791083899717,
-          47.21916851894946
+          30.2,
+          22.6,
+          47.2
         ],
         "ingredients": [
           {
@@ -3341,7 +3566,12 @@
           "carbGrams": 21.14,
           "fatGrams": 19.62,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          14.1185,
+          10.5655,
+          9.80711111111111
+        ]
       },
       {
         "id": "platos-20261129-hummus-con-crudites",
@@ -3354,9 +3584,9 @@
         "servings": 2,
         "kcal": 200,
         "macros": [
-          14.52485966319166,
-          42.80272654370489,
-          42.672413793103445
+          14.5,
+          42.8,
+          42.7
         ],
         "ingredients": [
           {
@@ -3390,7 +3620,12 @@
           "carbGrams": 42.7,
           "fatGrams": 18.92,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          7.25,
+          21.4,
+          9.488888888888889
+        ]
       },
       {
         "id": "platos-20261129-couscous-con-verduras",
@@ -3403,9 +3638,9 @@
         "servings": 2,
         "kcal": 346,
         "macros": [
-          12.724039344626226,
-          69.42955090346332,
-          17.846409751910443
+          12.7,
+          69.4,
+          17.9
         ],
         "ingredients": [
           {
@@ -3455,7 +3690,12 @@
           "carbGrams": 120.1,
           "fatGrams": 13.72,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          10.9855,
+          60.031000000000006,
+          6.881555555555556
+        ]
       },
       {
         "id": "platos-20261129-cardo-con-jamon",
@@ -3469,8 +3709,8 @@
         "kcal": 110,
         "macros": [
           40,
-          22.363636363636363,
-          37.63636363636365
+          22.4,
+          37.6
         ],
         "ingredients": [
           {
@@ -3494,7 +3734,12 @@
           "carbGrams": 12.3,
           "fatGrams": 9.2,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          11,
+          6.16,
+          4.595555555555555
+        ]
       },
       {
         "id": "platos-20261129-pasta-carbonara",
@@ -3506,9 +3751,9 @@
         "servings": 2,
         "kcal": 590,
         "macros": [
-          17.94741306191688,
-          38.23579304495335,
-          43.81679389312977
+          17.9,
+          38.2,
+          43.9
         ],
         "ingredients": [
           {
@@ -3553,7 +3798,12 @@
           "carbGrams": 112.7,
           "fatGrams": 57.4,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          26.4025,
+          56.345,
+          28.778888888888886
+        ]
       },
       {
         "id": "platos-20261129-revuelto-de-espinacas",
@@ -3566,9 +3816,9 @@
         "servings": 2,
         "kcal": 217,
         "macros": [
-          28.757464914039684,
-          4.831018086354448,
-          66.41151699960587
+          28.8,
+          4.8,
+          66.4
         ],
         "ingredients": [
           {
@@ -3603,7 +3853,12 @@
           "carbGrams": 5.24,
           "fatGrams": 32.02,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          15.624,
+          2.6039999999999996,
+          16.009777777777778
+        ]
       },
       {
         "id": "platos-20261129-crema-de-calabacin",
@@ -3616,9 +3871,9 @@
         "servings": 2,
         "kcal": 164,
         "macros": [
-          12.641049019086955,
-          52.79074621307904,
-          34.56820476783401
+          12.6,
+          52.8,
+          34.6
         ],
         "ingredients": [
           {
@@ -3657,7 +3912,12 @@
           "carbGrams": 43.35,
           "fatGrams": 12.61,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          5.166,
+          21.647999999999996,
+          6.30488888888889
+        ]
       },
       {
         "id": "platos-20261129-pasta-con-verduras",
@@ -3670,9 +3930,9 @@
         "servings": 2,
         "kcal": 365,
         "macros": [
-          12.733404622851033,
-          70.65887965781032,
-          16.607715719338657
+          12.7,
+          70.7,
+          16.6
         ],
         "ingredients": [
           {
@@ -3711,7 +3971,12 @@
           "carbGrams": 128.85,
           "fatGrams": 13.46,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          11.58875,
+          64.51375,
+          6.732222222222223
+        ]
       },
       {
         "id": "platos-20261129-arroz-con-hummus-y-pollo",
@@ -3725,9 +3990,9 @@
         "servings": 2,
         "kcal": 528,
         "macros": [
-          27.8972803942007,
-          49.161375912062915,
-          22.94134369373638
+          27.9,
+          49.2,
+          22.9
         ],
         "ingredients": [
           {
@@ -3762,7 +4027,12 @@
           "carbGrams": 129.7,
           "fatGrams": 26.9,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          36.827999999999996,
+          64.944,
+          13.434666666666665
+        ]
       },
       {
         "id": "platos-20261129-pure",
@@ -3775,9 +4045,9 @@
         "servings": 2,
         "kcal": 256,
         "macros": [
-          10.858986309057002,
-          64.07368755725423,
-          25.06732613368877
+          10.9,
+          64.1,
+          25
         ],
         "ingredients": [
           {
@@ -3816,7 +4086,12 @@
           "carbGrams": 81.9,
           "fatGrams": 14.24,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          6.976,
+          41.023999999999994,
+          7.111111111111111
+        ]
       },
       {
         "id": "platos-20261129-croquetas-sin-receta",
@@ -3842,7 +4117,12 @@
           "carbGrams": 50,
           "fatGrams": 25,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          13.92,
+          49.92,
+          24.96
+        ]
       },
       {
         "id": "platos-20261129-lasagna-sin-receta",
@@ -3868,7 +4148,12 @@
           "carbGrams": 55,
           "fatGrams": 24,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          29.97,
+          54.945,
+          23.926666666666666
+        ]
       },
       {
         "id": "platos-20261129-patatas-a-la-importancia-sin-receta",
@@ -3894,7 +4179,12 @@
           "carbGrams": 45,
           "fatGrams": 14,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          10.005,
+          44.85,
+          13.953333333333333
+        ]
       },
       {
         "id": "platos-20261129-ramen-sin-receta",
@@ -3921,7 +4211,12 @@
           "carbGrams": 60,
           "fatGrams": 16,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          24,
+          60,
+          16
+        ]
       },
       {
         "id": "platos-20261129-arroz-o-pasta-negro-con-calamares-sin-receta",
@@ -3949,7 +4244,12 @@
           "carbGrams": 75,
           "fatGrams": 16,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          25.023999999999997,
+          74.936,
+          16.017777777777777
+        ]
       },
       {
         "id": "platos-20261129-sopa-de-sobre-sin-receta",
@@ -3975,7 +4275,12 @@
           "carbGrams": 20,
           "fatGrams": 3,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          3.9975,
+          19.9875,
+          3.006666666666667
+        ]
       },
       {
         "id": "platos-20261129-ensalada-de-tomate",
@@ -3988,9 +4293,9 @@
         "servings": 2,
         "kcal": 70,
         "macros": [
-          7.169383678147572,
-          25.092842873516506,
-          67.73777344833591
+          7.2,
+          25.1,
+          67.7
         ],
         "ingredients": [
           {
@@ -4019,7 +4324,12 @@
           "carbGrams": 8.75,
           "fatGrams": 10.5,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          1.26,
+          4.3925,
+          5.265555555555555
+        ]
       },
       {
         "id": "platos-20261129-pastel-de-atun-y-pure-de-patata",
@@ -4032,9 +4342,9 @@
         "servings": 2,
         "kcal": 415,
         "macros": [
-          33.49801180865164,
-          39.064947584046266,
-          27.43704060730208
+          33.5,
+          39.1,
+          27.4
         ],
         "ingredients": [
           {
@@ -4069,7 +4379,12 @@
           "carbGrams": 81.05,
           "fatGrams": 25.3,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          34.75625,
+          40.56625,
+          12.634444444444444
+        ]
       },
       {
         "id": "platos-20261129-tomates-cherry-con-requeson",
@@ -4082,9 +4397,9 @@
         "servings": 2,
         "kcal": 147,
         "macros": [
-          35.30215529237522,
-          17.65087397951541,
-          47.046970728109365
+          35.3,
+          17.7,
+          47
         ],
         "ingredients": [
           {
@@ -4113,7 +4428,12 @@
           "carbGrams": 13,
           "fatGrams": 15.4,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          12.972749999999998,
+          6.5047500000000005,
+          7.676666666666666
+        ]
       },
       {
         "id": "platos-20261129-quinoa-con-pollo",
@@ -4126,9 +4446,9 @@
         "servings": 2,
         "kcal": 408,
         "macros": [
-          36.44613403642161,
-          37.6724507940401,
-          25.881415169538293
+          36.4,
+          37.7,
+          25.9
         ],
         "ingredients": [
           {
@@ -4163,7 +4483,12 @@
           "carbGrams": 76.8,
           "fatGrams": 23.45,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          37.128,
+          38.454,
+          11.741333333333332
+        ]
       },
       {
         "id": "platos-20261129-quinoa-con-verduras",
@@ -4176,9 +4501,9 @@
         "servings": 2,
         "kcal": 316,
         "macros": [
-          13.529653385573004,
-          59.93870264463332,
-          26.531643969793674
+          13.5,
+          59.9,
+          26.6
         ],
         "ingredients": [
           {
@@ -4222,7 +4547,12 @@
           "carbGrams": 94.85,
           "fatGrams": 18.66,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          10.665,
+          47.321,
+          9.339555555555556
+        ]
       },
       {
         "id": "platos-20261129-ensalada-de-arroz",
@@ -4236,9 +4566,9 @@
         "servings": 2,
         "kcal": 360,
         "macros": [
-          20.703244248327923,
-          62.637027169539046,
-          16.65972858213305
+          20.7,
+          62.6,
+          16.7
         ],
         "ingredients": [
           {
@@ -4277,7 +4607,12 @@
           "carbGrams": 112.85,
           "fatGrams": 13.34,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          18.63,
+          56.34,
+          6.68
+        ]
       },
       {
         "id": "platos-20261129-ensalada-de-pasta",
@@ -4291,9 +4626,9 @@
         "servings": 2,
         "kcal": 389,
         "macros": [
-          23.484069886947587,
-          59.635149023638235,
-          16.880781089414185
+          23.5,
+          59.6,
+          16.9
         ],
         "ingredients": [
           {
@@ -4332,7 +4667,12 @@
           "carbGrams": 116.05,
           "fatGrams": 14.6,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          22.85375,
+          57.961000000000006,
+          7.304555555555555
+        ]
       },
       {
         "id": "platos-20261129-ensalada",
@@ -4345,9 +4685,9 @@
         "servings": 2,
         "kcal": 76,
         "macros": [
-          10.985099441849567,
-          25.277933499814353,
-          63.736967058336084
+          11,
+          25.3,
+          63.7
         ],
         "ingredients": [
           {
@@ -4386,7 +4726,12 @@
           "carbGrams": 9.55,
           "fatGrams": 10.7,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          2.09,
+          4.8069999999999995,
+          5.3791111111111105
+        ]
       },
       {
         "id": "platos-20261129-ensalada-de-legumbres",
@@ -4400,9 +4745,9 @@
         "servings": 2,
         "kcal": 328,
         "macros": [
-          18.742962055464204,
-          53.21023227512312,
-          28.046805669412674
+          18.7,
+          53.2,
+          28.1
         ],
         "ingredients": [
           {
@@ -4446,7 +4791,12 @@
           "carbGrams": 87.29,
           "fatGrams": 20.45,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          15.333999999999998,
+          43.624,
+          10.24088888888889
+        ]
       },
       {
         "id": "platos-20261129-huevos-rellenos",
@@ -4459,9 +4809,9 @@
         "servings": 2,
         "kcal": 296,
         "macros": [
-          30.80089062816274,
-          1.5518521017475202,
-          67.64725727008974
+          30.8,
+          1.6,
+          67.6
         ],
         "ingredients": [
           {
@@ -4496,7 +4846,12 @@
           "carbGrams": 2.3,
           "fatGrams": 44.56,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          22.792,
+          1.1840000000000002,
+          22.232888888888887
+        ]
       },
       {
         "id": "platos-20261129-cardo-rebozado",
@@ -4508,9 +4863,9 @@
         "servings": 2,
         "kcal": 200,
         "macros": [
-          13.329992483086945,
-          38.636933099473815,
-          48.03307441743924
+          13.3,
+          38.6,
+          48.1
         ],
         "ingredients": [
           {
@@ -4545,7 +4900,12 @@
           "carbGrams": 38.55,
           "fatGrams": 21.3,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          6.65,
+          19.3,
+          10.68888888888889
+        ]
       },
       {
         "id": "platos-20261129-ensalada-caprese",
@@ -4558,9 +4918,9 @@
         "servings": 2,
         "kcal": 223,
         "macros": [
-          22.22774441432634,
-          8.782152733227406,
-          68.99010285244626
+          22.2,
+          8.8,
+          69
         ],
         "ingredients": [
           {
@@ -4594,7 +4954,12 @@
           "carbGrams": 9.8,
           "fatGrams": 34.21,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          12.376499999999998,
+          4.906000000000001,
+          17.096666666666668
+        ]
       },
       {
         "id": "platos-20261129-esparragos",
@@ -4606,9 +4971,9 @@
         "servings": 2,
         "kcal": 23,
         "macros": [
-          47.31182795698925,
-          43.01075268817204,
-          9.67741935483871
+          47.3,
+          43,
+          9.7
         ],
         "ingredients": [
           {
@@ -4627,7 +4992,12 @@
           "carbGrams": 5,
           "fatGrams": 0.5,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          2.7197499999999994,
+          2.4725,
+          0.24788888888888888
+        ]
       },
       {
         "id": "platos-20261129-boniato-a-la-airfryer",
@@ -4639,9 +5009,9 @@
         "servings": 2,
         "kcal": 131,
         "macros": [
-          7.331042382588775,
-          91.63802978235968,
-          1.0309278350515465
+          7.3,
+          91.6,
+          1.1
         ],
         "ingredients": [
           {
@@ -4660,7 +5030,12 @@
           "carbGrams": 60,
           "fatGrams": 0.3,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          2.3907499999999997,
+          29.998999999999995,
+          0.16011111111111112
+        ]
       },
       {
         "id": "platos-20261129-filetes-empanados-sin-receta",
@@ -4672,9 +5047,9 @@
         "servings": 1,
         "kcal": 436,
         "macros": [
-          27.527527527527525,
-          22.922922922922922,
-          49.549549549549546
+          27.5,
+          22.9,
+          49.6
         ],
         "ingredients": [],
         "steps": [],
@@ -4686,7 +5061,12 @@
           "carbGrams": 25,
           "fatGrams": 24,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          29.975,
+          24.961,
+          24.02844444444445
+        ]
       },
       {
         "id": "platos-20261129-pechugas-de-pollo",
@@ -4698,9 +5078,9 @@
         "servings": 2,
         "kcal": 172,
         "macros": [
-          80.34934497816595,
+          80.3,
           0,
-          19.650655021834062
+          19.7
         ],
         "ingredients": [
           {
@@ -4719,7 +5099,12 @@
           "carbGrams": 0,
           "fatGrams": 7.5,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          34.529,
+          0,
+          3.7648888888888887
+        ]
       },
       {
         "id": "platos-20261129-tofu-adobado",
@@ -4731,9 +5116,9 @@
         "servings": 2,
         "kcal": 217,
         "macros": [
-          38.04898950224951,
-          7.454623778775516,
-          54.49638671897496
+          38,
+          7.5,
+          54.5
         ],
         "ingredients": [
           {
@@ -4773,7 +5158,12 @@
           "carbGrams": 8.09,
           "fatGrams": 26.29,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          20.615,
+          4.06875,
+          13.140555555555556
+        ]
       },
       {
         "id": "platos-20261129-tortilla-con-queso-y-jamon-york",
@@ -4785,9 +5175,9 @@
         "servings": 2,
         "kcal": 289,
         "macros": [
-          34.3609282992726,
-          2.3553862140630413,
-          63.28368548666436
+          34.4,
+          2.4,
+          63.2
         ],
         "ingredients": [
           {
@@ -4821,7 +5211,12 @@
           "carbGrams": 3.4,
           "fatGrams": 40.6,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          24.854,
+          1.734,
+          20.29422222222222
+        ]
       },
       {
         "id": "platos-20261129-chorizo-al-vino",
@@ -4833,9 +5228,9 @@
         "servings": 2,
         "kcal": 432,
         "macros": [
-          20.696142991533396,
-          3.1044214487300095,
-          76.1994355597366
+          20.7,
+          3.1,
+          76.2
         ],
         "ingredients": [
           {
@@ -4859,7 +5254,12 @@
           "carbGrams": 6.6,
           "fatGrams": 72,
           "residualAlcoholGrams": 2
-        }
+        },
+        "macrosGrams": [
+          22.355999999999998,
+          3.3480000000000003,
+          36.576
+        ]
       },
       {
         "id": "platos-20261129-picadillo",
@@ -4885,7 +5285,12 @@
           "carbGrams": 3,
           "fatGrams": 34,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          30.002999999999997,
+          2.9565,
+          34.018
+        ]
       },
       {
         "id": "platos-20261129-san-jacobos",
@@ -4897,9 +5302,9 @@
         "servings": 2,
         "kcal": 356,
         "macros": [
-          25.92436384085477,
-          25.615070996766484,
-          48.46056516237875
+          25.9,
+          25.6,
+          48.5
         ],
         "ingredients": [
           {
@@ -4944,7 +5349,12 @@
           "carbGrams": 45.55,
           "fatGrams": 38.3,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          23.051,
+          22.784000000000002,
+          19.184444444444445
+        ]
       },
       {
         "id": "platos-20261129-huevos-rotos-con-patatas-y-chorizo",
@@ -4958,9 +5368,9 @@
         "servings": 2,
         "kcal": 448,
         "macros": [
-          16.688233456784616,
-          28.334300120476556,
-          54.97746642273883
+          16.7,
+          28.3,
+          55
         ],
         "ingredients": [
           {
@@ -4994,7 +5404,12 @@
           "carbGrams": 63.5,
           "fatGrams": 54.76,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          18.703999999999997,
+          31.695999999999998,
+          27.37777777777778
+        ]
       },
       {
         "id": "platos-20261129-tortilla-de-patata",
@@ -5007,9 +5422,9 @@
         "servings": 2,
         "kcal": 396,
         "macros": [
-          16.93318193969321,
-          35.68748506129301,
-          47.379332999013776
+          16.9,
+          35.7,
+          47.4
         ],
         "ingredients": [
           {
@@ -5049,7 +5464,12 @@
           "carbGrams": 70.6,
           "fatGrams": 41.66,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          16.730999999999998,
+          35.343,
+          20.855999999999998
+        ]
       },
       {
         "id": "platos-20261129-huevos-fritos",
@@ -5061,9 +5481,9 @@
         "servings": 2,
         "kcal": 119,
         "macros": [
-          21.123218776194467,
-          1.173512154233026,
-          77.70326906957251
+          21.1,
+          1.2,
+          77.7
         ],
         "ingredients": [
           {
@@ -5087,7 +5507,12 @@
           "carbGrams": 0.7,
           "fatGrams": 20.6,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          6.27725,
+          0.357,
+          10.273666666666667
+        ]
       },
       {
         "id": "platos-20261129-guarnicion-de-patatas-fritas",
@@ -5099,9 +5524,9 @@
         "servings": 2,
         "kcal": 171,
         "macros": [
-          6.304176516942475,
-          53.585500394011035,
-          40.110323089046496
+          6.3,
+          53.6,
+          40.1
         ],
         "ingredients": [
           {
@@ -5125,7 +5550,12 @@
           "carbGrams": 45.9,
           "fatGrams": 15.27,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          2.69325,
+          22.914,
+          7.619000000000001
+        ]
       },
       {
         "id": "platos-20261129-hamburguesa",
@@ -5137,9 +5567,9 @@
         "servings": 2,
         "kcal": 490,
         "macros": [
-          28.411062353301354,
-          24.65557709970405,
-          46.93336054699459
+          28.4,
+          24.7,
+          46.9
         ],
         "ingredients": [
           {
@@ -5173,7 +5603,12 @@
           "carbGrams": 60.4,
           "fatGrams": 51.1,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          34.79,
+          30.2575,
+          25.534444444444443
+        ]
       },
       {
         "id": "platos-20261129-revuelto-de-setas",
@@ -5186,9 +5621,9 @@
         "servings": 2,
         "kcal": 183,
         "macros": [
-          27.19082719082719,
-          7.698607698607699,
-          65.1105651105651
+          27.2,
+          7.7,
+          65.1
         ],
         "ingredients": [
           {
@@ -5222,7 +5657,12 @@
           "carbGrams": 7.05,
           "fatGrams": 26.5,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          12.443999999999999,
+          3.5227500000000003,
+          13.236999999999998
+        ]
       },
       {
         "id": "platos-20261129-tortilla-de-berenjena-o-calabacin",
@@ -5235,9 +5675,9 @@
         "servings": 2,
         "kcal": 220,
         "macros": [
-          26.199681601091655,
-          8.096429383670685,
-          65.70388901523765
+          26.2,
+          8.1,
+          65.7
         ],
         "ingredients": [
           {
@@ -5271,7 +5711,12 @@
           "carbGrams": 8.9,
           "fatGrams": 32.1,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          14.41,
+          4.455,
+          16.06
+        ]
       },
       {
         "id": "platos-20261129-calabacin-a-la-plancha",
@@ -5283,9 +5728,9 @@
         "servings": 2,
         "kcal": 49,
         "macros": [
-          14.76923076923077,
-          30.76923076923077,
-          54.46153846153846
+          14.8,
+          30.8,
+          54.4
         ],
         "ingredients": [
           {
@@ -5314,7 +5759,12 @@
           "carbGrams": 7.5,
           "fatGrams": 5.9,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          1.8130000000000002,
+          3.773,
+          2.9617777777777774
+        ]
       },
       {
         "id": "platos-20261129-guarnicion-de-verduras",
@@ -5326,9 +5776,9 @@
         "servings": 2,
         "kcal": 67,
         "macros": [
-          26.96629213483146,
-          62.92134831460674,
-          10.112359550561798
+          27,
+          62.9,
+          10.1
         ],
         "ingredients": [
           {
@@ -5347,7 +5797,12 @@
           "carbGrams": 21,
           "fatGrams": 1.5,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          4.5225,
+          10.53575,
+          0.7518888888888888
+        ]
       },
       {
         "id": "platos-20261129-huevos-revueltos-con-atun-champinones-y-calabacin",
@@ -5361,9 +5816,9 @@
         "servings": 2,
         "kcal": 200,
         "macros": [
-          43.175557225144004,
-          6.561482594540446,
-          50.26296018031555
+          43.2,
+          6.6,
+          50.2
         ],
         "ingredients": [
           {
@@ -5402,7 +5857,12 @@
           "carbGrams": 6.55,
           "fatGrams": 22.3,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          21.6,
+          3.3,
+          11.155555555555557
+        ]
       },
       {
         "id": "platos-20261129-pollo-a-la-plancha",
@@ -5414,9 +5874,9 @@
         "servings": 2,
         "kcal": 172,
         "macros": [
-          80.34934497816595,
+          80.3,
           0,
-          19.650655021834062
+          19.7
         ],
         "ingredients": [
           {
@@ -5435,7 +5895,12 @@
           "carbGrams": 0,
           "fatGrams": 7.5,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          34.529,
+          0,
+          3.7648888888888887
+        ]
       },
       {
         "id": "platos-20261129-lomo-de-cerdo-a-la-plancha",
@@ -5447,9 +5912,9 @@
         "servings": 2,
         "kcal": 227,
         "macros": [
-          58.27814569536424,
+          58.3,
           0,
-          41.72185430463576
+          41.7
         ],
         "ingredients": [
           {
@@ -5468,7 +5933,12 @@
           "carbGrams": 0,
           "fatGrams": 21,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          33.085249999999995,
+          0,
+          10.517666666666669
+        ]
       },
       {
         "id": "platos-20261129-ternera-a-la-plancha",
@@ -5480,9 +5950,9 @@
         "servings": 2,
         "kcal": 267,
         "macros": [
-          49.438202247191015,
+          49.4,
           0,
-          50.561797752808985
+          50.6
         ],
         "ingredients": [
           {
@@ -5501,7 +5971,12 @@
           "carbGrams": 0,
           "fatGrams": 30,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          32.9745,
+          0,
+          15.011333333333335
+        ]
       },
       {
         "id": "platos-20261129-gnocchi-con-salsa-o-queso",
@@ -5513,9 +5988,9 @@
         "servings": 2,
         "kcal": 260,
         "macros": [
-          10.982658959537572,
-          78.61271676300578,
-          10.404624277456648
+          11,
+          78.6,
+          10.4
         ],
         "ingredients": [
           {
@@ -5539,7 +6014,12 @@
           "carbGrams": 102,
           "fatGrams": 6,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          7.15,
+          51.09,
+          3.0044444444444447
+        ]
       },
       {
         "id": "platos-20261129-sandwich",
@@ -5551,9 +6031,9 @@
         "servings": 2,
         "kcal": 279,
         "macros": [
-          26.93409742120344,
-          44.69914040114613,
-          28.366762177650433
+          26.9,
+          44.7,
+          28.4
         ],
         "ingredients": [
           {
@@ -5582,7 +6062,12 @@
           "carbGrams": 62.4,
           "fatGrams": 17.6,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          18.762749999999997,
+          31.178250000000002,
+          8.804
+        ]
       },
       {
         "id": "platos-20261129-pizza-sin-receta",
@@ -5594,9 +6079,9 @@
         "servings": 1,
         "kcal": 683,
         "macros": [
-          17.082917082917085,
-          48.35164835164836,
-          34.565434565434565
+          17.1,
+          48.4,
+          34.5
         ],
         "ingredients": [],
         "steps": [],
@@ -5608,7 +6093,12 @@
           "carbGrams": 85,
           "fatGrams": 27,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          29.19825,
+          82.64299999999999,
+          26.181666666666665
+        ]
       },
       {
         "id": "platos-20261129-poke-sin-receta",
@@ -5636,7 +6126,12 @@
           "carbGrams": 75,
           "fatGrams": 23,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          34.938,
+          75.05199999999999,
+          23.004444444444445
+        ]
       },
       {
         "id": "platos-20261129-albondigas-sin-receta",
@@ -5662,7 +6157,12 @@
           "carbGrams": 28,
           "fatGrams": 29,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          24.950750000000003,
+          28.02525,
+          29.01066666666667
+        ]
       },
       {
         "id": "platos-20261129-patatas-con-callos-sin-receta",
@@ -5689,7 +6189,12 @@
           "carbGrams": 40,
           "fatGrams": 27,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          25.02425,
+          39.9885,
+          26.99433333333333
+        ]
       },
       {
         "id": "platos-20261129-empanada-sin-receta",
@@ -5715,7 +6220,12 @@
           "carbGrams": 65,
           "fatGrams": 32,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          19.939,
+          64.998,
+          32.028
+        ]
       },
       {
         "id": "platos-20261129-lubina-a-la-plancha",
@@ -5727,9 +6237,9 @@
         "servings": 2,
         "kcal": 191,
         "macros": [
-          59.84251968503937,
+          59.8,
           0,
-          40.15748031496063
+          40.2
         ],
         "ingredients": [
           {
@@ -5758,7 +6268,12 @@
           "carbGrams": 0,
           "fatGrams": 17,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          28.554499999999997,
+          0,
+          8.531333333333334
+        ]
       },
       {
         "id": "platos-20261129-pulpo-a-la-plancha",
@@ -5770,9 +6285,9 @@
         "servings": 2,
         "kcal": 227,
         "macros": [
-          66.00660066006601,
-          5.2805280528052805,
-          28.712871287128714
+          66,
+          5.3,
+          28.7
         ],
         "ingredients": [
           {
@@ -5801,7 +6316,12 @@
           "carbGrams": 6,
           "fatGrams": 14.5,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          37.455,
+          3.0077499999999997,
+          7.238777777777777
+        ]
       },
       {
         "id": "platos-20261129-mejillones-al-vapor",
@@ -5813,9 +6333,9 @@
         "servings": 2,
         "kcal": 106,
         "macros": [
-          56.80473372781065,
-          16.568047337278106,
-          26.62721893491124
+          56.8,
+          16.6,
+          26.6
         ],
         "ingredients": [
           {
@@ -5839,7 +6359,12 @@
           "carbGrams": 8.75,
           "fatGrams": 6.25,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          15.051999999999998,
+          4.399,
+          3.1328888888888895
+        ]
       },
       {
         "id": "platos-20261129-sepia-a-la-plancha",
@@ -5851,9 +6376,9 @@
         "servings": 2,
         "kcal": 161,
         "macros": [
-          59.81308411214953,
-          3.7383177570093458,
-          36.44859813084112
+          59.8,
+          3.7,
+          36.5
         ],
         "ingredients": [
           {
@@ -5882,7 +6407,12 @@
           "carbGrams": 3,
           "fatGrams": 13,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          24.069499999999998,
+          1.4892500000000002,
+          6.529444444444445
+        ]
       },
       {
         "id": "platos-20261129-bacalao-al-horno-con-mayonesa",
@@ -5894,9 +6424,9 @@
         "servings": 2,
         "kcal": 322,
         "macros": [
-          33.876221498371336,
-          0.3722661703117729,
-          65.75151233131689
+          33.9,
+          0.4,
+          65.7
         ],
         "ingredients": [
           {
@@ -5921,7 +6451,12 @@
           "carbGrams": 0.6,
           "fatGrams": 47.1,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          27.289499999999997,
+          0.322,
+          23.506000000000004
+        ]
       },
       {
         "id": "platos-20261129-salmon-a-la-plancha",
@@ -5933,9 +6468,9 @@
         "servings": 2,
         "kcal": 318,
         "macros": [
-          37.735849056603776,
+          37.7,
           0,
-          62.264150943396224
+          62.3
         ],
         "ingredients": [
           {
@@ -5964,7 +6499,12 @@
           "carbGrams": 0,
           "fatGrams": 44,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          29.971500000000002,
+          0,
+          22.012666666666664
+        ]
       },
       {
         "id": "platos-20261129-pescado-al-horno",
@@ -5976,9 +6516,9 @@
         "servings": 2,
         "kcal": 167,
         "macros": [
-          60.98654708520179,
+          61,
           0,
-          39.01345291479821
+          39
         ],
         "ingredients": [
           {
@@ -6007,7 +6547,12 @@
           "carbGrams": 0,
           "fatGrams": 14.5,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          25.4675,
+          0,
+          7.236666666666666
+        ]
       },
       {
         "id": "platos-20261129-fruta",
@@ -6019,9 +6564,9 @@
         "servings": 2,
         "kcal": 78,
         "macros": [
-          3.861003861003861,
-          92.66409266409266,
-          3.4749034749034746
+          3.9,
+          92.7,
+          3.4
         ],
         "ingredients": [
           {
@@ -6040,7 +6585,12 @@
           "carbGrams": 36,
           "fatGrams": 0.6,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          0.7605,
+          18.0765,
+          0.29466666666666663
+        ]
       },
       {
         "id": "platos-20261129-yogurt",
@@ -6052,9 +6602,9 @@
         "servings": 2,
         "kcal": 84,
         "macros": [
-          23.703703703703702,
-          29.62962962962963,
-          46.666666666666664
+          23.7,
+          29.6,
+          46.7
         ],
         "ingredients": [
           {
@@ -6073,7 +6623,12 @@
           "carbGrams": 12.5,
           "fatGrams": 8.75,
           "residualAlcoholGrams": 0
-        }
+        },
+        "macrosGrams": [
+          4.977,
+          6.216,
+          4.358666666666667
+        ]
       }
     ],
     "categories": [
@@ -6121,9 +6676,9 @@
                     "servings": 2,
                     "kcal": 187,
                     "macros": [
-                      30.162920642053365,
-                      22.61791083899717,
-                      47.21916851894946
+                      30.2,
+                      22.6,
+                      47.2
                     ],
                     "ingredients": [
                       {
@@ -6157,7 +6712,12 @@
                       "carbGrams": 21.14,
                       "fatGrams": 19.62,
                       "residualAlcoholGrams": 0
-                    }
+                    },
+                    "macrosGrams": [
+                      14.1185,
+                      10.5655,
+                      9.80711111111111
+                    ]
                   }
                 }
               ]
