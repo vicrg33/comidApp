@@ -6795,6 +6795,157 @@
             }
           ]
         }
+      },
+      "2026-11-30": {
+        "days": [
+          {
+            "lunch": {
+              "notes": "",
+              "outside": false,
+              "dishes": [
+                {
+                  "id": "3c2f6051-56a7-4dec-8da1-aaa198f3bc16",
+                  "recipeId": "platos-20261129-arroz-con-hummus-y-pollo",
+                  "servings": 2,
+                  "recipe": {
+                    "id": "platos-20261129-arroz-con-hummus-y-pollo",
+                    "name": "Arroz con hummus y pollo",
+                    "categories": [
+                      "Arroces",
+                      "Carnes",
+                      "Legumbres"
+                    ],
+                    "minutes": 30,
+                    "servings": 2,
+                    "kcal": 528,
+                    "macros": [
+                      27.9,
+                      49.2,
+                      22.9
+                    ],
+                    "ingredients": [
+                      {
+                        "name": "arroz seco",
+                        "quantity": 150,
+                        "unit": "g"
+                      },
+                      {
+                        "name": "pechuga de pollo",
+                        "quantity": 250,
+                        "unit": "g"
+                      },
+                      {
+                        "name": "hummus",
+                        "quantity": 80,
+                        "unit": "g"
+                      },
+                      {
+                        "name": "aceite de oliva virgen extra",
+                        "quantity": 10,
+                        "unit": "g"
+                      }
+                    ],
+                    "steps": [
+                      "Cuece el arroz. Corta y saltea el pollo con el aceite.",
+                      "Mezcla el pollo con el arroz y el hummus."
+                    ],
+                    "nutritionEstimate": {
+                      "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+                      "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. arroz seco 150 g comestibles; pechuga de pollo 250 g comestibles; hummus 80 g comestibles; aceite de oliva virgen extra 10 g comestibles",
+                      "proteinGrams": 73.6,
+                      "carbGrams": 129.7,
+                      "fatGrams": 26.9,
+                      "residualAlcoholGrams": 0
+                    },
+                    "macrosGrams": [
+                      36.827999999999996,
+                      64.944,
+                      13.434666666666665
+                    ]
+                  }
+                }
+              ]
+            },
+            "dinner": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            }
+          },
+          {
+            "lunch": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            },
+            "dinner": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            }
+          },
+          {
+            "lunch": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            },
+            "dinner": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            }
+          },
+          {
+            "lunch": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            },
+            "dinner": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            }
+          },
+          {
+            "lunch": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            },
+            "dinner": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            }
+          },
+          {
+            "lunch": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            },
+            "dinner": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            }
+          },
+          {
+            "lunch": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            },
+            "dinner": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            }
+          }
+        ],
+        "shopping": null
       }
     }
   }
