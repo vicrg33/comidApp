@@ -6945,7 +6945,52 @@
             }
           }
         ],
-        "shopping": null
+        "shopping": {
+          "schemaVersion": 1,
+          "signature": "[{\"id\":\"[\\\"aceite de oliva virgen extra\\\",\\\"g\\\"]\",\"name\":\"aceite de oliva virgen extra\",\"quantity\":10,\"unit\":\"g\"},{\"id\":\"[\\\"arroz seco\\\",\\\"g\\\"]\",\"name\":\"arroz seco\",\"quantity\":150,\"unit\":\"g\"},{\"id\":\"[\\\"hummus\\\",\\\"g\\\"]\",\"name\":\"hummus\",\"quantity\":80,\"unit\":\"g\"},{\"id\":\"[\\\"pechuga de pollo\\\",\\\"g\\\"]\",\"name\":\"pechuga de pollo\",\"quantity\":250,\"unit\":\"g\"}]",
+          "items": [
+            {
+              "id": "[\"aceite de oliva virgen extra\",\"g\"]",
+              "name": "aceite de oliva virgen extra",
+              "quantity": 10,
+              "unit": "g",
+              "requiredQuantity": 10,
+              "override": false,
+              "bought": false,
+              "manual": false
+            },
+            {
+              "id": "[\"arroz seco\",\"g\"]",
+              "name": "arroz seco",
+              "quantity": 150,
+              "unit": "g",
+              "requiredQuantity": 150,
+              "override": false,
+              "bought": false,
+              "manual": false
+            },
+            {
+              "id": "[\"hummus\",\"g\"]",
+              "name": "hummus",
+              "quantity": 80,
+              "unit": "g",
+              "requiredQuantity": 80,
+              "override": false,
+              "bought": false,
+              "manual": false
+            },
+            {
+              "id": "[\"pechuga de pollo\",\"g\"]",
+              "name": "pechuga de pollo",
+              "quantity": 250,
+              "unit": "g",
+              "requiredQuantity": 250,
+              "override": false,
+              "bought": false,
+              "manual": false
+            }
+          ]
+        }
       }
     }
   }
