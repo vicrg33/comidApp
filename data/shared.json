@@ -7463,7 +7463,77 @@
             "lunch": {
               "notes": "",
               "outside": false,
-              "dishes": []
+              "dishes": [
+                {
+                  "id": "0f0aadd0-ad92-43ac-906e-bd910e25e5b2",
+                  "recipeId": "platos-20261129-quinoa-con-verduras",
+                  "servings": 2,
+                  "recipe": {
+                    "id": "platos-20261129-quinoa-con-verduras",
+                    "name": "Quinoa con verduras",
+                    "categories": [
+                      "Arroces",
+                      "Verduras"
+                    ],
+                    "minutes": 30,
+                    "servings": 2,
+                    "kcal": 316,
+                    "macros": [
+                      13.5,
+                      59.9,
+                      26.6
+                    ],
+                    "ingredients": [
+                      {
+                        "name": "quinoa",
+                        "quantity": 120,
+                        "unit": "g"
+                      },
+                      {
+                        "name": "calabacín",
+                        "quantity": 0.75,
+                        "unit": "unidades"
+                      },
+                      {
+                        "name": "zanahoria",
+                        "quantity": 1.25,
+                        "unit": "unidades"
+                      },
+                      {
+                        "name": "cebolla",
+                        "quantity": 0.4,
+                        "unit": "unidades"
+                      },
+                      {
+                        "name": "caldo de verduras",
+                        "quantity": 250,
+                        "unit": "ml"
+                      },
+                      {
+                        "name": "aceite de oliva virgen extra",
+                        "quantity": 10,
+                        "unit": "g"
+                      }
+                    ],
+                    "steps": [
+                      "Saltea las verduras troceadas con el aceite. Añade quinoa enjuagada y caldo; cocina unos 15 minutos."
+                    ],
+                    "nutritionEstimate": {
+                      "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+                      "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. quinoa 120 g comestibles; calabacín 150 g comestibles; zanahoria 100 g comestibles; cebolla 60 g comestibles; caldo de verduras 250 g comestibles; aceite de oliva virgen extra 10 g comestibles",
+                      "proteinGrams": 21.41,
+                      "carbGrams": 94.85,
+                      "fatGrams": 18.66,
+                      "residualAlcoholGrams": 0
+                    },
+                    "macrosGrams": [
+                      10.665,
+                      47.321,
+                      9.339555555555556
+                    ]
+                  }
+                }
+              ]
             },
             "dinner": {
               "notes": "",
