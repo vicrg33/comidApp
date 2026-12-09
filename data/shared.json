@@ -7906,7 +7906,7 @@
               "unit": "unidades",
               "requiredQuantity": 3.5,
               "override": false,
-              "bought": false,
+              "bought": true,
               "manual": false
             },
             {
