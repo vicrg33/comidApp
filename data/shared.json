@@ -2978,18 +2978,19 @@
       },
       {
         "id": "platos-20261129-verduras-con-pollo-al-curry",
-        "name": "Verduras con pollo al curry",
-        "categories": [
-          "Carnes",
-          "Verduras"
-        ],
+        "name": "Arroz al curry con verduras y pollo",
+        "isPreparedMeal": false,
         "minutes": 35,
         "servings": 2,
         "kcal": 530,
-        "macros": [
-          27.3,
-          40.7,
-          32
+        "macrosGrams": [
+          36.1725,
+          53.9275,
+          18.844444444444445
+        ],
+        "categories": [
+          "Carnes",
+          "Verduras"
         ],
         "ingredients": [
           {
@@ -3058,6 +3059,11 @@
           "Dora el pollo en el aceite; añade las verduras cortadas y saltéalas.",
           "Agrega curry, jengibre, cúrcuma y leche de coco. Cocina suavemente 8–10 minutos y sirve con arroz."
         ],
+        "macros": [
+          27.3,
+          40.7,
+          32
+        ],
         "nutritionEstimate": {
           "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
           "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. pechuga de pollo 250 g comestibles; pimiento rojo 150 g comestibles; calabacín 200 g comestibles; zanahoria 80 g comestibles; leche de coco ligera 200 g comestibles; arroz basmati seco 100 g comestibles; aceite de oliva virgen extra 15 g comestibles; curry en polvo 6 g comestibles; jengibre 10 g comestibles; cúrcuma 3 g comestibles",
@@ -3065,12 +3071,7 @@
           "carbGrams": 107.85,
           "fatGrams": 37.69,
           "residualAlcoholGrams": 0
-        },
-        "macrosGrams": [
-          36.1725,
-          53.9275,
-          18.844444444444445
-        ]
+        }
       },
       {
         "id": "platos-20261129-berenjena-a-la-plancha",
