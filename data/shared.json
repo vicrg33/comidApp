@@ -7087,6 +7087,70 @@
                       7.236666666666666
                     ]
                   }
+                },
+                {
+                  "id": "a84e9943-fad2-4c76-99d3-a8506458e220",
+                  "recipeId": "platos-20261129-ensalada",
+                  "servings": 2,
+                  "recipe": {
+                    "id": "platos-20261129-ensalada",
+                    "name": "Ensalada",
+                    "categories": [
+                      "Ensaladas",
+                      "Verduras"
+                    ],
+                    "minutes": 10,
+                    "servings": 2,
+                    "kcal": 76,
+                    "macros": [
+                      11,
+                      25.3,
+                      63.7
+                    ],
+                    "ingredients": [
+                      {
+                        "name": "lechuga",
+                        "quantity": 0.5,
+                        "unit": "unidades"
+                      },
+                      {
+                        "name": "tomate",
+                        "quantity": 1,
+                        "unit": "unidades"
+                      },
+                      {
+                        "name": "pepino",
+                        "quantity": 0.333,
+                        "unit": "unidades"
+                      },
+                      {
+                        "name": "aceite de oliva virgen extra",
+                        "quantity": 10,
+                        "unit": "g"
+                      },
+                      {
+                        "name": "vinagre",
+                        "quantity": 10,
+                        "unit": "ml"
+                      }
+                    ],
+                    "steps": [
+                      "Lava y corta las verduras. Aliña con aceite y vinagre."
+                    ],
+                    "nutritionEstimate": {
+                      "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+                      "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. lechuga 150 g comestibles; tomate 150 g comestibles; pepino 100 g comestibles; aceite de oliva virgen extra 10 g comestibles; vinagre 10 g comestibles",
+                      "proteinGrams": 4.15,
+                      "carbGrams": 9.55,
+                      "fatGrams": 10.7,
+                      "residualAlcoholGrams": 0
+                    },
+                    "macrosGrams": [
+                      2.09,
+                      4.8069999999999995,
+                      5.3791111111111105
+                    ]
+                  }
                 }
               ]
             },
