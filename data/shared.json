@@ -6991,6 +6991,149 @@
             }
           ]
         }
+      },
+      "2026-12-07": {
+        "days": [
+          {
+            "lunch": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            },
+            "dinner": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            }
+          },
+          {
+            "lunch": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            },
+            "dinner": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            }
+          },
+          {
+            "lunch": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            },
+            "dinner": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            }
+          },
+          {
+            "lunch": {
+              "notes": "",
+              "outside": false,
+              "dishes": [
+                {
+                  "id": "ce9f16fe-79e6-4052-a230-cc6d3702da73",
+                  "recipeId": "platos-20261129-pescado-al-horno",
+                  "servings": 2,
+                  "recipe": {
+                    "id": "platos-20261129-pescado-al-horno",
+                    "name": "Pescado al horno",
+                    "categories": [
+                      "Pescados"
+                    ],
+                    "minutes": 25,
+                    "servings": 2,
+                    "kcal": 167,
+                    "macros": [
+                      61,
+                      0,
+                      39
+                    ],
+                    "ingredients": [
+                      {
+                        "name": "filetes de merluza",
+                        "quantity": 300,
+                        "unit": "g"
+                      },
+                      {
+                        "name": "aceite de oliva virgen extra",
+                        "quantity": 10,
+                        "unit": "g"
+                      },
+                      {
+                        "name": "sal",
+                        "quantity": null,
+                        "unit": "al gusto"
+                      }
+                    ],
+                    "steps": [
+                      "Hornea la merluza con aceite y sal a 200 °C durante 12–15 minutos."
+                    ],
+                    "nutritionEstimate": {
+                      "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+                      "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. filetes de merluza 300 g comestibles; aceite de oliva virgen extra 10 g comestibles",
+                      "proteinGrams": 51,
+                      "carbGrams": 0,
+                      "fatGrams": 14.5,
+                      "residualAlcoholGrams": 0
+                    },
+                    "macrosGrams": [
+                      25.4675,
+                      0,
+                      7.236666666666666
+                    ]
+                  }
+                }
+              ]
+            },
+            "dinner": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            }
+          },
+          {
+            "lunch": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            },
+            "dinner": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            }
+          },
+          {
+            "lunch": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            },
+            "dinner": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            }
+          },
+          {
+            "lunch": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            },
+            "dinner": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            }
+          }
+        ],
+        "shopping": null
       }
     }
   }
