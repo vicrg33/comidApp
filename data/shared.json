@@ -7911,6 +7911,26 @@
               "override": false,
               "bought": false,
               "manual": false
+            },
+            {
+              "id": "07728fa1-e2fb-4a1f-8d21-2aa664839fa7",
+              "name": "jamón",
+              "quantity": 1,
+              "unit": "g",
+              "requiredQuantity": null,
+              "manual": true,
+              "override": false,
+              "bought": false
+            },
+            {
+              "id": "91f38235-aa0d-4b9e-9985-0bc57db18d28",
+              "name": "nueces",
+              "quantity": 1,
+              "unit": "g",
+              "requiredQuantity": null,
+              "manual": true,
+              "override": false,
+              "bought": false
             }
           ]
         }
