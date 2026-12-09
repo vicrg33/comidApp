@@ -7869,7 +7869,7 @@
               "unit": "g",
               "requiredQuantity": 120,
               "override": false,
-              "bought": false,
+              "bought": true,
               "manual": false
             },
             {
@@ -7879,7 +7879,7 @@
               "unit": "al gusto",
               "requiredQuantity": null,
               "override": false,
-              "bought": false,
+              "bought": true,
               "manual": false
             },
             {
@@ -7899,7 +7899,7 @@
               "unit": "ml",
               "requiredQuantity": 10,
               "override": false,
-              "bought": false,
+              "bought": true,
               "manual": false
             },
             {
