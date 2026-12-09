@@ -7845,7 +7845,7 @@
               "unit": "unidades",
               "requiredQuantity": 1,
               "override": false,
-              "bought": false,
+              "bought": true,
               "manual": false
             },
             {
@@ -7885,7 +7885,7 @@
               "unit": "unidades",
               "requiredQuantity": 1,
               "override": false,
-              "bought": false,
+              "bought": true,
               "manual": false
             },
             {
