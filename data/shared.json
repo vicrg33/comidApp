@@ -7927,7 +7927,7 @@
               "requiredQuantity": null,
               "manual": true,
               "override": false,
-              "bought": false
+              "bought": true
             }
           ]
         }
