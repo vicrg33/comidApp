@@ -7796,7 +7796,7 @@
               "unit": "g",
               "requiredQuantity": 160,
               "override": false,
-              "bought": false,
+              "bought": true,
               "manual": false
             },
             {
@@ -7856,7 +7856,7 @@
               "unit": "al gusto",
               "requiredQuantity": null,
               "override": false,
-              "bought": false,
+              "bought": true,
               "manual": false
             },
             {
@@ -7917,7 +7917,7 @@
               "requiredQuantity": null,
               "manual": true,
               "override": false,
-              "bought": false
+              "bought": true
             },
             {
               "id": "91f38235-aa0d-4b9e-9985-0bc57db18d28",
