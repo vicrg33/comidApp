@@ -98,6 +98,16 @@ small, .small { font-size: .8rem; }
 .nutrition-stats span { display: block; font-size: .75rem; color: var(--muted); }
 .nutrition-stats strong { display: block; margin-top: 3px; font-size: 1.2rem; font-weight: 650; }
 .nutrition-stats small { font-weight: 400; }
+.macro-reference { margin-top: 20px; }
+.macro-reference ul { display: grid; gap: 16px; list-style: none; padding: 0; margin: 16px 0; }
+.macro-reference-row { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px 12px; }
+.macro-reference-track { position: relative; height: 8px; border-radius: 999px; background: var(--line); margin: 10px 0; }
+.macro-reference-track.protein { color: var(--protein); }
+.macro-reference-track.carbs { color: var(--carbs); }
+.macro-reference-track.fat { color: var(--fat); }
+.macro-reference-band, .macro-reference-marker { position: absolute; background: currentColor; border-radius: 999px; }
+.macro-reference-band { inset-block: 0; opacity: .48; }
+.macro-reference-marker { top: 50%; width: 7px; height: 18px; transform: translate(-50%, -50%); }
 .footnote { margin-top: 14px; font-size: .7rem; }
 progress { width: 100%; height: 7px; display: block; border: 0; border-radius: 6px; overflow: hidden; background: var(--line); accent-color: var(--protein); margin: 16px 0; }
 progress::-webkit-progress-bar { background: var(--line); }
@@ -188,8 +198,9 @@ dialog::backdrop { background: #24341c66; }
 .ingredient-list li { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: .9rem; }
 .ingredient-list span { min-width: 0; overflow-wrap: anywhere; }
 .ingredient-list strong { max-width: 50%; overflow-wrap: anywhere; text-align: right; font-weight: 600; }
-.daily-nutrition li { flex-wrap: wrap; }
-.daily-nutrition strong { white-space: normal; }
+.daily-nutrition-day { padding: 14px 0; border-top: 1px solid var(--line); }
+.daily-nutrition-day .macro-reference { margin-top: 12px; }
+.daily-nutrition-day .macro-reference ul { margin: 0; }
 .steps { padding-left: 24px; }
 .steps li { padding: 4px 0 4px 4px; font-size: .9rem; }
 .selector-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: start; gap: 6px; flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 4px 2px 10px; }

@@ -2,7 +2,7 @@ export const units = ['g', 'kg', 'ml', 'L', 'unidades', 'cucharada', 'cucharadit
 export const clean = value => String(value ?? '').trim().replace(/\s+/g, ' ');
 export const key = value => clean(value).toLocaleLowerCase('es');
 export const initialCategories = ['Carnes', 'Pescados', 'Legumbres', 'Verduras', 'Arroces', 'Pastas', 'Huevos', 'Sopas y cremas', 'Ensaladas', 'Postres', 'Otros'];
-const macroFactors = [4, 4, 9];
+export const macroFactors = [4, 4, 9];
 
 // Convierte recetas antiguas sin modificar su significado: porcentaje energético -> g/ración.
 export function macroGrams(recipe) {

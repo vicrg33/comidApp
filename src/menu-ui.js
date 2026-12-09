@@ -4,12 +4,27 @@ import { scaleRecipe } from './recipes.js';
 const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const fmt=value=>new Intl.NumberFormat('es-ES',{maximumFractionDigits:1}).format(value);
 const errorBox='<p data-menu-error class="form-error" role="alert" tabindex="-1"></p>';
-export function createPlanner({content,dialog,openDialog,macroBar,heading,state,book}) {
+export function createPlanner({content,dialog,openDialog,macroBar,macroAmounts,macroReference,macroReferenceGuide,heading,state,book}) {
   let store,startupError,target=null;
   try {store=openMenuStore(localStorage);} catch(error) {startupError=error.message;}
   const data=()=>store.read();
   const newWeek=()=>emptyWeek();
   const current=()=>data().weeks[weekKey(state.offset)] || newWeek();
+  function showDailyNutrition() {
+    const { days, count } = nutrition(current());
+    const names = ['Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado', 'Domingo'];
+    const cards = days.map((day, index) => {
+      const energy = day.planned ? `${fmt(day.kcal)} kcal` : 'Sin platos';
+      const incomplete = day.planned && day.incomplete ? ' · Incompleto' : '';
+      return `<section class="daily-nutrition-day">
+        <div class="macro-reference-row"><h3>${names[index]}${incomplete}</h3><span>${energy}</span></div>
+        ${day.planned ? macroReference(day.macros, day.kcal, { showGuide: false }) : ''}
+      </section>`;
+    }).join('');
+    openDialog('Nutrición por día', `<p class="muted small">Por persona · Una ración de cada plato · Solo comidas y cenas</p>
+      ${count ? macroReferenceGuide() : ''}
+      <div class="daily-nutrition">${cards}</div>`);
+  }
   function fail(error) {
     const box=(dialog.open ? dialog : content).querySelector('[data-menu-error]');
     if(box) {box.textContent=error.message;box.focus();}
@@ -22,6 +37,7 @@ export function createPlanner({content,dialog,openDialog,macroBar,heading,state,
   function render() {
     if(startupError) {content.innerHTML=`<h1>Menú semanal</h1><p class="form-error" role="alert">${esc(startupError)}</p>`;return;}
     const week=current(), summary=nutrition(week), start=monday(new Date(),state.offset);
+    const amounts = summary.count ? macroAmounts(summary.macros) : null;
     const cards=week.days.map((day,index)=>{
       const date=new Date(start);date.setDate(date.getDate()+index);
       const name=date.toLocaleDateString('es-ES',{weekday:'short'}).replace('.','');
@@ -30,7 +46,7 @@ export function createPlanner({content,dialog,openDialog,macroBar,heading,state,
         return `<section class="meal ${type}"><h3>${type==='lunch'?'Comida':'Cena'}</h3>${meal.outside?'<p class="out-of-home">Fuera de casa</p>':meal.dishes.map(dish=>`<div class="planned-dish"><button class="dish" data-planned="${esc(dish.id)}" data-day="${index}" data-meal="${type}"><span>${esc(dish.recipe.name)}</span>${macroBar(dish.recipe,true)}<small>${fmt(dish.servings)} rac.</small></button><button class="icon-button delete-dish weekly-delete" type="button" data-menu-remove data-remove-id="${esc(dish.id)}" data-day="${index}" data-meal="${type}" aria-label="Quitar ${esc(dish.recipe.name)} del menú, ${name}, ${type==='lunch'?'comida':'cena'}" title="Quitar plato"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M10 11v6m4-6v6M5.5 7l1 14h11l1-14M9 7V4h6v3"/></svg></button></div>`).join('')}${!meal.outside?`<button class="add-dish" data-menu-add data-day="${index}" data-meal="${type}" aria-label="Añadir platos: ${name}, ${type==='lunch'?'comida':'cena'}">+ Añadir</button>`:''}${meal.notes?`<p class="meal-note"><strong>Nota:</strong> ${esc(meal.notes)}</p>`:''}<button class="text-button meal-options" data-meal-edit data-day="${index}" data-meal="${type}" aria-label="Opciones: ${name}, ${type==='lunch'?'comida':'cena'}">Opciones</button></section>`;
       }).join('')}</article>`;
     }).join('');
-    content.innerHTML=`${heading('Menú semanal','Comidas y cenas, a vuestra manera.')}${errorBox}<section class="panel planner"><div class="section-heading"><h2>De lunes a domingo</h2><button class="text-button" data-menu-clear>Vaciar semana</button></div><div class="week-grid">${cards}</div><div class="macro-legend"><span><i class="protein"></i>P · Proteínas</span><span><i class="carbs"></i>HC · Hidratos</span><span><i class="fat"></i>G · Grasas</span></div></section><div class="summary-grid"><section class="panel"><div class="section-heading"><h2>Resumen nutricional</h2><button class="text-button" data-menu-daily>Por día ↗</button></div><p class="muted small">Promedio diario por persona · 1 ración de cada plato · ${summary.count} ${summary.count===1?'día':'días'} con platos</p>${summary.count?`<div class="nutrition-stats"><div><span>Energía</span><strong>${fmt(summary.kcal)} <small>kcal</small></strong></div>${['Proteínas','Hidratos','Grasas'].map((label,index)=>`<div><span>${label}</span><strong>${fmt(summary.macros[index])} <small>g</small></strong></div>`).join('')}</div>${macroBar({macrosGrams:summary.macros,kcal:summary.kcal})}`:'<p class="empty-state">Añade platos para ver el resumen.</p>'}<p class="muted small footnote">El resumen promedia los días con platos. Para cada día cuenta una ración de cada plato; la compra se calcula con las raciones que prepares.${summary.days.some(day=>day.planned&&day.incomplete)?' Hay días con planificación incompleta.':''}</p></section><section class="panel"><div class="section-heading"><h2>Lista de la compra</h2><a href="#compra" class="text-link">Ver compra ↗</a></div><p class="muted small">${week.shopping ? `${week.shopping.items.filter(i=>i.bought).length} de ${week.shopping.items.length} productos comprados` : 'Aún no hay lista para esta semana.'}</p>${week.shopping ? `<progress max="${week.shopping.items.length||1}" value="${week.shopping.items.filter(i=>i.bought).length}" aria-label="Progreso de compra"></progress>` : ''}</section></div>`;
+    content.innerHTML=`${heading('Menú semanal','Comidas y cenas, a vuestra manera.')}${errorBox}<section class="panel planner"><div class="section-heading"><h2>De lunes a domingo</h2><button class="text-button" data-menu-clear>Vaciar semana</button></div><div class="week-grid">${cards}</div><div class="macro-legend"><span><i class="protein"></i>P · Proteínas</span><span><i class="carbs"></i>HC · Hidratos</span><span><i class="fat"></i>G · Grasas</span></div></section><div class="summary-grid"><section class="panel"><div class="section-heading"><h2>Resumen nutricional</h2><button class="text-button" data-menu-daily>Por día ↗</button></div><p class="muted small">Promedio diario por persona · 1 ración de cada plato · ${summary.count} ${summary.count===1?'día':'días'} con platos</p>${summary.count?`<div class="nutrition-stats"><div><span>Energía</span><strong>${fmt(summary.kcal)} <small>kcal</small></strong></div>${['Proteínas','Hidratos','Grasas'].map((label,index)=>`<div><span>${label}</span><strong>${fmt(amounts.values[index])} <small>${amounts.unit}</small></strong></div>`).join('')}</div>${macroReference(summary.macros,summary.kcal)}`:'<p class="empty-state">Añade platos para ver el resumen.</p>'}<p class="muted small footnote">El resumen promedia los días con platos. Para cada día cuenta una ración de cada plato; la compra se calcula con las raciones que prepares.${summary.days.some(day=>day.planned&&day.incomplete)?' Hay días con planificación incompleta.':''}</p></section><section class="panel"><div class="section-heading"><h2>Lista de la compra</h2><a href="#compra" class="text-link">Ver compra ↗</a></div><p class="muted small">${week.shopping ? `${week.shopping.items.filter(i=>i.bought).length} de ${week.shopping.items.length} productos comprados` : 'Aún no hay lista para esta semana.'}</p>${week.shopping ? `<progress max="${week.shopping.items.length||1}" value="${week.shopping.items.filter(i=>i.bought).length}" aria-label="Progreso de compra"></progress>` : ''}</section></div>`;
   }
   function select(day,type,onlyRecipe=null,servings=null) {
     const meal=current().days[day][type];
@@ -63,7 +79,7 @@ export function createPlanner({content,dialog,openDialog,macroBar,heading,state,
       else if(b.hasAttribute('data-menu-remove')) {const removeTarget=b.dataset.removeId?{day:Number(b.dataset.day),type:b.dataset.meal,id:b.dataset.removeId}:target;if(!removeTarget)return;change(w=>{const m=w.days[removeTarget.day][removeTarget.type];m.dishes=m.dishes.filter(d=>d.id!==removeTarget.id);});if(dialog.open)dialog.close();target=null;render();}
       else if(b.hasAttribute('data-menu-clear'))openDialog('Vaciar semana',`${errorBox}<p>Se quitarán todos los platos, notas y marcas de fuera de casa de esta semana. El recetario se conserva.</p><div class="dialog-actions"><button class="danger-button" data-menu-confirm-clear>Vaciar semana</button><button class="secondary-button" data-close>Cancelar</button></div>`);
       else if(b.hasAttribute('data-menu-confirm-clear')) {change(w=>{w.days=newWeek().days;});dialog.close();render();}
-      else if(b.hasAttribute('data-menu-daily')) {const n=nutrition(current());openDialog('Nutrición por día',`<p class="muted small">Por persona · Una ración de cada plato · Solo comidas y cenas</p><ul class="ingredient-list daily-nutrition">${n.days.map((d,i)=>`<li><span>${['Lunes','Martes','Miércoles','Jueves','Viernes','Sábado','Domingo'][i]}${d.planned&&d.incomplete?' · Incompleto':''}</span><strong>${d.planned?`${fmt(d.kcal)} kcal<br><small>P ${fmt(d.macros[0])} g / HC ${fmt(d.macros[1])} g / G ${fmt(d.macros[2])} g</small>`:'Sin platos'}</strong></li>`).join('')}</ul>`);}
+      else if(b.hasAttribute('data-menu-daily')) showDailyNutrition();
     } catch(error) {fail(error);}
   });
   function filter() {
