@@ -7538,7 +7538,123 @@
             "dinner": {
               "notes": "",
               "outside": false,
-              "dishes": []
+              "dishes": [
+                {
+                  "id": "70cb01b6-af58-439c-92e8-92fbcfdd4bab",
+                  "recipeId": "platos-20261129-boniato-a-la-airfryer",
+                  "servings": 2,
+                  "recipe": {
+                    "id": "platos-20261129-boniato-a-la-airfryer",
+                    "name": "Boniato a la airfryer",
+                    "categories": [
+                      "Verduras"
+                    ],
+                    "minutes": 25,
+                    "servings": 2,
+                    "kcal": 131,
+                    "macros": [
+                      7.3,
+                      91.6,
+                      1.1
+                    ],
+                    "ingredients": [
+                      {
+                        "name": "boniato",
+                        "quantity": 1,
+                        "unit": "unidades"
+                      }
+                    ],
+                    "steps": [
+                      "Corta el boniato en dados y cocínalo en airfryer a 190 °C durante 18–22 minutos."
+                    ],
+                    "nutritionEstimate": {
+                      "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+                      "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. boniato 300 g comestibles",
+                      "proteinGrams": 4.8,
+                      "carbGrams": 60,
+                      "fatGrams": 0.3,
+                      "residualAlcoholGrams": 0
+                    },
+                    "macrosGrams": [
+                      2.3907499999999997,
+                      29.998999999999995,
+                      0.16011111111111112
+                    ]
+                  }
+                },
+                {
+                  "id": "b48a8e8a-0d98-4487-82c8-8d5ebd79f7d1",
+                  "recipeId": "recipebox-20261129-5b4bb280f00c",
+                  "servings": 3.5,
+                  "recipe": {
+                    "id": "recipebox-20261129-5b4bb280f00c",
+                    "name": "Tortilla de patatas",
+                    "categories": [
+                      "Huevos",
+                      "Verduras"
+                    ],
+                    "minutes": 50,
+                    "servings": 3.5,
+                    "kcal": 424,
+                    "macros": [
+                      12,
+                      36.7,
+                      51.3
+                    ],
+                    "ingredients": [
+                      {
+                        "name": "aceite de oliva virgen extra",
+                        "quantity": 60,
+                        "unit": "g"
+                      },
+                      {
+                        "name": "cebolla",
+                        "quantity": 1,
+                        "unit": "unidades"
+                      },
+                      {
+                        "name": "patata",
+                        "quantity": 4,
+                        "unit": "unidades"
+                      },
+                      {
+                        "name": "huevo",
+                        "quantity": 4.5,
+                        "unit": "unidades"
+                      },
+                      {
+                        "name": "queso y jamón york (opcional, no incluido en nutrición)",
+                        "quantity": null,
+                        "unit": "al gusto"
+                      }
+                    ],
+                    "steps": [
+                      "Se parten las patatas en cachos y se frien con fuego alto durante 4 minutos. Mientras tanto se parte la cebolla. Tras esos 4 minutos, se baja el fuego a medio y se echa la cebolla,y se frie todo unos 20 minutos más hasta que quede blando. Se seca todo a un bold donde tendremos los huevos ya batidos. Se mezcla bien el bold y se echa a una sarten a fuego alto que tenga un poco de aceite bien esparcido. Si queremos que este reyena de queso y jamón york, echamos solo la mitad, ponemos el queso y el jamón york, y luego echamos la otra mitad (como si fuera un sándwich de tortilla). Damos la vuelta y cuando esté con el punto que nos gusta la sacamos."
+                    ],
+                    "nutritionEstimate": {
+                      "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+                      "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. aceite de oliva virgen extra 60 g comestibles; cebolla 150 g comestibles; patata 720 g comestibles; huevo 225 g comestibles",
+                      "proteinGrams": 44.4,
+                      "carbGrams": 135.97,
+                      "fatGrams": 84.72,
+                      "residualAlcoholGrams": 0
+                    },
+                    "importSource": {
+                      "file": "export_myrecipebox_csv_2026-11-29.csv",
+                      "originalServings": "3-4 raciones",
+                      "originalMinutes": "50",
+                      "originalIngredients": "-AOVE\n-1 cebolla\n-4 patatas\n-4/5 huevos\n-Queso y jamón york (opcional) ",
+                      "notes": "",
+                      "source": ""
+                    },
+                    "macrosGrams": [
+                      12.72,
+                      38.902,
+                      24.167999999999996
+                    ]
+                  }
+                }
+              ]
             }
           }
         ],
