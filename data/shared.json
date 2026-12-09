@@ -7709,7 +7709,7 @@
               "unit": "ml",
               "requiredQuantity": 650,
               "override": false,
-              "bought": false,
+              "bought": true,
               "manual": false
             },
             {
@@ -7769,7 +7769,7 @@
               "unit": "g",
               "requiredQuantity": 10,
               "override": false,
-              "bought": false,
+              "bought": true,
               "manual": false
             },
             {
@@ -7779,7 +7779,7 @@
               "unit": "ml",
               "requiredQuantity": 200,
               "override": false,
-              "bought": false,
+              "bought": true,
               "manual": false
             },
             {
