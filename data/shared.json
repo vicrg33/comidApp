@@ -7272,7 +7272,67 @@
             "lunch": {
               "notes": "",
               "outside": false,
-              "dishes": []
+              "dishes": [
+                {
+                  "id": "289fa139-82c2-4d69-ab08-425a38e487ca",
+                  "recipeId": "platos-20261129-alcachofas-con-jamon",
+                  "servings": 2,
+                  "recipe": {
+                    "id": "platos-20261129-alcachofas-con-jamon",
+                    "name": "Alcachofas con jamón",
+                    "categories": [
+                      "Carnes",
+                      "Verduras"
+                    ],
+                    "minutes": 20,
+                    "servings": 2,
+                    "kcal": 187,
+                    "macros": [
+                      30.2,
+                      22.6,
+                      47.2
+                    ],
+                    "ingredients": [
+                      {
+                        "name": "alcachofas cocidas escurridas",
+                        "quantity": 10,
+                        "unit": "unidades"
+                      },
+                      {
+                        "name": "jamón serrano en tacos",
+                        "quantity": 60,
+                        "unit": "g"
+                      },
+                      {
+                        "name": "diente de ajo",
+                        "quantity": 1,
+                        "unit": "unidades"
+                      },
+                      {
+                        "name": "aceite de oliva virgen extra",
+                        "quantity": 10,
+                        "unit": "g"
+                      }
+                    ],
+                    "steps": [
+                      "Sofríe el ajo picado con el aceite. Añade las alcachofas y el jamón y cocina 5–7 minutos."
+                    ],
+                    "nutritionEstimate": {
+                      "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+                      "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. alcachofas cocidas escurridas 400 g comestibles; jamón serrano en tacos 60 g comestibles; diente de ajo 3 g comestibles; aceite de oliva virgen extra 10 g comestibles",
+                      "proteinGrams": 28.19,
+                      "carbGrams": 21.14,
+                      "fatGrams": 19.62,
+                      "residualAlcoholGrams": 0
+                    },
+                    "macrosGrams": [
+                      14.1185,
+                      10.5655,
+                      9.80711111111111
+                    ]
+                  }
+                }
+              ]
             },
             "dinner": {
               "notes": "",
