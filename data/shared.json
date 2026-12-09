@@ -7157,7 +7157,72 @@
             "dinner": {
               "notes": "",
               "outside": false,
-              "dishes": []
+              "dishes": [
+                {
+                  "id": "5be22252-cd33-4498-b8e8-fd0093326d8b",
+                  "recipeId": "platos-20261129-crema-de-calabacin",
+                  "servings": 2,
+                  "recipe": {
+                    "id": "platos-20261129-crema-de-calabacin",
+                    "name": "Crema de calabacín",
+                    "categories": [
+                      "Sopas y cremas",
+                      "Verduras"
+                    ],
+                    "minutes": 30,
+                    "servings": 2,
+                    "kcal": 164,
+                    "macros": [
+                      12.6,
+                      52.8,
+                      34.6
+                    ],
+                    "ingredients": [
+                      {
+                        "name": "calabacín",
+                        "quantity": 2,
+                        "unit": "unidades"
+                      },
+                      {
+                        "name": "patata",
+                        "quantity": 0.75,
+                        "unit": "unidades"
+                      },
+                      {
+                        "name": "cebolla",
+                        "quantity": 0.533,
+                        "unit": "unidades"
+                      },
+                      {
+                        "name": "caldo de verduras",
+                        "quantity": 400,
+                        "unit": "ml"
+                      },
+                      {
+                        "name": "aceite de oliva virgen extra",
+                        "quantity": 10,
+                        "unit": "g"
+                      }
+                    ],
+                    "steps": [
+                      "Cuece las verduras troceadas con el caldo hasta que estén tiernas. Tritura con el aceite."
+                    ],
+                    "nutritionEstimate": {
+                      "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+                      "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. calabacín 400 g comestibles; patata 135 g comestibles; cebolla 80 g comestibles; caldo de verduras 400 g comestibles; aceite de oliva virgen extra 10 g comestibles",
+                      "proteinGrams": 10.38,
+                      "carbGrams": 43.35,
+                      "fatGrams": 12.61,
+                      "residualAlcoholGrams": 0
+                    },
+                    "macrosGrams": [
+                      5.166,
+                      21.647999999999996,
+                      6.30488888888889
+                    ]
+                  }
+                }
+              ]
             }
           },
           {
