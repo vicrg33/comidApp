@@ -4,14 +4,14 @@ import { scaleRecipe } from './recipes.js';
 const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const fmt=value=>new Intl.NumberFormat('es-ES',{maximumFractionDigits:1}).format(value);
 const errorBox='<p data-menu-error class="form-error" role="alert" tabindex="-1"></p>';
-export function createPlanner({content,dialog,openDialog,macroBar,macroAmounts,macroReference,macroReferenceGuide,heading,state,book}) {
+export function createPlanner({content,dialog,openDialog,macroBar,macroAmounts,macroReference,heading,state,book}) {
   let store,startupError,target=null;
   try {store=openMenuStore(localStorage);} catch(error) {startupError=error.message;}
   const data=()=>store.read();
   const newWeek=()=>emptyWeek();
   const current=()=>data().weeks[weekKey(state.offset)] || newWeek();
   function showDailyNutrition() {
-    const { days, count } = nutrition(current());
+    const { days } = nutrition(current());
     const names = ['Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado', 'Domingo'];
     const cards = days.map((day, index) => {
       const energy = day.planned ? `${fmt(day.kcal)} kcal` : 'Sin platos';
@@ -22,7 +22,6 @@ export function createPlanner({content,dialog,openDialog,macroBar,macroAmounts,m
       </section>`;
     }).join('');
     openDialog('Nutrición por día', `<p class="muted small">Por persona · Una ración de cada plato · Solo comidas y cenas</p>
-      ${count ? macroReferenceGuide() : ''}
       <div class="daily-nutrition">${cards}</div>`);
   }
   function fail(error) {

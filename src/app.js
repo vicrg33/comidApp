@@ -24,7 +24,7 @@ const formatMacro = new Intl.NumberFormat('es-ES', { maximumFractionDigits: 1 })
 const pages = { menu: renderMenu, recetario: renderRecipes, compra: renderShopping, ajustes: renderSettings };
 const escape = value => String(value).replace(/[&<>"']/g, character => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[character]);
 const book = createRecipeBook({ content, dialog, openDialog, macroBar, onPlan: (recipe, servings) => planner.chooseTarget(recipe, servings) });
-const planner = createPlanner({content, dialog, openDialog, macroBar, macroAmounts, macroReference, macroReferenceGuide, heading:weekHeading, state, book});
+const planner = createPlanner({content, dialog, openDialog, macroBar, macroAmounts, macroReference, heading:weekHeading, state, book});
 const shopping = createShopping({content, dialog, openDialog, heading:weekHeading, state, planner});
 const sync = createSync({book,planner,dialog,openDialog,render});
 const pwa = createPwa({openDialog,canReload:()=>{
