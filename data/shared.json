@@ -7665,42 +7665,7 @@
             }
           }
         ],
-        "shopping": {
-          "schemaVersion": 1,
-          "signature": "",
-          "items": [
-            {
-              "id": "9b71a1f1-4fb1-4979-8569-ac16ac0641d6",
-              "name": "sal fina",
-              "quantity": 1,
-              "unit": "g",
-              "requiredQuantity": null,
-              "manual": true,
-              "override": false,
-              "bought": false
-            },
-            {
-              "id": "cea1a0ea-2bb9-4ec4-8dca-98fbfe7872e7",
-              "name": "leche",
-              "quantity": 1,
-              "unit": "g",
-              "requiredQuantity": null,
-              "manual": true,
-              "override": false,
-              "bought": false
-            },
-            {
-              "id": "9ec6b3e9-9f6b-4fa1-8374-fc7db5a30619",
-              "name": "Sjja",
-              "quantity": null,
-              "unit": "al gusto",
-              "requiredQuantity": null,
-              "manual": true,
-              "override": false,
-              "bought": false
-            }
-          ]
-        }
+        "shopping": null
       }
     }
   }
