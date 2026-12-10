@@ -2982,11 +2982,11 @@
         "isPreparedMeal": false,
         "minutes": 40,
         "servings": 2,
-        "kcal": 564,
+        "kcal": 545,
         "macrosGrams": [
-          26.76,
-          55.375,
-          26.18
+          25.785,
+          52.25,
+          25.9175
         ],
         "categories": [
           "Arroces",
@@ -3001,12 +3001,12 @@
           },
           {
             "name": "pimiento rojo",
-            "quantity": 1,
+            "quantity": 0.5,
             "unit": "unidades"
           },
           {
             "name": "calabacín",
-            "quantity": 1,
+            "quantity": 0.5,
             "unit": "unidades"
           },
           {
@@ -3058,16 +3058,16 @@
           "Emplatado: sirve caliente acompañado del arroz basmati previamente cocido. Utiliza 50 g de arroz en crudo por ración individual: 100 g en total para las 2 raciones de esta receta."
         ],
         "macros": [
-          19,
-          39.3,
-          41.7
+          18.9,
+          38.3,
+          42.8
         ],
         "nutritionEstimate": {
           "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
-          "assumptions": "Estimaciones genéricas propias por 100 g, sin análisis de marcas. Cantidades para 2 raciones. tofu firme o extra firme 300 g; pimiento rojo 150 g; calabacín 200 g; zanahoria 80 g; leche de coco ligera 200 ml aproximados como 200 g; arroz basmati seco 100 g; aceite de oliva virgen extra 15 g; curry en polvo 6 g por cucharada; cúrcuma 3 g por cucharadita. Jengibre fresco y sal al gusto, excluidos del cálculo por no tener cantidad definida.",
-          "proteinGrams": 53.52,
-          "carbGrams": 110.75,
-          "fatGrams": 52.36,
+          "assumptions": "Estimaciones genéricas por 100 g, sin análisis de marcas. Cantidades para 2 raciones: tofu firme o extra firme 300 g; medio pimiento rojo 75 g; medio calabacín 100 g; una zanahoria 80 g; leche de coco ligera 200 ml aproximados como 200 g; arroz basmati seco 100 g; aceite de oliva virgen extra 15 g; curry en polvo 6 g por cucharada; cúrcuma 3 g por cucharadita. Jengibre fresco y sal al gusto, excluidos del cálculo por no tener cantidad definida.",
+          "proteinGrams": 51.57,
+          "carbGrams": 104.5,
+          "fatGrams": 51.835,
           "residualAlcoholGrams": 0
         }
       },
