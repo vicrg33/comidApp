@@ -2978,7 +2978,7 @@
       },
       {
         "id": "platos-20261129-verduras-con-pollo-al-curry",
-        "name": "Curry Antiinflamatorio de Tofu",
+        "name": "Arroz al Curry con Verduras y Tofu",
         "isPreparedMeal": false,
         "minutes": 40,
         "servings": 2,
@@ -2989,9 +2989,9 @@
           25.9175
         ],
         "categories": [
-          "Arroces",
           "Legumbres",
-          "Verduras"
+          "Verduras",
+          "Arroces"
         ],
         "ingredients": [
           {
