@@ -7667,7 +7667,22 @@
             }
           }
         ],
-        "shopping": null
+        "shopping": {
+          "schemaVersion": 1,
+          "signature": "",
+          "items": [
+            {
+              "id": "9b71a1f1-4fb1-4979-8569-ac16ac0641d6",
+              "name": "sal fina",
+              "quantity": 1,
+              "unit": "g",
+              "requiredQuantity": null,
+              "manual": true,
+              "override": false,
+              "bought": false
+            }
+          ]
+        }
       }
     }
   }
