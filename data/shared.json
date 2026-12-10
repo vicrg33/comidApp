@@ -4681,11 +4681,11 @@
         "isPreparedMeal": false,
         "minutes": 10,
         "servings": 2,
-        "kcal": 76,
+        "kcal": 226.565,
         "macrosGrams": [
-          2.09,
-          4.8069999999999995,
-          5.3791111111111105
+          18.075,
+          7.55,
+          13.785
         ],
         "categories": [
           "Verduras",
@@ -4703,30 +4703,42 @@
             "unit": "unidades"
           },
           {
-            "name": "aceite de oliva virgen extra",
-            "quantity": 10,
+            "name": "atún al natural escurrido",
+            "quantity": 60,
             "unit": "g"
           },
           {
-            "name": "vinagre",
-            "quantity": 10,
-            "unit": "ml"
+            "name": "queso fresco",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "name": "nueces",
+            "quantity": 25,
+            "unit": "g"
+          },
+          {
+            "name": "brotes de soja",
+            "quantity": 60,
+            "unit": "g"
           }
         ],
         "steps": [
-          "Lava y corta las verduras. Aliña con aceite y vinagre."
+          "Lava y corta la lechuga y el tomate.",
+          "Escurre una lata de atún al natural, corta el queso fresco en dados y trocea las nueces.",
+          "Saltea los brotes de soja, deja que se templen y mézclalos con el resto."
         ],
         "macros": [
-          11,
-          25.3,
-          63.7
+          31.9,
+          13.3,
+          54.8
         ],
         "nutritionEstimate": {
-          "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
-          "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. lechuga 150 g comestibles; tomate 150 g comestibles; pepino 100 g comestibles; aceite de oliva virgen extra 10 g comestibles; vinagre 10 g comestibles",
-          "proteinGrams": 4.15,
-          "carbGrams": 9.55,
-          "fatGrams": 10.7,
+          "method": "Estimación con valores genéricos por ingrediente. Energía calculada con factores 4/4/9.",
+          "assumptions": "Para dos raciones: media lechuga (150 g comestibles), un tomate (150 g comestibles), una lata de atún al natural (60 g escurridos), queso fresco 100 g, nueces 25 g y brotes de soja 60 g.",
+          "proteinGrams": 36.15,
+          "carbGrams": 15.1,
+          "fatGrams": 27.57,
           "residualAlcoholGrams": 0
         }
       },

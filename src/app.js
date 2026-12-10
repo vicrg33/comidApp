@@ -17,6 +17,9 @@ const macroLabels = ['Proteínas', 'Hidratos', 'Grasas'];
 const macroShort = ['P', 'HC', 'G'];
 const macroColors = ['protein', 'carbs', 'fat'];
 const macroRanges = [[10, 35], [45, 65], [20, 35]];
+// Extremos de la proporción en peso al convertir repartos que suman 100 %
+// de la energía y cumplen los tres AMDR simultáneamente (factores 4/4/9).
+const macroWeightRanges = [[11.6, 39.4], [50.6, 75.5], [10, 19.3]];
 const formatMacro = new Intl.NumberFormat('es-ES', { maximumFractionDigits: 1 });
 const pages = { menu: renderMenu, recetario: renderRecipes, compra: renderShopping, ajustes: renderSettings };
 const escape = value => String(value).replace(/[&<>"']/g, character => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[character]);
@@ -45,20 +48,30 @@ function macroBar(recipe, compact = false) {
   return `<div class="macro-bar ${compact ? 'compact' : ''}" role="img" aria-label="${description}" style="width:${length}%">${segments}</div>${compact ? '' : `<div class="macro-values">${labels}</div>`}`;
 }
 
+function macroReferenceRanges(kcal, unit) {
+  return macroRanges.map(([low, high], index) => {
+    const basis = unit === 'kcal' ? kcal : kcal / macroFactors[index];
+    return [basis * low / 100, basis * high / 100];
+  });
+}
+
+function formatMacroRange([low, high]) {
+  return `${formatMacro.format(low)}–${formatMacro.format(high)}`;
+}
+
 function macroReferenceGuide() {
   const basis = macroUnit === 'kcal' ? 'de la energía del menú' : 'del total de gramos de macros';
+  const amounts = macroRanges.map((range, index) =>
+    `${macroLabels[index]} ${formatMacroRange(range)} % de la energía (${formatMacroRange(macroWeightRanges[index])} % en gramos)`);
   return `<p class="small muted">Porcentajes ${basis}. Las franjas muestran la referencia y los marcadores, el menú planificado.</p>
-    <p class="small muted"><a href="https://www.ncbi.nlm.nih.gov/books/NBK610333/">AMDR para adultos</a> · Proteínas 10–35 %, hidratos 45–65 % y grasas 20–35 % de la energía.</p>`;
+    <p class="small muted"><a href="https://www.ncbi.nlm.nih.gov/books/NBK610333/">AMDR para adultos</a>: ${amounts.join(' · ')}.</p>`;
 }
 
 function macroReference(grams, kcal, { showGuide = true } = {}) {
   if (!(kcal > 0)) return '<p class="muted small">Faltan datos de energía para comparar los macros.</p>';
   const { values, unit } = macroAmounts(grams);
   const total = unit === 'kcal' ? kcal : grams.reduce((sum, value) => sum + value, 0);
-  const ranges = macroRanges.map(([low, high], index) => {
-    const basis = unit === 'kcal' ? kcal : kcal / macroFactors[index];
-    return [basis * low / 100, basis * high / 100];
-  });
+  const ranges = macroReferenceRanges(kcal, unit);
   const scale = Math.max(total, ...values, ...ranges.map(([, high]) => high));
   const rows = values.map((value, index) => {
     const [low, high] = ranges[index];
@@ -71,7 +84,7 @@ function macroReference(grams, kcal, { showGuide = true } = {}) {
         <span class="macro-reference-band" style="left:${low / scale * 100}%;width:${(high - low) / scale * 100}%"></span>
         <span class="macro-reference-marker" style="left:${value / scale * 100}%"></span>
       </div>
-      <div class="macro-reference-row small muted"><span>Referencia ${formatMacro.format(low)}–${formatMacro.format(high)} ${unit}</span><span>${status}</span></div></li>`;
+      <div class="macro-reference-row small muted"><span>Referencia ${formatMacroRange(ranges[index])} ${unit}</span><span>${status}</span></div></li>`;
   }).join('');
   const guide = showGuide ? `<h3>Distribución de macronutrientes</h3>${macroReferenceGuide()}` : '';
   return `<div class="macro-reference">${guide}<ul>${rows}</ul></div>`;
