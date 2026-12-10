@@ -7665,7 +7665,22 @@
             }
           }
         ],
-        "shopping": null
+        "shopping": {
+          "schemaVersion": 1,
+          "signature": "",
+          "items": [
+            {
+              "id": "6d140278-50f6-475f-95b9-db52762c6aa1",
+              "name": "Sal",
+              "quantity": null,
+              "unit": "al gusto",
+              "requiredQuantity": null,
+              "manual": true,
+              "override": false,
+              "bought": false
+            }
+          ]
+        }
       }
     }
   }
