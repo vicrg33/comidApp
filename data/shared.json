@@ -7680,6 +7680,16 @@
               "manual": true,
               "override": false,
               "bought": false
+            },
+            {
+              "id": "cea1a0ea-2bb9-4ec4-8dca-98fbfe7872e7",
+              "name": "leche",
+              "quantity": 1,
+              "unit": "g",
+              "requiredQuantity": null,
+              "manual": true,
+              "override": false,
+              "bought": false
             }
           ]
         }
