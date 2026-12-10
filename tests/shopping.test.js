@@ -26,7 +26,7 @@ test('Comidas preparadas se pueden planificar y no generan ingredientes de compr
 test('Regenerar conserva manuales, restablece cantidades y desmarca aumentos y disminuciones',()=>{
  const w=planned([ingredient('arroz',1000,'g')]);let list=generate(w);list.items[0].bought=true;assert.equal(generate(w,list).items[0].bought,true);
  list.items.push(manualItem('Pan',2,'unidades','m'));editQuantity(list.items[0],700,'g');list.items[0].bought=true;
- let next=generate(w,list);assert.equal(next.items[0].quantity,500);assert.equal(next.items[0].bought,false);assert.equal(next.items[0].override,false);assert.equal(next.items.find(i=>i.manual).name,'pan');
+ let next=generate(w,list);assert.equal(next.items[0].quantity,500);assert.equal(next.items[0].bought,false);assert.equal(next.items[0].override,false);assert.equal(next.items.find(i=>i.manual).name,'Pan');
  for(const quantity of [800,1200]) {list=generate(w);list.items[0].bought=true;w.days[0].lunch.dishes[0].recipe.ingredients[0].quantity=quantity;assert.equal(generate(w,list).items[0].bought,false);}
 });
 test('Editar y restablecer no modifican menú ni receta; unidades equivalentes mantienen marca',()=>{
@@ -38,7 +38,7 @@ test('Desaparecen ingredientes retirados del menú, se conservan manuales y dete
 });
 test('Compartir pendientes o todos en orden alfabético; valida vacío y cantidades',()=>{
  const w=emptyWeek(),list=generate(w);list.items=[manualItem('Zanahoria',1,'kg','a'),manualItem('Arroz',500,'g','b')];list.items[0].bought=true;
- assert.ok(!shareText(list,'Semana').includes('zanahoria'));assert.ok(shareText(list,'Semana',true).indexOf('arroz')<shareText(list,'Semana',true).indexOf('zanahoria'));assert.throws(()=>shareText(generate(w),'Semana'));assert.throws(()=>manualItem('Pan',0,'g','c'));assert.throws(()=>manualItem(' ',2,'g','c'));
+ assert.ok(!shareText(list,'Semana').includes('Zanahoria'));assert.ok(shareText(list,'Semana',true).indexOf('Arroz')<shareText(list,'Semana',true).indexOf('Zanahoria'));assert.throws(()=>shareText(generate(w),'Semana'));assert.throws(()=>manualItem('Pan',0,'g','c'));assert.throws(()=>manualItem(' ',2,'g','c'));
 });
 test('Compra y marcas persisten y borrar lista no modifica el menú',()=>{
  const map=new Map(),storage={getItem:k=>map.get(k)??null,setItem:(k,v)=>map.set(k,v)},store=openMenuStore(storage),data=store.read(),key=weekKey();

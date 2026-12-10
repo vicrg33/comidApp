@@ -33,13 +33,14 @@ export function generate(week, previous = null) {
   items.push(...structuredClone(previous?.items.filter(item=>item.manual)||[]));
   return {schemaVersion:1,signature:JSON.stringify(required),items};
 }
+const manualAmount = (quantity,unit) => amount(quantity,quantity===null?'al gusto':unit);
 export function manualItem(name,quantity,unit,id) {
-  name=key(name);
+  name=clean(name);
   if(!name)throw new Error('Escribe el nombre del producto.');
-  return {id,name,...amount(quantity,unit),requiredQuantity:null,manual:true,override:false,bought:false};
+  return {id,name,...manualAmount(quantity,unit),requiredQuantity:null,manual:true,override:false,bought:false};
 }
 export function editQuantity(item,quantity,unit) {
-  const next=amount(quantity,unit);
+  const next=item.manual?manualAmount(quantity,unit):amount(quantity,unit);
   if(!item.manual && next.unit!==item.unit) throw new Error('Para un ingrediente del menú utiliza unidades compatibles.');
   if(!same(next.quantity,item.quantity)||next.unit!==item.unit) item.bought=false;
   Object.assign(item,next);
@@ -75,5 +76,9 @@ export function sortedItems(list) {return [...(list?.items||[])].sort((a,b)=>Num
 export function shareText(list,weekLabel,all=false) {
   const rows=[...(list?.items||[])].filter(item=>all||!item.bought).sort(alphabetically);
   if(!rows.length)throw new Error(all?'La lista está vacía.':'No quedan productos pendientes.');
-  return `Compra · ${weekLabel}\n${rows.map(item=>`${item.bought?'[x]':'[ ]'} ${item.name} — ${formatAmount(item.quantity,item.unit)}`).join('\n')}`;
+  const lines=rows.map(item=>{
+    const quantity=item.manual&&item.quantity===null?'':` — ${formatAmount(item.quantity,item.unit)}`;
+    return `${item.bought?'[x]':'[ ]'} ${item.name}${quantity}`;
+  });
+  return `Compra · ${weekLabel}\n${lines.join('\n')}`;
 }
