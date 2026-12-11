@@ -7688,6 +7688,16 @@
               "manual": true,
               "override": false,
               "bought": false
+            },
+            {
+              "id": "e6a91877-8409-4864-9006-21d9d7637f4c",
+              "name": "Cápsulas café",
+              "quantity": null,
+              "unit": "al gusto",
+              "requiredQuantity": null,
+              "manual": true,
+              "override": false,
+              "bought": false
             }
           ]
         }
