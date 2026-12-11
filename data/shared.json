@@ -7281,38 +7281,40 @@
               "outside": false,
               "dishes": [
                 {
-                  "id": "4dfcda53-a2b3-4727-ba29-7394ef74c08f",
+                  "id": "3d8026de-39a5-4d60-b9a9-4984d7f7099b",
                   "recipeId": "platos-20261129-verduras-con-pollo-al-curry",
                   "servings": 2,
                   "recipe": {
                     "id": "platos-20261129-verduras-con-pollo-al-curry",
-                    "name": "Verduras con pollo al curry",
-                    "categories": [
-                      "Carnes",
-                      "Verduras"
-                    ],
-                    "minutes": 35,
+                    "name": "Arroz al Curry con Verduras y Tofu",
+                    "isPreparedMeal": false,
+                    "minutes": 40,
                     "servings": 2,
-                    "kcal": 530,
-                    "macros": [
-                      27.3,
-                      40.7,
-                      32
+                    "kcal": 545,
+                    "macrosGrams": [
+                      25.785,
+                      52.25,
+                      25.9175
+                    ],
+                    "categories": [
+                      "Legumbres",
+                      "Verduras",
+                      "Arroces"
                     ],
                     "ingredients": [
                       {
-                        "name": "pechuga de pollo",
-                        "quantity": 250,
+                        "name": "tofu firme o extra firme",
+                        "quantity": 300,
                         "unit": "g"
                       },
                       {
                         "name": "pimiento rojo",
-                        "quantity": 1,
+                        "quantity": 0.5,
                         "unit": "unidades"
                       },
                       {
                         "name": "calabacín",
-                        "quantity": 1,
+                        "quantity": 0.5,
                         "unit": "unidades"
                       },
                       {
@@ -7341,9 +7343,9 @@
                         "unit": "cucharada"
                       },
                       {
-                        "name": "jengibre",
-                        "quantity": 10,
-                        "unit": "g"
+                        "name": "jengibre fresco",
+                        "quantity": null,
+                        "unit": "al gusto"
                       },
                       {
                         "name": "cúrcuma",
@@ -7354,31 +7356,28 @@
                         "name": "sal",
                         "quantity": null,
                         "unit": "al gusto"
-                      },
-                      {
-                        "name": "pimienta",
-                        "quantity": null,
-                        "unit": "al gusto"
                       }
                     ],
                     "steps": [
-                      "Cuece el arroz según el envase.",
-                      "Dora el pollo en el aceite; añade las verduras cortadas y saltéalas.",
-                      "Agrega curry, jengibre, cúrcuma y leche de coco. Cocina suavemente 8–10 minutos y sirve con arroz."
+                      "Prensado y dorado del tofu: prensa el bloque de tofu durante 15 minutos con un peso encima para eliminar el exceso de agua. Córtalo en dados y dóralo en una sartén con un poco de aceite hasta sellar su superficie. Retira y reserva. Es indispensable utilizar tofu firme o extra firme para evitar que los dados se deshagan al integrarlos en la cocción con la leche de coco.",
+                      "Salteado de verduras: en la misma sartén, saltea el pimiento rojo, el calabacín y la zanahoria troceados hasta que estén tiernos pero mantengan firmeza.",
+                      "Activación de especias: añade el jengibre fresco rallado al gusto, la cucharadita de cúrcuma y la cucharada de curry. Cocina durante 1 minuto removiendo constantemente para que las especias liberen sus aromas.",
+                      "Cocción de la salsa: incorpora los 200 ml de leche de coco light junto con el tofu reservado. Deja hervir suavemente durante 5–7 minutos hasta que la salsa espese.",
+                      "Emplatado: sirve caliente acompañado del arroz basmati previamente cocido. Utiliza 50 g de arroz en crudo por ración individual: 100 g en total para las 2 raciones de esta receta."
+                    ],
+                    "macros": [
+                      18.9,
+                      38.3,
+                      42.8
                     ],
                     "nutritionEstimate": {
                       "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
-                      "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. pechuga de pollo 250 g comestibles; pimiento rojo 150 g comestibles; calabacín 200 g comestibles; zanahoria 80 g comestibles; leche de coco ligera 200 g comestibles; arroz basmati seco 100 g comestibles; aceite de oliva virgen extra 15 g comestibles; curry en polvo 6 g comestibles; jengibre 10 g comestibles; cúrcuma 3 g comestibles",
-                      "proteinGrams": 72.2,
-                      "carbGrams": 107.85,
-                      "fatGrams": 37.69,
+                      "assumptions": "Estimaciones genéricas por 100 g, sin análisis de marcas. Cantidades para 2 raciones: tofu firme o extra firme 300 g; medio pimiento rojo 75 g; medio calabacín 100 g; una zanahoria 80 g; leche de coco ligera 200 ml aproximados como 200 g; arroz basmati seco 100 g; aceite de oliva virgen extra 15 g; curry en polvo 6 g por cucharada; cúrcuma 3 g por cucharadita. Jengibre fresco y sal al gusto, excluidos del cálculo por no tener cantidad definida.",
+                      "proteinGrams": 51.57,
+                      "carbGrams": 104.5,
+                      "fatGrams": 51.835,
                       "residualAlcoholGrams": 0
-                    },
-                    "macrosGrams": [
-                      36.1725,
-                      53.9275,
-                      18.844444444444445
-                    ]
+                    }
                   }
                 }
               ]
