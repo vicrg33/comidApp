@@ -7385,7 +7385,67 @@
             "dinner": {
               "notes": "",
               "outside": false,
-              "dishes": []
+              "dishes": [
+                {
+                  "id": "0db8e69a-2b43-4d5a-949a-1dab816b135c",
+                  "recipeId": "platos-20261129-puerros-con-patatas",
+                  "servings": 2,
+                  "recipe": {
+                    "id": "platos-20261129-puerros-con-patatas",
+                    "name": "Puerros con patatas",
+                    "categories": [
+                      "Verduras"
+                    ],
+                    "minutes": 35,
+                    "servings": 2,
+                    "kcal": 290,
+                    "macros": [
+                      8,
+                      59.1,
+                      32.9
+                    ],
+                    "ingredients": [
+                      {
+                        "name": "puerro",
+                        "quantity": 1.33,
+                        "unit": "unidades"
+                      },
+                      {
+                        "name": "zanahoria",
+                        "quantity": 1.875,
+                        "unit": "unidades"
+                      },
+                      {
+                        "name": "patata",
+                        "quantity": 2,
+                        "unit": "unidades"
+                      },
+                      {
+                        "name": "aceite de oliva virgen extra",
+                        "quantity": 20,
+                        "unit": "g"
+                      }
+                    ],
+                    "steps": [
+                      "Sofríe el puerro y la zanahoria picados con el aceite.",
+                      "Añade la patata troceada y agua hasta cubrir. Cocina en olla a presión 12 minutos."
+                    ],
+                    "nutritionEstimate": {
+                      "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+                      "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. puerro 200 g comestibles; zanahoria 150 g comestibles; patata 360 g comestibles; aceite de oliva virgen extra 20 g comestibles",
+                      "proteinGrams": 11.54,
+                      "carbGrams": 85.67,
+                      "fatGrams": 21.26,
+                      "residualAlcoholGrams": 0
+                    },
+                    "macrosGrams": [
+                      5.8,
+                      42.8475,
+                      10.601111111111111
+                    ]
+                  }
+                }
+              ]
             }
           },
           {
