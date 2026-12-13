@@ -8514,7 +8514,282 @@
             }
           }
         ],
-        "shopping": null
+        "shopping": {
+          "schemaVersion": 1,
+          "signature": "[{\"id\":\"[\\\"aceite de oliva virgen extra\\\",\\\"g\\\"]\",\"name\":\"aceite de oliva virgen extra\",\"quantity\":70,\"unit\":\"g\"},{\"id\":\"[\\\"alcachofas cocidas escurridas\\\",\\\"unidades\\\"]\",\"name\":\"alcachofas cocidas escurridas\",\"quantity\":10,\"unit\":\"unidades\"},{\"id\":\"[\\\"atún al natural escurrido\\\",\\\"g\\\"]\",\"name\":\"atún al natural escurrido\",\"quantity\":380,\"unit\":\"g\"},{\"id\":\"[\\\"brotes de soja\\\",\\\"g\\\"]\",\"name\":\"brotes de soja\",\"quantity\":60,\"unit\":\"g\"},{\"id\":\"[\\\"calabacín\\\",\\\"unidades\\\"]\",\"name\":\"calabacín\",\"quantity\":0.75,\"unit\":\"unidades\"},{\"id\":\"[\\\"caldo de verduras\\\",\\\"ml\\\"]\",\"name\":\"caldo de verduras\",\"quantity\":250,\"unit\":\"ml\"},{\"id\":\"[\\\"cardo cocido escurrido\\\",\\\"g\\\"]\",\"name\":\"cardo cocido escurrido\",\"quantity\":400,\"unit\":\"g\"},{\"id\":\"[\\\"cebolla\\\",\\\"unidades\\\"]\",\"name\":\"cebolla\",\"quantity\":2.067,\"unit\":\"unidades\"},{\"id\":\"[\\\"copos de puré de patata\\\",\\\"g\\\"]\",\"name\":\"copos de puré de patata\",\"quantity\":100,\"unit\":\"g\"},{\"id\":\"[\\\"diente de ajo\\\",\\\"unidades\\\"]\",\"name\":\"diente de ajo\",\"quantity\":1,\"unit\":\"unidades\"},{\"id\":\"[\\\"filetes de merluza\\\",\\\"g\\\"]\",\"name\":\"filetes de merluza\",\"quantity\":300,\"unit\":\"g\"},{\"id\":\"[\\\"huevo\\\",\\\"unidades\\\"]\",\"name\":\"huevo\",\"quantity\":12,\"unit\":\"unidades\"},{\"id\":\"[\\\"jamón serrano en tacos\\\",\\\"g\\\"]\",\"name\":\"jamón serrano en tacos\",\"quantity\":120,\"unit\":\"g\"},{\"id\":\"[\\\"lechuga\\\",\\\"unidades\\\"]\",\"name\":\"lechuga\",\"quantity\":0.5,\"unit\":\"unidades\"},{\"id\":\"[\\\"lentejas pardinas secas\\\",\\\"g\\\"]\",\"name\":\"lentejas pardinas secas\",\"quantity\":320,\"unit\":\"g\"},{\"id\":\"[\\\"mayonesa\\\",\\\"g\\\"]\",\"name\":\"mayonesa\",\"quantity\":60,\"unit\":\"g\"},{\"id\":\"[\\\"nueces\\\",\\\"g\\\"]\",\"name\":\"nueces\",\"quantity\":25,\"unit\":\"g\"},{\"id\":\"[\\\"patata\\\",\\\"unidades\\\"]\",\"name\":\"patata\",\"quantity\":4,\"unit\":\"unidades\"},{\"id\":\"[\\\"pechuga de pollo\\\",\\\"g\\\"]\",\"name\":\"pechuga de pollo\",\"quantity\":300,\"unit\":\"g\"},{\"id\":\"[\\\"pepinillos\\\",\\\"g\\\"]\",\"name\":\"pepinillos\",\"quantity\":60,\"unit\":\"g\"},{\"id\":\"[\\\"queso fresco\\\",\\\"g\\\"]\",\"name\":\"queso fresco\",\"quantity\":100,\"unit\":\"g\"},{\"id\":\"[\\\"queso rallado\\\",\\\"g\\\"]\",\"name\":\"queso rallado\",\"quantity\":80,\"unit\":\"g\"},{\"id\":\"[\\\"quinoa\\\",\\\"g\\\"]\",\"name\":\"quinoa\",\"quantity\":120,\"unit\":\"g\"},{\"id\":\"[\\\"sal\\\",\\\"al gusto\\\"]\",\"name\":\"sal\",\"quantity\":null,\"unit\":\"al gusto\"},{\"id\":\"[\\\"tomate\\\",\\\"unidades\\\"]\",\"name\":\"tomate\",\"quantity\":1,\"unit\":\"unidades\"},{\"id\":\"[\\\"tomate triturado\\\",\\\"g\\\"]\",\"name\":\"tomate triturado\",\"quantity\":150,\"unit\":\"g\"},{\"id\":\"[\\\"zanahoria\\\",\\\"unidades\\\"]\",\"name\":\"zanahoria\",\"quantity\":3.75,\"unit\":\"unidades\"}]",
+          "items": [
+            {
+              "id": "[\"aceite de oliva virgen extra\",\"g\"]",
+              "name": "aceite de oliva virgen extra",
+              "quantity": 70,
+              "unit": "g",
+              "requiredQuantity": 70,
+              "override": false,
+              "bought": true,
+              "manual": false
+            },
+            {
+              "id": "[\"alcachofas cocidas escurridas\",\"unidades\"]",
+              "name": "alcachofas cocidas escurridas",
+              "quantity": 10,
+              "unit": "unidades",
+              "requiredQuantity": 10,
+              "override": false,
+              "bought": false,
+              "manual": false
+            },
+            {
+              "id": "[\"atún al natural escurrido\",\"g\"]",
+              "name": "atún al natural escurrido",
+              "quantity": 380,
+              "unit": "g",
+              "requiredQuantity": 380,
+              "override": false,
+              "bought": false,
+              "manual": false
+            },
+            {
+              "id": "[\"brotes de soja\",\"g\"]",
+              "name": "brotes de soja",
+              "quantity": 60,
+              "unit": "g",
+              "requiredQuantity": 60,
+              "override": false,
+              "bought": false,
+              "manual": false
+            },
+            {
+              "id": "[\"calabacín\",\"unidades\"]",
+              "name": "calabacín",
+              "quantity": 0.75,
+              "unit": "unidades",
+              "requiredQuantity": 0.75,
+              "override": false,
+              "bought": false,
+              "manual": false
+            },
+            {
+              "id": "[\"caldo de verduras\",\"ml\"]",
+              "name": "caldo de verduras",
+              "quantity": 250,
+              "unit": "ml",
+              "requiredQuantity": 250,
+              "override": false,
+              "bought": false,
+              "manual": false
+            },
+            {
+              "id": "[\"cardo cocido escurrido\",\"g\"]",
+              "name": "cardo cocido escurrido",
+              "quantity": 400,
+              "unit": "g",
+              "requiredQuantity": 400,
+              "override": false,
+              "bought": false,
+              "manual": false
+            },
+            {
+              "id": "[\"cebolla\",\"unidades\"]",
+              "name": "cebolla",
+              "quantity": 2.067,
+              "unit": "unidades",
+              "requiredQuantity": 2.067,
+              "override": false,
+              "bought": false,
+              "manual": false
+            },
+            {
+              "id": "[\"copos de puré de patata\",\"g\"]",
+              "name": "copos de puré de patata",
+              "quantity": 100,
+              "unit": "g",
+              "requiredQuantity": 100,
+              "override": false,
+              "bought": false,
+              "manual": false
+            },
+            {
+              "id": "[\"diente de ajo\",\"unidades\"]",
+              "name": "diente de ajo",
+              "quantity": 1,
+              "unit": "unidades",
+              "requiredQuantity": 1,
+              "override": false,
+              "bought": false,
+              "manual": false
+            },
+            {
+              "id": "[\"filetes de merluza\",\"g\"]",
+              "name": "filetes de merluza",
+              "quantity": 300,
+              "unit": "g",
+              "requiredQuantity": 300,
+              "override": false,
+              "bought": false,
+              "manual": false
+            },
+            {
+              "id": "[\"huevo\",\"unidades\"]",
+              "name": "huevo",
+              "quantity": 12,
+              "unit": "unidades",
+              "requiredQuantity": 12,
+              "override": false,
+              "bought": false,
+              "manual": false
+            },
+            {
+              "id": "[\"jamón serrano en tacos\",\"g\"]",
+              "name": "jamón serrano en tacos",
+              "quantity": 120,
+              "unit": "g",
+              "requiredQuantity": 120,
+              "override": false,
+              "bought": false,
+              "manual": false
+            },
+            {
+              "id": "[\"lechuga\",\"unidades\"]",
+              "name": "lechuga",
+              "quantity": 0.5,
+              "unit": "unidades",
+              "requiredQuantity": 0.5,
+              "override": false,
+              "bought": false,
+              "manual": false
+            },
+            {
+              "id": "[\"lentejas pardinas secas\",\"g\"]",
+              "name": "lentejas pardinas secas",
+              "quantity": 320,
+              "unit": "g",
+              "requiredQuantity": 320,
+              "override": false,
+              "bought": false,
+              "manual": false
+            },
+            {
+              "id": "[\"mayonesa\",\"g\"]",
+              "name": "mayonesa",
+              "quantity": 60,
+              "unit": "g",
+              "requiredQuantity": 60,
+              "override": false,
+              "bought": false,
+              "manual": false
+            },
+            {
+              "id": "[\"nueces\",\"g\"]",
+              "name": "nueces",
+              "quantity": 25,
+              "unit": "g",
+              "requiredQuantity": 25,
+              "override": false,
+              "bought": false,
+              "manual": false
+            },
+            {
+              "id": "[\"patata\",\"unidades\"]",
+              "name": "patata",
+              "quantity": 4,
+              "unit": "unidades",
+              "requiredQuantity": 4,
+              "override": false,
+              "bought": false,
+              "manual": false
+            },
+            {
+              "id": "[\"pechuga de pollo\",\"g\"]",
+              "name": "pechuga de pollo",
+              "quantity": 300,
+              "unit": "g",
+              "requiredQuantity": 300,
+              "override": false,
+              "bought": false,
+              "manual": false
+            },
+            {
+              "id": "[\"pepinillos\",\"g\"]",
+              "name": "pepinillos",
+              "quantity": 60,
+              "unit": "g",
+              "requiredQuantity": 60,
+              "override": false,
+              "bought": false,
+              "manual": false
+            },
+            {
+              "id": "[\"queso fresco\",\"g\"]",
+              "name": "queso fresco",
+              "quantity": 100,
+              "unit": "g",
+              "requiredQuantity": 100,
+              "override": false,
+              "bought": false,
+              "manual": false
+            },
+            {
+              "id": "[\"queso rallado\",\"g\"]",
+              "name": "queso rallado",
+              "quantity": 80,
+              "unit": "g",
+              "requiredQuantity": 80,
+              "override": false,
+              "bought": false,
+              "manual": false
+            },
+            {
+              "id": "[\"quinoa\",\"g\"]",
+              "name": "quinoa",
+              "quantity": 120,
+              "unit": "g",
+              "requiredQuantity": 120,
+              "override": false,
+              "bought": false,
+              "manual": false
+            },
+            {
+              "id": "[\"sal\",\"al gusto\"]",
+              "name": "sal",
+              "quantity": null,
+              "unit": "al gusto",
+              "requiredQuantity": null,
+              "override": false,
+              "bought": false,
+              "manual": false
+            },
+            {
+              "id": "[\"tomate\",\"unidades\"]",
+              "name": "tomate",
+              "quantity": 1,
+              "unit": "unidades",
+              "requiredQuantity": 1,
+              "override": false,
+              "bought": false,
+              "manual": false
+            },
+            {
+              "id": "[\"tomate triturado\",\"g\"]",
+              "name": "tomate triturado",
+              "quantity": 150,
+              "unit": "g",
+              "requiredQuantity": 150,
+              "override": false,
+              "bought": false,
+              "manual": false
+            },
+            {
+              "id": "[\"zanahoria\",\"unidades\"]",
+              "name": "zanahoria",
+              "quantity": 3.75,
+              "unit": "unidades",
+              "requiredQuantity": 3.75,
+              "override": false,
+              "bought": false,
+              "manual": false
+            }
+          ]
+        }
       }
     }
   }
