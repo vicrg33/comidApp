@@ -7838,7 +7838,73 @@
             "dinner": {
               "notes": "",
               "outside": false,
-              "dishes": []
+              "dishes": [
+                {
+                  "id": "2d7cde50-ac33-47f2-98e6-87254dac764b",
+                  "recipeId": "platos-20261129-tortilla-de-patata",
+                  "servings": 2,
+                  "recipe": {
+                    "id": "platos-20261129-tortilla-de-patata",
+                    "name": "Tortilla de patata",
+                    "categories": [
+                      "Huevos",
+                      "Verduras"
+                    ],
+                    "minutes": 40,
+                    "servings": 2,
+                    "kcal": 396,
+                    "macros": [
+                      16.9,
+                      35.7,
+                      47.4
+                    ],
+                    "ingredients": [
+                      {
+                        "name": "patata",
+                        "quantity": 2,
+                        "unit": "unidades"
+                      },
+                      {
+                        "name": "cebolla",
+                        "quantity": 0.667,
+                        "unit": "unidades"
+                      },
+                      {
+                        "name": "huevo",
+                        "quantity": 4,
+                        "unit": "unidades"
+                      },
+                      {
+                        "name": "aceite de oliva virgen extra",
+                        "quantity": 20,
+                        "unit": "g"
+                      },
+                      {
+                        "name": "sal",
+                        "quantity": null,
+                        "unit": "al gusto"
+                      }
+                    ],
+                    "steps": [
+                      "Cocina patata y cebolla en láminas con aceite hasta tiernas; escurre.",
+                      "Mezcla con huevo batido y cuaja la tortilla por ambos lados."
+                    ],
+                    "nutritionEstimate": {
+                      "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+                      "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. patata 360 g comestibles; cebolla 100 g comestibles; huevo 200 g comestibles; aceite de oliva virgen extra 20 g comestibles",
+                      "proteinGrams": 33.5,
+                      "carbGrams": 70.6,
+                      "fatGrams": 41.66,
+                      "residualAlcoholGrams": 0
+                    },
+                    "macrosGrams": [
+                      16.730999999999998,
+                      35.343,
+                      20.855999999999998
+                    ]
+                  }
+                }
+              ]
             }
           },
           {
