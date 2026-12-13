@@ -8078,6 +8078,66 @@
                       4.595555555555555
                     ]
                   }
+                },
+                {
+                  "id": "8389cc5f-7cdc-4140-988c-96239740bf20",
+                  "recipeId": "platos-20261129-huevos-rellenos",
+                  "servings": 2,
+                  "recipe": {
+                    "id": "platos-20261129-huevos-rellenos",
+                    "name": "Huevos rellenos",
+                    "categories": [
+                      "Huevos",
+                      "Pescados"
+                    ],
+                    "minutes": 25,
+                    "servings": 2,
+                    "kcal": 296,
+                    "macros": [
+                      30.8,
+                      1.6,
+                      67.6
+                    ],
+                    "ingredients": [
+                      {
+                        "name": "huevo",
+                        "quantity": 4,
+                        "unit": "unidades"
+                      },
+                      {
+                        "name": "atún al natural escurrido",
+                        "quantity": 80,
+                        "unit": "g"
+                      },
+                      {
+                        "name": "pepinillos",
+                        "quantity": 30,
+                        "unit": "g"
+                      },
+                      {
+                        "name": "mayonesa",
+                        "quantity": 30,
+                        "unit": "g"
+                      }
+                    ],
+                    "steps": [
+                      "Cuece los huevos 10–12 minutos, enfría y pela.",
+                      "Mezcla las yemas con atún, pepinillo picado y mayonesa; rellena las claras."
+                    ],
+                    "nutritionEstimate": {
+                      "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+                      "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. huevo 200 g comestibles; atún al natural escurrido 80 g comestibles; pepinillos 30 g comestibles; mayonesa 30 g comestibles",
+                      "proteinGrams": 45.65,
+                      "carbGrams": 2.3,
+                      "fatGrams": 44.56,
+                      "residualAlcoholGrams": 0
+                    },
+                    "macrosGrams": [
+                      22.792,
+                      1.1840000000000002,
+                      22.232888888888887
+                    ]
+                  }
                 }
               ]
             }
@@ -8152,7 +8212,127 @@
             "dinner": {
               "notes": "",
               "outside": false,
-              "dishes": []
+              "dishes": [
+                {
+                  "id": "863692e8-b8ad-4100-a796-0a20472e6dda",
+                  "recipeId": "platos-20261129-huevos-rellenos",
+                  "servings": 2,
+                  "recipe": {
+                    "id": "platos-20261129-huevos-rellenos",
+                    "name": "Huevos rellenos",
+                    "categories": [
+                      "Huevos",
+                      "Pescados"
+                    ],
+                    "minutes": 25,
+                    "servings": 2,
+                    "kcal": 296,
+                    "macros": [
+                      30.8,
+                      1.6,
+                      67.6
+                    ],
+                    "ingredients": [
+                      {
+                        "name": "huevo",
+                        "quantity": 4,
+                        "unit": "unidades"
+                      },
+                      {
+                        "name": "atún al natural escurrido",
+                        "quantity": 80,
+                        "unit": "g"
+                      },
+                      {
+                        "name": "pepinillos",
+                        "quantity": 30,
+                        "unit": "g"
+                      },
+                      {
+                        "name": "mayonesa",
+                        "quantity": 30,
+                        "unit": "g"
+                      }
+                    ],
+                    "steps": [
+                      "Cuece los huevos 10–12 minutos, enfría y pela.",
+                      "Mezcla las yemas con atún, pepinillo picado y mayonesa; rellena las claras."
+                    ],
+                    "nutritionEstimate": {
+                      "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+                      "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. huevo 200 g comestibles; atún al natural escurrido 80 g comestibles; pepinillos 30 g comestibles; mayonesa 30 g comestibles",
+                      "proteinGrams": 45.65,
+                      "carbGrams": 2.3,
+                      "fatGrams": 44.56,
+                      "residualAlcoholGrams": 0
+                    },
+                    "macrosGrams": [
+                      22.792,
+                      1.1840000000000002,
+                      22.232888888888887
+                    ]
+                  }
+                },
+                {
+                  "id": "7310622d-6046-4e14-9525-7ee64d2dd202",
+                  "recipeId": "platos-20261129-alcachofas-con-jamon",
+                  "servings": 2,
+                  "recipe": {
+                    "id": "platos-20261129-alcachofas-con-jamon",
+                    "name": "Alcachofas con jamón",
+                    "categories": [
+                      "Carnes",
+                      "Verduras"
+                    ],
+                    "minutes": 20,
+                    "servings": 2,
+                    "kcal": 187,
+                    "macros": [
+                      30.2,
+                      22.6,
+                      47.2
+                    ],
+                    "ingredients": [
+                      {
+                        "name": "alcachofas cocidas escurridas",
+                        "quantity": 10,
+                        "unit": "unidades"
+                      },
+                      {
+                        "name": "jamón serrano en tacos",
+                        "quantity": 60,
+                        "unit": "g"
+                      },
+                      {
+                        "name": "diente de ajo",
+                        "quantity": 1,
+                        "unit": "unidades"
+                      },
+                      {
+                        "name": "aceite de oliva virgen extra",
+                        "quantity": 10,
+                        "unit": "g"
+                      }
+                    ],
+                    "steps": [
+                      "Sofríe el ajo picado con el aceite. Añade las alcachofas y el jamón y cocina 5–7 minutos."
+                    ],
+                    "nutritionEstimate": {
+                      "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+                      "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. alcachofas cocidas escurridas 400 g comestibles; jamón serrano en tacos 60 g comestibles; diente de ajo 3 g comestibles; aceite de oliva virgen extra 10 g comestibles",
+                      "proteinGrams": 28.19,
+                      "carbGrams": 21.14,
+                      "fatGrams": 19.62,
+                      "residualAlcoholGrams": 0
+                    },
+                    "macrosGrams": [
+                      14.1185,
+                      10.5655,
+                      9.80711111111111
+                    ]
+                  }
+                }
+              ]
             }
           },
           {
