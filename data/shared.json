@@ -8575,7 +8575,7 @@
               "unit": "ml",
               "requiredQuantity": 250,
               "override": false,
-              "bought": false,
+              "bought": true,
               "manual": false
             },
             {
@@ -8715,7 +8715,7 @@
               "unit": "g",
               "requiredQuantity": 60,
               "override": false,
-              "bought": false,
+              "bought": true,
               "manual": false
             },
             {
@@ -8725,7 +8725,7 @@
               "unit": "g",
               "requiredQuantity": 100,
               "override": false,
-              "bought": false,
+              "bought": true,
               "manual": false
             },
             {
@@ -8735,7 +8735,7 @@
               "unit": "g",
               "requiredQuantity": 80,
               "override": false,
-              "bought": false,
+              "bought": true,
               "manual": false
             },
             {
@@ -8745,7 +8745,7 @@
               "unit": "g",
               "requiredQuantity": 120,
               "override": false,
-              "bought": false,
+              "bought": true,
               "manual": false
             },
             {
@@ -8755,7 +8755,7 @@
               "unit": "al gusto",
               "requiredQuantity": null,
               "override": false,
-              "bought": false,
+              "bought": true,
               "manual": false
             },
             {
@@ -8765,7 +8765,7 @@
               "unit": "unidades",
               "requiredQuantity": 1,
               "override": false,
-              "bought": false,
+              "bought": true,
               "manual": false
             },
             {
@@ -8775,7 +8775,7 @@
               "unit": "g",
               "requiredQuantity": 150,
               "override": false,
-              "bought": false,
+              "bought": true,
               "manual": false
             },
             {
@@ -8785,10 +8785,103 @@
               "unit": "unidades",
               "requiredQuantity": 3.75,
               "override": false,
-              "bought": false,
+              "bought": true,
               "manual": false
             }
           ]
+        }
+      },
+      "2026-12-21": {
+        "days": [
+          {
+            "lunch": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            },
+            "dinner": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            }
+          },
+          {
+            "lunch": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            },
+            "dinner": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            }
+          },
+          {
+            "lunch": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            },
+            "dinner": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            }
+          },
+          {
+            "lunch": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            },
+            "dinner": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            }
+          },
+          {
+            "lunch": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            },
+            "dinner": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            }
+          },
+          {
+            "lunch": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            },
+            "dinner": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            }
+          },
+          {
+            "lunch": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            },
+            "dinner": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            }
+          }
+        ],
+        "shopping": {
+          "schemaVersion": 1,
+          "signature": "[]",
+          "items": []
         }
       }
     }
