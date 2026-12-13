@@ -7700,6 +7700,168 @@
             }
           ]
         }
+      },
+      "2026-12-14": {
+        "days": [
+          {
+            "lunch": {
+              "notes": "",
+              "outside": false,
+              "dishes": [
+                {
+                  "id": "01b08ec3-d68b-46bb-bcd1-78716fab651d",
+                  "recipeId": "platos-20261129-ensalada",
+                  "servings": 2,
+                  "recipe": {
+                    "id": "platos-20261129-ensalada",
+                    "name": "Ensalada",
+                    "isPreparedMeal": false,
+                    "minutes": 10,
+                    "servings": 2,
+                    "kcal": 226.565,
+                    "macrosGrams": [
+                      18.075,
+                      7.55,
+                      13.785
+                    ],
+                    "categories": [
+                      "Verduras",
+                      "Ensaladas"
+                    ],
+                    "ingredients": [
+                      {
+                        "name": "lechuga",
+                        "quantity": 0.5,
+                        "unit": "unidades"
+                      },
+                      {
+                        "name": "tomate",
+                        "quantity": 1,
+                        "unit": "unidades"
+                      },
+                      {
+                        "name": "atún al natural escurrido",
+                        "quantity": 60,
+                        "unit": "g"
+                      },
+                      {
+                        "name": "queso fresco",
+                        "quantity": 100,
+                        "unit": "g"
+                      },
+                      {
+                        "name": "nueces",
+                        "quantity": 25,
+                        "unit": "g"
+                      },
+                      {
+                        "name": "brotes de soja",
+                        "quantity": 60,
+                        "unit": "g"
+                      }
+                    ],
+                    "steps": [
+                      "Lava y corta la lechuga y el tomate.",
+                      "Escurre una lata de atún al natural, corta el queso fresco en dados y trocea las nueces.",
+                      "Saltea los brotes de soja, deja que se templen y mézclalos con el resto."
+                    ],
+                    "macros": [
+                      31.9,
+                      13.3,
+                      54.8
+                    ],
+                    "nutritionEstimate": {
+                      "method": "Estimación con valores genéricos por ingrediente. Energía calculada con factores 4/4/9.",
+                      "assumptions": "Para dos raciones: media lechuga (150 g comestibles), un tomate (150 g comestibles), una lata de atún al natural (60 g escurridos), queso fresco 100 g, nueces 25 g y brotes de soja 60 g.",
+                      "proteinGrams": 36.15,
+                      "carbGrams": 15.1,
+                      "fatGrams": 27.57,
+                      "residualAlcoholGrams": 0
+                    }
+                  }
+                }
+              ]
+            },
+            "dinner": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            }
+          },
+          {
+            "lunch": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            },
+            "dinner": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            }
+          },
+          {
+            "lunch": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            },
+            "dinner": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            }
+          },
+          {
+            "lunch": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            },
+            "dinner": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            }
+          },
+          {
+            "lunch": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            },
+            "dinner": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            }
+          },
+          {
+            "lunch": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            },
+            "dinner": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            }
+          },
+          {
+            "lunch": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            },
+            "dinner": {
+              "notes": "",
+              "outside": false,
+              "dishes": []
+            }
+          }
+        ],
+        "shopping": null
       }
     }
   }
