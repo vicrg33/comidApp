@@ -8029,7 +8029,57 @@
             "dinner": {
               "notes": "",
               "outside": false,
-              "dishes": []
+              "dishes": [
+                {
+                  "id": "d129a3d9-7184-4e70-9973-7d8475f4088c",
+                  "recipeId": "platos-20261129-cardo-con-jamon",
+                  "servings": 2,
+                  "recipe": {
+                    "id": "platos-20261129-cardo-con-jamon",
+                    "name": "Cardo con jamón",
+                    "categories": [
+                      "Carnes",
+                      "Verduras"
+                    ],
+                    "minutes": 10,
+                    "servings": 2,
+                    "kcal": 110,
+                    "macros": [
+                      40,
+                      22.4,
+                      37.6
+                    ],
+                    "ingredients": [
+                      {
+                        "name": "cardo cocido escurrido",
+                        "quantity": 400,
+                        "unit": "g"
+                      },
+                      {
+                        "name": "jamón serrano en tacos",
+                        "quantity": 60,
+                        "unit": "g"
+                      }
+                    ],
+                    "steps": [
+                      "Calienta el cardo escurrido en una sartén y añade el jamón. Cocina unos minutos."
+                    ],
+                    "nutritionEstimate": {
+                      "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
+                      "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. cardo cocido escurrido 400 g comestibles; jamón serrano en tacos 60 g comestibles",
+                      "proteinGrams": 22,
+                      "carbGrams": 12.3,
+                      "fatGrams": 9.2,
+                      "residualAlcoholGrams": 0
+                    },
+                    "macrosGrams": [
+                      11,
+                      6.16,
+                      4.595555555555555
+                    ]
+                  }
+                }
+              ]
             }
           },
           {
