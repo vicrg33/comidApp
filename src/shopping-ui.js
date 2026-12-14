@@ -1,5 +1,5 @@
 import { units } from './recipes.js';
-import { generate, manualItem, editQuantity, restoreQuantity, formatAmount, sortedItems, signature, shareText } from './shopping.js';
+import { aggregate, generate, manualItem, editQuantity, restoreQuantity, formatAmount, sortedItems, signature, shareText } from './shopping.js';
 
 const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const errorBox='<p data-shopping-error class="form-error" role="alert" tabindex="-1"></p>';
@@ -27,6 +27,11 @@ export function createShopping({content,dialog,openDialog,heading,state,planner}
     openDialog('Compartir la compra',`${errorBox}<label class="category-choice"><input type="checkbox" data-share-all> Incluir también los comprados</label><label class="search-label">Texto para compartir<textarea data-share-text rows="10" readonly></textarea></label><div class="dialog-actions"><button class="primary-button" data-native-share>Compartir</button><button class="secondary-button" data-copy-share>Copiar texto</button><a class="secondary-button" data-whatsapp target="_blank" rel="noopener noreferrer">Abrir WhatsApp</a></div><p class="muted small">Si copiar no está disponible, selecciona el texto y cópialo manualmente.</p>`);
     updateShare();
   }
+  function chooseProducts() {
+    const products=aggregate(week());
+    const rows=products.map(item=>`<label class="selector-item"><input type="checkbox" name="product" value="${esc(item.id)}"><span>${esc(item.name)} · ${esc(formatAmount(item.quantity,item.unit))}</span></label>`).join('');
+    openDialog('Generar lista',`<form data-shopping-selection>${errorBox}<p class="muted small">Elige qué ingredientes del menú quieres añadir.</p><div class="selector-list shopping-selector">${rows||'<p class="empty-state">El menú no tiene ingredientes para añadir.</p>'}</div><div class="dialog-actions"><button class="primary-button" type="submit">Añadir seleccionados</button><button class="secondary-button" type="button" data-close>Cancelar</button></div></form>`);
+  }
   function updateShare() {
     try {
       const text=shareText(week().shopping,`Semana del ${label()}`,dialog.querySelector('[data-share-all]').checked);
@@ -41,7 +46,7 @@ export function createShopping({content,dialog,openDialog,heading,state,planner}
   document.addEventListener('click',async event=>{
     const b=event.target.closest('button');if(!b)return;
     try {
-      if(b.hasAttribute('data-shopping-generate')) {change(w=>w.shopping=generate(w,w.shopping));render();}
+      if(b.hasAttribute('data-shopping-generate')) chooseProducts();
       else if(b.hasAttribute('data-shopping-clear'))openDialog('Borrar lista de la compra',`${errorBox}<p>¿Borrar todos los productos de esta semana, incluidos los añadidos manualmente? El menú se conserva y podrás volver a generar sus ingredientes.</p><div class="dialog-actions"><button class="danger-button" data-shopping-confirm-clear>Borrar lista</button><button class="secondary-button" data-close>Cancelar</button></div>`);
       else if(b.hasAttribute('data-shopping-confirm-clear')) {change(w=>w.shopping=null);dialog.close();render();}
       else if(b.hasAttribute('data-shopping-add'))edit();
@@ -89,6 +94,15 @@ export function createShopping({content,dialog,openDialog,heading,state,planner}
     }
   });
   document.addEventListener('submit',event=>{
+    const selection=event.target;
+    if(selection.matches('[data-shopping-selection]')) {
+      event.preventDefault();
+      try {
+        const selectedIds=new Set(new FormData(selection).getAll('product'));
+        change(w=>w.shopping=generate(w,w.shopping,selectedIds));dialog.close();render();
+      } catch(error){fail(error);}
+      return;
+    }
     const form=event.target;if(!form.matches('[data-shopping-form]'))return;event.preventDefault();
     try {
       const v=new FormData(form),field=form.elements.quantity,unit=v.get('unit');

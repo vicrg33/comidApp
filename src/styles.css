@@ -204,6 +204,7 @@ dialog::backdrop { background: #24341c66; }
 .steps { padding-left: 24px; }
 .steps li { padding: 4px 0 4px 4px; font-size: .9rem; }
 .selector-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: start; gap: 6px; flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 4px 2px 10px; }
+.shopping-selector { max-height: min(52vh, 420px); }
 .menu-select-form { display: flex; flex-direction: column; min-height: 0; max-height: min(46dvh, 430px); }
 .selector-item { display: flex; align-items: center; gap: 8px; min-width: 0; min-height: 42px; background: var(--background); border-radius: 8px; padding: 7px 8px; margin: 0; font-size: .78rem; line-height: 1.2; }
 .selector-item input { flex: 0 0 18px; width: 18px; height: 18px; margin: 0; }

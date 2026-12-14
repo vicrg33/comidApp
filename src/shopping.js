@@ -24,9 +24,9 @@ export function aggregate(week) {
   return [...rows.values()].sort((a,b)=>a.name.localeCompare(b.name,'es')||a.unit.localeCompare(b.unit,'es'));
 }
 export const signature = week => JSON.stringify(aggregate(week));
-export function generate(week, previous = null) {
+export function generate(week, previous = null, selectedIds = null) {
   const required=aggregate(week);
-  const items=required.map(row=>{
+  const items=required.filter(row=>selectedIds===null||selectedIds.has(row.id)).map(row=>{
     const old=previous?.items.find(item=>!item.manual&&item.id===row.id);
     return {...row,requiredQuantity:row.quantity,override:false,bought:!!old?.bought&&same(old.requiredQuantity,row.quantity)&&same(old.quantity,row.quantity),manual:false};
   });
