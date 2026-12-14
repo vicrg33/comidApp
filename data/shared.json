@@ -8565,7 +8565,7 @@
               "unit": "unidades",
               "requiredQuantity": 0.75,
               "override": false,
-              "bought": false,
+              "bought": true,
               "manual": false
             },
             {
