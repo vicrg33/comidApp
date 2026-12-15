@@ -8148,62 +8148,66 @@
               "outside": false,
               "dishes": [
                 {
-                  "id": "3d1ca638-1ae6-4f73-a0bf-a8e98899758b",
-                  "recipeId": "platos-20261129-pastel-de-atun-y-pure-de-patata",
+                  "id": "1c7d64ef-2fa2-4737-bf3d-59cf01d9d519",
+                  "recipeId": "platos-20261129-lentejas",
                   "servings": 2,
                   "recipe": {
-                    "id": "platos-20261129-pastel-de-atun-y-pure-de-patata",
-                    "name": "Pastel de atún y puré de patata",
+                    "id": "platos-20261129-lentejas",
+                    "name": "Lentejas",
                     "categories": [
-                      "Pescados",
-                      "Verduras"
+                      "Legumbres"
                     ],
-                    "minutes": 30,
+                    "minutes": 40,
                     "servings": 2,
-                    "kcal": 415,
+                    "kcal": 399,
                     "macros": [
-                      33.5,
-                      39.1,
-                      27.4
+                      21.9,
+                      63.6,
+                      14.5
                     ],
                     "ingredients": [
                       {
-                        "name": "copos de puré de patata",
-                        "quantity": 100,
-                        "unit": "g"
-                      },
-                      {
-                        "name": "atún al natural escurrido",
+                        "name": "lentejas pardinas secas",
                         "quantity": 160,
                         "unit": "g"
                       },
                       {
-                        "name": "tomate triturado",
-                        "quantity": 150,
-                        "unit": "g"
+                        "name": "zanahoria",
+                        "quantity": 1.25,
+                        "unit": "unidades"
                       },
                       {
-                        "name": "queso rallado",
-                        "quantity": 80,
+                        "name": "patata",
+                        "quantity": 1,
+                        "unit": "unidades"
+                      },
+                      {
+                        "name": "cebolla",
+                        "quantity": 0.5,
+                        "unit": "unidades"
+                      },
+                      {
+                        "name": "aceite de oliva virgen extra",
+                        "quantity": 10,
                         "unit": "g"
                       }
                     ],
                     "steps": [
-                      "Prepara el puré según el envase.",
-                      "Mezcla el atún escurrido con el tomate y calienta. Ponlo sobre el puré, cubre con queso y gratina a 200 °C unos 10 minutos."
+                      "Enjuaga las lentejas. Ponlas en una olla con la zanahoria, patata y cebolla troceadas, el aceite y agua.",
+                      "Cuece unos 35 minutos a fuego suave, hasta que estén tiernas."
                     ],
                     "nutritionEstimate": {
                       "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
-                      "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. copos de puré de patata 100 g comestibles; atún al natural escurrido 160 g comestibles; tomate triturado 150 g comestibles; queso rallado 80 g comestibles",
-                      "proteinGrams": 69.5,
-                      "carbGrams": 81.05,
-                      "fatGrams": 25.3,
+                      "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. lentejas pardinas secas 160 g comestibles; zanahoria 100 g comestibles; patata 180 g comestibles; cebolla 75 g comestibles; aceite de oliva virgen extra 10 g comestibles",
+                      "proteinGrams": 43.73,
+                      "carbGrams": 126.8,
+                      "fatGrams": 12.86,
                       "residualAlcoholGrams": 0
                     },
                     "macrosGrams": [
-                      34.75625,
-                      40.56625,
-                      12.634444444444444
+                      21.845249999999997,
+                      63.441,
+                      6.428333333333334
                     ]
                   }
                 }
@@ -8341,66 +8345,62 @@
               "outside": false,
               "dishes": [
                 {
-                  "id": "285ebd46-bee5-4143-bd20-8d058fb87315",
-                  "recipeId": "platos-20261129-lentejas",
+                  "id": "e0a47e6e-6db2-438a-bb1c-8781d6c3911f",
+                  "recipeId": "platos-20261129-pastel-de-atun-y-pure-de-patata",
                   "servings": 2,
                   "recipe": {
-                    "id": "platos-20261129-lentejas",
-                    "name": "Lentejas",
+                    "id": "platos-20261129-pastel-de-atun-y-pure-de-patata",
+                    "name": "Pastel de atún y puré de patata",
                     "categories": [
-                      "Legumbres"
+                      "Pescados",
+                      "Verduras"
                     ],
-                    "minutes": 40,
+                    "minutes": 30,
                     "servings": 2,
-                    "kcal": 399,
+                    "kcal": 415,
                     "macros": [
-                      21.9,
-                      63.6,
-                      14.5
+                      33.5,
+                      39.1,
+                      27.4
                     ],
                     "ingredients": [
                       {
-                        "name": "lentejas pardinas secas",
+                        "name": "copos de puré de patata",
+                        "quantity": 100,
+                        "unit": "g"
+                      },
+                      {
+                        "name": "atún al natural escurrido",
                         "quantity": 160,
                         "unit": "g"
                       },
                       {
-                        "name": "zanahoria",
-                        "quantity": 1.25,
-                        "unit": "unidades"
+                        "name": "tomate triturado",
+                        "quantity": 150,
+                        "unit": "g"
                       },
                       {
-                        "name": "patata",
-                        "quantity": 1,
-                        "unit": "unidades"
-                      },
-                      {
-                        "name": "cebolla",
-                        "quantity": 0.5,
-                        "unit": "unidades"
-                      },
-                      {
-                        "name": "aceite de oliva virgen extra",
-                        "quantity": 10,
+                        "name": "queso rallado",
+                        "quantity": 80,
                         "unit": "g"
                       }
                     ],
                     "steps": [
-                      "Enjuaga las lentejas. Ponlas en una olla con la zanahoria, patata y cebolla troceadas, el aceite y agua.",
-                      "Cuece unos 35 minutos a fuego suave, hasta que estén tiernas."
+                      "Prepara el puré según el envase.",
+                      "Mezcla el atún escurrido con el tomate y calienta. Ponlo sobre el puré, cubre con queso y gratina a 200 °C unos 10 minutos."
                     ],
                     "nutritionEstimate": {
                       "method": "Estimación por ingredientes y pesos comestibles. Energía de proteínas, hidratos, grasas y alcohol residual.",
-                      "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. lentejas pardinas secas 160 g comestibles; zanahoria 100 g comestibles; patata 180 g comestibles; cebolla 75 g comestibles; aceite de oliva virgen extra 10 g comestibles",
-                      "proteinGrams": 43.73,
-                      "carbGrams": 126.8,
-                      "fatGrams": 12.86,
+                      "assumptions": "Pesos unitarios aproximados. Verduras en crudo salvo conserva o indicación expresa. Aceites 0,92 g/ml. Mejillones con concha: 25 % comestible. Pollo con hueso: 70 % comestible. Aceite de fritura indicado como cantidad retenida. Vino y cerveza: alcohol residual genérico. copos de puré de patata 100 g comestibles; atún al natural escurrido 160 g comestibles; tomate triturado 150 g comestibles; queso rallado 80 g comestibles",
+                      "proteinGrams": 69.5,
+                      "carbGrams": 81.05,
+                      "fatGrams": 25.3,
                       "residualAlcoholGrams": 0
                     },
                     "macrosGrams": [
-                      21.845249999999997,
-                      63.441,
-                      6.428333333333334
+                      34.75625,
+                      40.56625,
+                      12.634444444444444
                     ]
                   }
                 }
