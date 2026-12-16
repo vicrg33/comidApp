@@ -4,6 +4,83 @@
     "schemaVersion": 1,
     "recipes": [
       {
+        "id": "platos-20261216-cardo-con-salsa-de-anacardos",
+        "name": "Cardo con salsa de anacardos",
+        "isPreparedMeal": false,
+        "minutes": 25,
+        "servings": 1,
+        "kcal": 188,
+        "macrosGrams": [
+          5.483,
+          18.24,
+          10.3
+        ],
+        "categories": [
+          "Verduras"
+        ],
+        "ingredients": [
+          {
+            "name": "cardo cocido escurrido",
+            "quantity": 180,
+            "unit": "g"
+          },
+          {
+            "name": "cebolla",
+            "quantity": 100,
+            "unit": "g"
+          },
+          {
+            "name": "anacardos",
+            "quantity": 10,
+            "unit": "g"
+          },
+          {
+            "name": "leche entera",
+            "quantity": 10,
+            "unit": "g"
+          },
+          {
+            "name": "harina de garbanzo",
+            "quantity": 5,
+            "unit": "g"
+          },
+          {
+            "name": "diente de ajo",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "pimienta negra",
+            "quantity": null,
+            "unit": "al gusto"
+          },
+          {
+            "name": "aceite de oliva virgen extra",
+            "quantity": 5,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Pica el ajo y media cebolla grande (unos 100 g). Póchalos a fuego bajo con el aceite de oliva hasta que la cebolla esté casi transparente.",
+          "Añade la harina de garbanzo y remueve a fuego bajo para que no se queme.",
+          "Vierte poco a poco parte del líquido del bote de cardo y un chorrito de leche. Remueve hasta que espese y ajusta la textura con más líquido del bote o leche. Puedes usar bebida vegetal.",
+          "Pica los anacardos en un mortero e incorpóralos a la salsa. Añade el cardo y cocina a fuego lento durante 10 minutos. Termina con pimienta negra al gusto."
+        ],
+        "macros": [
+          11.7,
+          38.9,
+          49.4
+        ],
+        "nutritionEstimate": {
+          "method": "Estimación por ingredientes y pesos comestibles. Energía calculada con factores 4/4/9.",
+          "assumptions": "Para una ración: 180 g de cardo escurrido, 100 g de cebolla, 10 g de anacardos, 10 g de leche entera, 5 g de harina de garbanzo, un diente de ajo de 2 g, 5 g de AOVE y aproximadamente 1 g de pimienta. El líquido del bote no se contabiliza aparte. Para el cardo se usa como referencia la ficha de cardo en conserva de Cazalen.",
+          "proteinGrams": 5.483,
+          "carbGrams": 18.24,
+          "fatGrams": 10.3,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
         "id": "recipebox-20261129-f49178ce8931",
         "name": "Alubias con setas",
         "categories": [
