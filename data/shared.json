@@ -8602,7 +8602,7 @@
               "unit": "g",
               "requiredQuantity": 60,
               "override": false,
-              "bought": false,
+              "bought": true,
               "manual": false
             },
             {
@@ -8612,7 +8612,7 @@
               "unit": "g",
               "requiredQuantity": 300,
               "override": false,
-              "bought": false,
+              "bought": true,
               "manual": false
             }
           ]
