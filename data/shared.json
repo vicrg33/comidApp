@@ -8708,7 +8708,18 @@
         "shopping": {
           "schemaVersion": 1,
           "signature": "[]",
-          "items": []
+          "items": [
+            {
+              "id": "4a496728-dfea-4156-8fd8-69ebd25933dd",
+              "name": "Cápsulas de cafe",
+              "quantity": null,
+              "unit": "al gusto",
+              "requiredQuantity": null,
+              "manual": true,
+              "override": false,
+              "bought": false
+            }
+          ]
         }
       }
     }
