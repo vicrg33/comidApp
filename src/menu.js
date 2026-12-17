@@ -53,6 +53,38 @@ export function pruneWeeks(data, now = new Date()) {
   for(const key of Object.keys(data.weeks)) if(key<oldest) delete data.weeks[key];
   return data;
 }
+
+function carryPendingShopping(data, currentKey) {
+  const earlierWeeks = Object.keys(data.weeks).filter(key => key < currentKey).sort().reverse();
+  const currentShopping = data.weeks[currentKey]?.shopping;
+  const seen = new Set(currentShopping?.items.map(item => item.id));
+  const pending = [];
+  let changed = false;
+
+  for (const key of earlierWeeks) {
+    const shopping = data.weeks[key].shopping;
+    if (!shopping) continue;
+
+    // Keep the latest version of each product and remove items once carried over.
+    shopping.items = shopping.items.filter(item => {
+      if (!item.manual) return true;
+      const alreadySeen = seen.has(item.id);
+      seen.add(item.id);
+      if (item.bought) return true;
+      if (!alreadySeen) pending.push(item);
+      changed = true;
+      return false;
+    });
+  }
+
+  if (pending.length) {
+    const currentWeek = data.weeks[currentKey] ??= emptyWeek();
+    currentWeek.shopping ??= { schemaVersion: 1, signature: '', items: [] };
+    currentWeek.shopping.items.push(...pending);
+  }
+  return changed;
+}
+
 export function validateMenuState(value) {
     if(!value || value.schemaVersion!==1 || (value.defaultPeople!==undefined&&(!Number.isInteger(value.defaultPeople)||value.defaultPeople<1)) || !value.weeks || typeof value.weeks!=='object' || Array.isArray(value.weeks)) throw new Error('El menú local tiene un formato no reconocido. No se ha sobrescrito.');
     for(const [key,week] of Object.entries(value.weeks)) {
@@ -85,14 +117,29 @@ export function openMenuStore(storage, now = () => new Date()) {
   let data=raw ? JSON.parse(raw) : {schemaVersion:1, weeks:{}};
   validateMenuState(data);
   data=normalizeMenuState(data);
-  function write(next) {
+  let refreshedWeek;
+  function save(candidate) {
     if(storage.getItem(key)!==raw) throw new Error('Otra pestaña ha cambiado el menú. Recarga antes de guardar.');
-    const candidate=pruneWeeks(structuredClone(next),now());
     validateMenuState(candidate);
     const normalized=normalizeMenuState(candidate),serialized=JSON.stringify(normalized);
     storage.setItem(key,serialized); raw=serialized; data=normalized;globalThis.dispatchEvent?.(new Event('nuestro-menu:change'));
   }
-  const cleaned=pruneWeeks(structuredClone(data),now());
-  if(Object.keys(cleaned.weeks).length!==Object.keys(data.weeks).length) write(cleaned);
-  return { read:()=>structuredClone(data), write };
+  function write(next) {
+    const date=now();
+    const candidate=structuredClone(next);
+    carryPendingShopping(candidate,weekKey(0,date));
+    save(pruneWeeks(candidate,date));
+  }
+  function refreshWeeks() {
+    const date=now();
+    const currentKey=weekKey(0,date);
+    if(refreshedWeek===currentKey) return;
+    const candidate=structuredClone(data);
+    const carried=carryPendingShopping(candidate,currentKey);
+    pruneWeeks(candidate,date);
+    if(carried||Object.keys(candidate.weeks).length!==Object.keys(data.weeks).length) save(candidate);
+    refreshedWeek=currentKey;
+  }
+  refreshWeeks();
+  return { read:()=>{refreshWeeks();return structuredClone(data);}, write };
 }
