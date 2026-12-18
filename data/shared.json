@@ -7744,38 +7744,7 @@
         "shopping": {
           "schemaVersion": 1,
           "signature": "",
-          "items": [
-            {
-              "id": "6d140278-50f6-475f-95b9-db52762c6aa1",
-              "name": "Sal",
-              "quantity": null,
-              "unit": "al gusto",
-              "requiredQuantity": null,
-              "manual": true,
-              "override": false,
-              "bought": false
-            },
-            {
-              "id": "0606ae55-2b7e-4641-a21b-d720328f5889",
-              "name": "Leche",
-              "quantity": null,
-              "unit": "al gusto",
-              "requiredQuantity": null,
-              "manual": true,
-              "override": false,
-              "bought": false
-            },
-            {
-              "id": "e6a91877-8409-4864-9006-21d9d7637f4c",
-              "name": "Cápsulas café",
-              "quantity": null,
-              "unit": "al gusto",
-              "requiredQuantity": null,
-              "manual": true,
-              "override": false,
-              "bought": false
-            }
-          ]
+          "items": []
         }
       },
       "2026-12-14": {
@@ -8614,6 +8583,36 @@
               "override": false,
               "bought": true,
               "manual": false
+            },
+            {
+              "id": "6d140278-50f6-475f-95b9-db52762c6aa1",
+              "name": "Sal",
+              "quantity": null,
+              "unit": "al gusto",
+              "requiredQuantity": null,
+              "manual": true,
+              "override": false,
+              "bought": false
+            },
+            {
+              "id": "0606ae55-2b7e-4641-a21b-d720328f5889",
+              "name": "Leche",
+              "quantity": null,
+              "unit": "al gusto",
+              "requiredQuantity": null,
+              "manual": true,
+              "override": false,
+              "bought": false
+            },
+            {
+              "id": "e6a91877-8409-4864-9006-21d9d7637f4c",
+              "name": "Cápsulas café",
+              "quantity": null,
+              "unit": "al gusto",
+              "requiredQuantity": null,
+              "manual": true,
+              "override": false,
+              "bought": false
             }
           ]
         }
