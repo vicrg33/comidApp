@@ -8686,7 +8686,7 @@
               "requiredQuantity": null,
               "manual": true,
               "override": false,
-              "bought": false
+              "bought": true
             },
             {
               "id": "ec617d5e-71c0-4e51-abb4-2c2fe4e0f3e4",
@@ -8721,6 +8721,16 @@
             {
               "id": "e6a91877-8409-4864-9006-21d9d7637f4c",
               "name": "Cápsulas café",
+              "quantity": null,
+              "unit": "al gusto",
+              "requiredQuantity": null,
+              "manual": true,
+              "override": false,
+              "bought": false
+            },
+            {
+              "id": "0f9f7c48-c947-4e1a-90ff-ae17ee6c2baf",
+              "name": "Crunchis",
               "quantity": null,
               "unit": "al gusto",
               "requiredQuantity": null,
