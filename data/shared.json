@@ -8716,7 +8716,7 @@
               "requiredQuantity": null,
               "manual": true,
               "override": false,
-              "bought": false
+              "bought": true
             },
             {
               "id": "e6a91877-8409-4864-9006-21d9d7637f4c",
@@ -8741,6 +8741,16 @@
             {
               "id": "f492d7be-db6a-4151-a949-d3ed649dc621",
               "name": "Papel higiénico",
+              "quantity": null,
+              "unit": "al gusto",
+              "requiredQuantity": null,
+              "manual": true,
+              "override": false,
+              "bought": false
+            },
+            {
+              "id": "1332e31e-8efa-4876-9cf0-7cf029800dee",
+              "name": "Leche avena",
               "quantity": null,
               "unit": "al gusto",
               "requiredQuantity": null,
