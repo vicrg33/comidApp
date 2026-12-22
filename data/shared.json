@@ -8737,6 +8737,16 @@
               "manual": true,
               "override": false,
               "bought": false
+            },
+            {
+              "id": "f492d7be-db6a-4151-a949-d3ed649dc621",
+              "name": "Papel higiénico",
+              "quantity": null,
+              "unit": "al gusto",
+              "requiredQuantity": null,
+              "manual": true,
+              "override": false,
+              "bought": false
             }
           ]
         }
