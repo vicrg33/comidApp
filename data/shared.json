@@ -4,6 +4,78 @@
     "schemaVersion": 1,
     "recipes": [
       {
+        "id": "platos-20261222-menestra-con-champinones-y-jamon",
+        "name": "Menestra con champiñones y jamón",
+        "isPreparedMeal": false,
+        "minutes": 30,
+        "servings": 2,
+        "kcal": 264,
+        "macrosGrams": [
+          17.315,
+          37.475,
+          4.995
+        ],
+        "categories": [
+          "Verduras"
+        ],
+        "ingredients": [
+          {
+            "name": "patata",
+            "quantity": 300,
+            "unit": "g"
+          },
+          {
+            "name": "zanahoria",
+            "quantity": 120,
+            "unit": "g"
+          },
+          {
+            "name": "judías verdes",
+            "quantity": 200,
+            "unit": "g"
+          },
+          {
+            "name": "espinacas",
+            "quantity": 50,
+            "unit": "g"
+          },
+          {
+            "name": "hueso de jamón",
+            "quantity": 1,
+            "unit": "unidades"
+          },
+          {
+            "name": "champiñones",
+            "quantity": 150,
+            "unit": "g"
+          },
+          {
+            "name": "jamón serrano en tacos",
+            "quantity": 60,
+            "unit": "g"
+          }
+        ],
+        "steps": [
+          "Pela las patatas y las zanahorias y córtalas en trozos. Quita las puntas de las judías verdes y trocéalas. Lava las espinacas y limpia y corta los champiñones.",
+          "Cubre el hueso de jamón con agua en una olla y lleva a ebullición. Añade las patatas, las zanahorias y las judías verdes y cuece a fuego medio hasta que estén tiernas. Incorpora las espinacas en los últimos dos minutos.",
+          "Mientras se cuecen las verduras, saltea los champiñones en una sartén y resérvalos. Dora aparte los tacos de jamón en la sartén.",
+          "Retira el hueso y escurre casi todo el caldo. Añade los champiñones y los tacos de jamón, mezcla con cuidado y sirve."
+        ],
+        "macros": [
+          26.2,
+          56.8,
+          17
+        ],
+        "nutritionEstimate": {
+          "method": "Estimación con los valores genéricos del recetario por peso comestible. Energía calculada con factores 4/4/9.",
+          "assumptions": "Cantidades orientativas para dos raciones: 300 g de patata, 120 g de zanahoria, 200 g de judías verdes, 50 g de espinacas, 150 g de champiñones y 60 g de jamón serrano en tacos. No se ha supuesto aceite añadido ni se ha contabilizado el aporte del hueso de jamón y del caldo de cocción.",
+          "proteinGrams": 34.63,
+          "carbGrams": 74.95,
+          "fatGrams": 9.99,
+          "residualAlcoholGrams": 0
+        }
+      },
+      {
         "id": "platos-20261216-cardo-con-salsa-de-anacardos",
         "name": "Cardo con salsa de anacardos",
         "isPreparedMeal": false,
@@ -46,8 +118,8 @@
           },
           {
             "name": "diente de ajo",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 2,
+            "unit": "g"
           },
           {
             "name": "pimienta negra",
@@ -103,13 +175,13 @@
           },
           {
             "name": "cebolla",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 150,
+            "unit": "g"
           },
           {
             "name": "diente de ajo",
-            "quantity": 2,
-            "unit": "unidades"
+            "quantity": 6,
+            "unit": "g"
           },
           {
             "name": "setas",
@@ -184,23 +256,23 @@
           },
           {
             "name": "patata",
-            "quantity": 3,
-            "unit": "unidades"
+            "quantity": 540,
+            "unit": "g"
           },
           {
             "name": "zanahoria",
-            "quantity": 2,
-            "unit": "unidades"
+            "quantity": 160,
+            "unit": "g"
           },
           {
             "name": "diente de ajo",
-            "quantity": 2,
-            "unit": "unidades"
+            "quantity": 6,
+            "unit": "g"
           },
           {
             "name": "cebolla",
-            "quantity": 0.5,
-            "unit": "unidades"
+            "quantity": 75,
+            "unit": "g"
           },
           {
             "name": "hueso de jamón o panceta (estimado como panceta)",
@@ -265,23 +337,23 @@
         "ingredients": [
           {
             "name": "pimiento verde",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 150,
+            "unit": "g"
           },
           {
             "name": "pimiento rojo",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 150,
+            "unit": "g"
           },
           {
             "name": "pimiento amarillo",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 150,
+            "unit": "g"
           },
           {
             "name": "cebolla",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 150,
+            "unit": "g"
           },
           {
             "name": "tofu",
@@ -369,33 +441,33 @@
           },
           {
             "name": "cebolla",
-            "quantity": 0.5,
-            "unit": "unidades"
+            "quantity": 75,
+            "unit": "g"
           },
           {
             "name": "pimiento rojo o verde",
-            "quantity": 0.5,
-            "unit": "unidades"
+            "quantity": 75,
+            "unit": "g"
           },
           {
             "name": "zanahoria",
-            "quantity": 0.75,
-            "unit": "unidades"
+            "quantity": 60,
+            "unit": "g"
           },
           {
             "name": "calabacín",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 200,
+            "unit": "g"
           },
           {
             "name": "espárragos trigueros",
-            "quantity": 5,
-            "unit": "unidades"
+            "quantity": 100,
+            "unit": "g"
           },
           {
             "name": "champiñones",
-            "quantity": 7.5,
-            "unit": "unidades"
+            "quantity": 150,
+            "unit": "g"
           },
           {
             "name": "tomate triturado",
@@ -537,13 +609,13 @@
           },
           {
             "name": "cebolla",
-            "quantity": 0.667,
-            "unit": "unidades"
+            "quantity": 100,
+            "unit": "g"
           },
           {
             "name": "zanahoria",
-            "quantity": 1.25,
-            "unit": "unidades"
+            "quantity": 100,
+            "unit": "g"
           },
           {
             "name": "tomate triturado",
@@ -606,13 +678,13 @@
           },
           {
             "name": "champiñones",
-            "quantity": 20,
-            "unit": "unidades"
+            "quantity": 400,
+            "unit": "g"
           },
           {
             "name": "diente de ajo",
-            "quantity": 2,
-            "unit": "unidades"
+            "quantity": 6,
+            "unit": "g"
           },
           {
             "name": "cayena",
@@ -752,13 +824,13 @@
           },
           {
             "name": "patata",
-            "quantity": 3,
-            "unit": "unidades"
+            "quantity": 540,
+            "unit": "g"
           },
           {
             "name": "zanahoria",
-            "quantity": 2,
-            "unit": "unidades"
+            "quantity": 160,
+            "unit": "g"
           },
           {
             "name": "huevo",
@@ -772,13 +844,13 @@
           },
           {
             "name": "cebolla",
-            "quantity": 0.5,
-            "unit": "unidades"
+            "quantity": 75,
+            "unit": "g"
           },
           {
             "name": "tomate",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 150,
+            "unit": "g"
           },
           {
             "name": "aceitunas",
@@ -897,13 +969,13 @@
           },
           {
             "name": "cebolla",
-            "quantity": 0.667,
-            "unit": "unidades"
+            "quantity": 100,
+            "unit": "g"
           },
           {
             "name": "diente de ajo",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 3,
+            "unit": "g"
           },
           {
             "name": "tomate triturado",
@@ -967,13 +1039,13 @@
           },
           {
             "name": "zanahoria",
-            "quantity": 1.25,
-            "unit": "unidades"
+            "quantity": 100,
+            "unit": "g"
           },
           {
             "name": "pimiento rojo",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 150,
+            "unit": "g"
           },
           {
             "name": "repollo rojo",
@@ -982,8 +1054,8 @@
           },
           {
             "name": "diente de ajo",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 3,
+            "unit": "g"
           },
           {
             "name": "salsa de soja",
@@ -1041,8 +1113,8 @@
           },
           {
             "name": "champiñones",
-            "quantity": 5,
-            "unit": "unidades"
+            "quantity": 100,
+            "unit": "g"
           },
           {
             "name": "tomate triturado",
@@ -1122,8 +1194,8 @@
           },
           {
             "name": "diente de ajo",
-            "quantity": 4,
-            "unit": "unidades"
+            "quantity": 12,
+            "unit": "g"
           },
           {
             "name": "vinagre",
@@ -1196,18 +1268,18 @@
         "ingredients": [
           {
             "name": "puerro",
-            "quantity": 1.33,
-            "unit": "unidades"
+            "quantity": 200,
+            "unit": "g"
           },
           {
             "name": "patata",
-            "quantity": 3,
-            "unit": "unidades"
+            "quantity": 540,
+            "unit": "g"
           },
           {
             "name": "zanahoria",
-            "quantity": 3,
-            "unit": "unidades"
+            "quantity": 240,
+            "unit": "g"
           },
           {
             "name": "aceite de oliva virgen extra",
@@ -1277,13 +1349,13 @@
           },
           {
             "name": "cebolla",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 150,
+            "unit": "g"
           },
           {
             "name": "diente de ajo",
-            "quantity": 8,
-            "unit": "unidades"
+            "quantity": 24,
+            "unit": "g"
           },
           {
             "name": "vinagre",
@@ -1394,18 +1466,18 @@
           },
           {
             "name": "calabacín",
-            "quantity": 0.75,
-            "unit": "unidades"
+            "quantity": 150,
+            "unit": "g"
           },
           {
             "name": "cebolla",
-            "quantity": 0.2,
-            "unit": "unidades"
+            "quantity": 30,
+            "unit": "g"
           },
           {
             "name": "champiñones",
-            "quantity": 6,
-            "unit": "unidades"
+            "quantity": 120,
+            "unit": "g"
           },
           {
             "name": "nata líquida",
@@ -1490,18 +1562,18 @@
         "ingredients": [
           {
             "name": "cebolla",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 150,
+            "unit": "g"
           },
           {
             "name": "diente de ajo",
-            "quantity": 2,
-            "unit": "unidades"
+            "quantity": 6,
+            "unit": "g"
           },
           {
             "name": "cebolleta",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 60,
+            "unit": "g"
           },
           {
             "name": "caldo de verduras",
@@ -1535,13 +1607,13 @@
           },
           {
             "name": "puerro",
-            "quantity": 0.67,
-            "unit": "unidades"
+            "quantity": 101,
+            "unit": "g"
           },
           {
             "name": "zanahoria",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 80,
+            "unit": "g"
           },
           {
             "name": "espinacas",
@@ -1734,13 +1806,13 @@
         "ingredients": [
           {
             "name": "tomate",
-            "quantity": 6.67,
-            "unit": "unidades"
+            "quantity": 1001,
+            "unit": "g"
           },
           {
             "name": "diente de ajo",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 3,
+            "unit": "g"
           },
           {
             "name": "pan",
@@ -1806,8 +1878,8 @@
         "ingredients": [
           {
             "name": "diente de ajo",
-            "quantity": 4,
-            "unit": "unidades"
+            "quantity": 12,
+            "unit": "g"
           },
           {
             "name": "cayena molida",
@@ -1905,13 +1977,13 @@
           },
           {
             "name": "pepino",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 300,
+            "unit": "g"
           },
           {
             "name": "diente de ajo",
-            "quantity": 2,
-            "unit": "unidades"
+            "quantity": 6,
+            "unit": "g"
           },
           {
             "name": "vinagre de vino",
@@ -1988,8 +2060,8 @@
           },
           {
             "name": "diente de ajo",
-            "quantity": 2,
-            "unit": "unidades"
+            "quantity": 6,
+            "unit": "g"
           },
           {
             "name": "perejil",
@@ -2074,8 +2146,8 @@
           },
           {
             "name": "cebolla",
-            "quantity": 0.333,
-            "unit": "unidades"
+            "quantity": 50,
+            "unit": "g"
           },
           {
             "name": "sal",
@@ -2089,8 +2161,8 @@
           },
           {
             "name": "champiñones",
-            "quantity": 10,
-            "unit": "unidades"
+            "quantity": 200,
+            "unit": "g"
           },
           {
             "name": "huevo",
@@ -2151,8 +2223,8 @@
           },
           {
             "name": "cebolla",
-            "quantity": 3.33,
-            "unit": "unidades"
+            "quantity": 500,
+            "unit": "g"
           },
           {
             "name": "agua",
@@ -2273,8 +2345,8 @@
           },
           {
             "name": "diente de ajo",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 3,
+            "unit": "g"
           },
           {
             "name": "judías verdes",
@@ -2283,13 +2355,13 @@
           },
           {
             "name": "champiñones",
-            "quantity": 5,
-            "unit": "unidades"
+            "quantity": 100,
+            "unit": "g"
           },
           {
             "name": "brócoli",
-            "quantity": 0.25,
-            "unit": "unidades"
+            "quantity": 100,
+            "unit": "g"
           },
           {
             "name": "pollo o huevo (opcional, no incluido en nutrición)",
@@ -2344,8 +2416,8 @@
         "ingredients": [
           {
             "name": "diente de ajo",
-            "quantity": 2,
-            "unit": "unidades"
+            "quantity": 6,
+            "unit": "g"
           },
           {
             "name": "pan",
@@ -2448,8 +2520,8 @@
           },
           {
             "name": "aguacate",
-            "quantity": 0.667,
-            "unit": "unidades"
+            "quantity": 100,
+            "unit": "g"
           },
           {
             "name": "queso crema",
@@ -2600,13 +2672,13 @@
           },
           {
             "name": "champiñones",
-            "quantity": 12.5,
-            "unit": "unidades"
+            "quantity": 250,
+            "unit": "g"
           },
           {
             "name": "cebolla",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 150,
+            "unit": "g"
           },
           {
             "name": "tomate frito",
@@ -2620,8 +2692,8 @@
           },
           {
             "name": "diente de ajo",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 3,
+            "unit": "g"
           },
           {
             "name": "queso feta o queso en lonchas (estimado como feta)",
@@ -2696,13 +2768,13 @@
           },
           {
             "name": "cebolla",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 150,
+            "unit": "g"
           },
           {
             "name": "patata",
-            "quantity": 4,
-            "unit": "unidades"
+            "quantity": 720,
+            "unit": "g"
           },
           {
             "name": "huevo",
@@ -2757,18 +2829,18 @@
         "ingredients": [
           {
             "name": "puerro",
-            "quantity": 1.33,
-            "unit": "unidades"
+            "quantity": 200,
+            "unit": "g"
           },
           {
             "name": "zanahoria",
-            "quantity": 1.875,
-            "unit": "unidades"
+            "quantity": 150,
+            "unit": "g"
           },
           {
             "name": "patata",
-            "quantity": 2,
-            "unit": "unidades"
+            "quantity": 360,
+            "unit": "g"
           },
           {
             "name": "aceite de oliva virgen extra",
@@ -2811,8 +2883,8 @@
         "ingredients": [
           {
             "name": "calabacín",
-            "quantity": 1.5,
-            "unit": "unidades"
+            "quantity": 300,
+            "unit": "g"
           },
           {
             "name": "hummus",
@@ -2865,8 +2937,8 @@
         "ingredients": [
           {
             "name": "pimiento rojo",
-            "quantity": 3,
-            "unit": "unidades"
+            "quantity": 450,
+            "unit": "g"
           }
         ],
         "steps": [
@@ -2908,18 +2980,18 @@
           },
           {
             "name": "zanahoria",
-            "quantity": 1.25,
-            "unit": "unidades"
+            "quantity": 100,
+            "unit": "g"
           },
           {
             "name": "patata",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 180,
+            "unit": "g"
           },
           {
             "name": "cebolla",
-            "quantity": 0.5,
-            "unit": "unidades"
+            "quantity": 75,
+            "unit": "g"
           },
           {
             "name": "aceite de oliva virgen extra",
@@ -2962,18 +3034,18 @@
         "ingredients": [
           {
             "name": "coliflor",
-            "quantity": 0.31,
-            "unit": "unidades"
+            "quantity": 248,
+            "unit": "g"
           },
           {
             "name": "cebolla",
-            "quantity": 0.333,
-            "unit": "unidades"
+            "quantity": 50,
+            "unit": "g"
           },
           {
             "name": "champiñones",
-            "quantity": 2.5,
-            "unit": "unidades"
+            "quantity": 50,
+            "unit": "g"
           },
           {
             "name": "queso parmesano",
@@ -3032,8 +3104,8 @@
         "ingredients": [
           {
             "name": "coliflor",
-            "quantity": 0.5,
-            "unit": "unidades"
+            "quantity": 400,
+            "unit": "g"
           }
         ],
         "steps": [
@@ -3078,18 +3150,18 @@
           },
           {
             "name": "pimiento rojo",
-            "quantity": 0.5,
-            "unit": "unidades"
+            "quantity": 75,
+            "unit": "g"
           },
           {
             "name": "calabacín",
-            "quantity": 0.5,
-            "unit": "unidades"
+            "quantity": 100,
+            "unit": "g"
           },
           {
             "name": "zanahoria",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 80,
+            "unit": "g"
           },
           {
             "name": "leche de coco ligera",
@@ -3165,8 +3237,8 @@
         "ingredients": [
           {
             "name": "berenjena",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 300,
+            "unit": "g"
           },
           {
             "name": "aceite de oliva virgen extra",
@@ -3215,18 +3287,18 @@
           },
           {
             "name": "pimiento rojo",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 150,
+            "unit": "g"
           },
           {
             "name": "calabacín",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 200,
+            "unit": "g"
           },
           {
             "name": "zanahoria",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 80,
+            "unit": "g"
           },
           {
             "name": "leche de coco ligera",
@@ -3305,18 +3377,18 @@
         "ingredients": [
           {
             "name": "calabacín",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 200,
+            "unit": "g"
           },
           {
             "name": "cebolla",
-            "quantity": 0.667,
-            "unit": "unidades"
+            "quantity": 100,
+            "unit": "g"
           },
           {
             "name": "pimiento verde",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 150,
+            "unit": "g"
           },
           {
             "name": "tomate triturado",
@@ -3365,8 +3437,8 @@
         "ingredients": [
           {
             "name": "patata",
-            "quantity": 2,
-            "unit": "unidades"
+            "quantity": 360,
+            "unit": "g"
           },
           {
             "name": "chorizo",
@@ -3375,13 +3447,13 @@
           },
           {
             "name": "cebolla",
-            "quantity": 0.667,
-            "unit": "unidades"
+            "quantity": 100,
+            "unit": "g"
           },
           {
             "name": "diente de ajo",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 3,
+            "unit": "g"
           },
           {
             "name": "aceite de oliva virgen extra",
@@ -3435,13 +3507,13 @@
           },
           {
             "name": "champiñones",
-            "quantity": 7.5,
-            "unit": "unidades"
+            "quantity": 150,
+            "unit": "g"
           },
           {
             "name": "cebolla",
-            "quantity": 0.5,
-            "unit": "unidades"
+            "quantity": 75,
+            "unit": "g"
           },
           {
             "name": "caldo de verduras",
@@ -3554,23 +3626,23 @@
           },
           {
             "name": "calabacín",
-            "quantity": 0.75,
-            "unit": "unidades"
+            "quantity": 150,
+            "unit": "g"
           },
           {
             "name": "zanahoria",
-            "quantity": 1.25,
-            "unit": "unidades"
+            "quantity": 100,
+            "unit": "g"
           },
           {
             "name": "cebolla",
-            "quantity": 0.533,
-            "unit": "unidades"
+            "quantity": 80,
+            "unit": "g"
           },
           {
             "name": "pimiento rojo",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 150,
+            "unit": "g"
           },
           {
             "name": "aceite de oliva virgen extra",
@@ -3613,8 +3685,8 @@
         "ingredients": [
           {
             "name": "alcachofas cocidas escurridas",
-            "quantity": 10,
-            "unit": "unidades"
+            "quantity": 400,
+            "unit": "g"
           },
           {
             "name": "jamón serrano en tacos",
@@ -3623,8 +3695,8 @@
           },
           {
             "name": "diente de ajo",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 3,
+            "unit": "g"
           },
           {
             "name": "aceite de oliva virgen extra",
@@ -3672,18 +3744,18 @@
           },
           {
             "name": "zanahoria",
-            "quantity": 2,
-            "unit": "unidades"
+            "quantity": 160,
+            "unit": "g"
           },
           {
             "name": "pepino",
-            "quantity": 0.5,
-            "unit": "unidades"
+            "quantity": 150,
+            "unit": "g"
           },
           {
             "name": "pimiento rojo",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 150,
+            "unit": "g"
           }
         ],
         "steps": [
@@ -3731,23 +3803,23 @@
           },
           {
             "name": "calabacín",
-            "quantity": 0.6,
-            "unit": "unidades"
+            "quantity": 120,
+            "unit": "g"
           },
           {
             "name": "zanahoria",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 80,
+            "unit": "g"
           },
           {
             "name": "pimiento rojo",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 150,
+            "unit": "g"
           },
           {
             "name": "cebolla",
-            "quantity": 0.333,
-            "unit": "unidades"
+            "quantity": 50,
+            "unit": "g"
           },
           {
             "name": "aceite de oliva virgen extra",
@@ -3909,8 +3981,8 @@
           },
           {
             "name": "diente de ajo",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 3,
+            "unit": "g"
           },
           {
             "name": "aceite de oliva virgen extra",
@@ -3954,18 +4026,18 @@
         "ingredients": [
           {
             "name": "calabacín",
-            "quantity": 2,
-            "unit": "unidades"
+            "quantity": 400,
+            "unit": "g"
           },
           {
             "name": "patata",
-            "quantity": 0.75,
-            "unit": "unidades"
+            "quantity": 135,
+            "unit": "g"
           },
           {
             "name": "cebolla",
-            "quantity": 0.533,
-            "unit": "unidades"
+            "quantity": 80,
+            "unit": "g"
           },
           {
             "name": "caldo de verduras",
@@ -4018,18 +4090,18 @@
           },
           {
             "name": "calabacín",
-            "quantity": 0.75,
-            "unit": "unidades"
+            "quantity": 150,
+            "unit": "g"
           },
           {
             "name": "pimiento rojo",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 150,
+            "unit": "g"
           },
           {
             "name": "zanahoria",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 80,
+            "unit": "g"
           },
           {
             "name": "aceite de oliva virgen extra",
@@ -4128,18 +4200,18 @@
         "ingredients": [
           {
             "name": "patata",
-            "quantity": 2,
-            "unit": "unidades"
+            "quantity": 360,
+            "unit": "g"
           },
           {
             "name": "zanahoria",
-            "quantity": 1.25,
-            "unit": "unidades"
+            "quantity": 100,
+            "unit": "g"
           },
           {
             "name": "cebolla",
-            "quantity": 0.533,
-            "unit": "unidades"
+            "quantity": 80,
+            "unit": "g"
           },
           {
             "name": "leche entera",
@@ -4376,8 +4448,8 @@
         "ingredients": [
           {
             "name": "tomate",
-            "quantity": 1.667,
-            "unit": "unidades"
+            "quantity": 250,
+            "unit": "g"
           },
           {
             "name": "aceite de oliva virgen extra",
@@ -4480,8 +4552,8 @@
         "ingredients": [
           {
             "name": "tomates cherry",
-            "quantity": 13.333,
-            "unit": "unidades"
+            "quantity": 200,
+            "unit": "g"
           },
           {
             "name": "requesón",
@@ -4589,18 +4661,18 @@
           },
           {
             "name": "calabacín",
-            "quantity": 0.75,
-            "unit": "unidades"
+            "quantity": 150,
+            "unit": "g"
           },
           {
             "name": "zanahoria",
-            "quantity": 1.25,
-            "unit": "unidades"
+            "quantity": 100,
+            "unit": "g"
           },
           {
             "name": "cebolla",
-            "quantity": 0.4,
-            "unit": "unidades"
+            "quantity": 60,
+            "unit": "g"
           },
           {
             "name": "caldo de verduras",
@@ -4664,8 +4736,8 @@
           },
           {
             "name": "tomate",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 150,
+            "unit": "g"
           },
           {
             "name": "aceite de oliva virgen extra",
@@ -4719,8 +4791,8 @@
           },
           {
             "name": "tomate",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 150,
+            "unit": "g"
           },
           {
             "name": "maíz",
@@ -4769,13 +4841,13 @@
         "ingredients": [
           {
             "name": "lechuga",
-            "quantity": 0.5,
-            "unit": "unidades"
+            "quantity": 150,
+            "unit": "g"
           },
           {
             "name": "tomate",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 150,
+            "unit": "g"
           },
           {
             "name": "atún al natural escurrido",
@@ -4841,18 +4913,18 @@
           },
           {
             "name": "tomate",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 150,
+            "unit": "g"
           },
           {
             "name": "pepino",
-            "quantity": 0.333,
-            "unit": "unidades"
+            "quantity": 100,
+            "unit": "g"
           },
           {
             "name": "cebolla roja",
-            "quantity": 0.333,
-            "unit": "unidades"
+            "quantity": 50,
+            "unit": "g"
           },
           {
             "name": "aceite de oliva virgen extra",
@@ -5009,8 +5081,8 @@
         "ingredients": [
           {
             "name": "tomate",
-            "quantity": 1.333,
-            "unit": "unidades"
+            "quantity": 200,
+            "unit": "g"
           },
           {
             "name": "mozzarella",
@@ -5062,8 +5134,8 @@
         "ingredients": [
           {
             "name": "espárragos blancos en conserva escurridos",
-            "quantity": 10,
-            "unit": "unidades"
+            "quantity": 250,
+            "unit": "g"
           }
         ],
         "steps": [
@@ -5100,8 +5172,8 @@
         "ingredients": [
           {
             "name": "boniato",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 300,
+            "unit": "g"
           }
         ],
         "steps": [
@@ -5217,8 +5289,8 @@
           },
           {
             "name": "diente de ajo",
-            "quantity": 1,
-            "unit": "unidades"
+            "quantity": 3,
+            "unit": "g"
           },
           {
             "name": "pimentón",
@@ -5459,8 +5531,8 @@
         "ingredients": [
           {
             "name": "patata",
-            "quantity": 2,
-            "unit": "unidades"
+            "quantity": 360,
+            "unit": "g"
           },
           {
             "name": "huevo",
@@ -5513,13 +5585,13 @@
         "ingredients": [
           {
             "name": "patata",
-            "quantity": 2,
-            "unit": "unidades"
+            "quantity": 360,
+            "unit": "g"
           },
           {
             "name": "cebolla",
-            "quantity": 0.667,
-            "unit": "unidades"
+            "quantity": 100,
+            "unit": "g"
           },
           {
             "name": "huevo",
@@ -5615,8 +5687,8 @@
         "ingredients": [
           {
             "name": "patata",
-            "quantity": 1.5,
-            "unit": "unidades"
+            "quantity": 270,
+            "unit": "g"
           },
           {
             "name": "aceite de oliva virgen extra",
@@ -5766,8 +5838,8 @@
         "ingredients": [
           {
             "name": "calabacín",
-            "quantity": 1.5,
-            "unit": "unidades"
+            "quantity": 300,
+            "unit": "g"
           },
           {
             "name": "huevo",
@@ -5819,8 +5891,8 @@
         "ingredients": [
           {
             "name": "calabacín",
-            "quantity": 1.5,
-            "unit": "unidades"
+            "quantity": 300,
+            "unit": "g"
           },
           {
             "name": "aceite de oliva virgen extra",
@@ -5917,13 +5989,13 @@
           },
           {
             "name": "champiñones",
-            "quantity": 5,
-            "unit": "unidades"
+            "quantity": 100,
+            "unit": "g"
           },
           {
             "name": "calabacín",
-            "quantity": 0.5,
-            "unit": "unidades"
+            "quantity": 100,
+            "unit": "g"
           },
           {
             "name": "aceite de oliva virgen extra",
@@ -7194,18 +7266,18 @@
                     "ingredients": [
                       {
                         "name": "lechuga",
-                        "quantity": 0.5,
-                        "unit": "unidades"
+                        "quantity": 150,
+                        "unit": "g"
                       },
                       {
                         "name": "tomate",
-                        "quantity": 1,
-                        "unit": "unidades"
+                        "quantity": 150,
+                        "unit": "g"
                       },
                       {
                         "name": "pepino",
-                        "quantity": 0.333,
-                        "unit": "unidades"
+                        "quantity": 100,
+                        "unit": "g"
                       },
                       {
                         "name": "aceite de oliva virgen extra",
@@ -7264,18 +7336,18 @@
                     "ingredients": [
                       {
                         "name": "calabacín",
-                        "quantity": 2,
-                        "unit": "unidades"
+                        "quantity": 400,
+                        "unit": "g"
                       },
                       {
                         "name": "patata",
-                        "quantity": 0.75,
-                        "unit": "unidades"
+                        "quantity": 135,
+                        "unit": "g"
                       },
                       {
                         "name": "cebolla",
-                        "quantity": 0.533,
-                        "unit": "unidades"
+                        "quantity": 80,
+                        "unit": "g"
                       },
                       {
                         "name": "caldo de verduras",
@@ -7386,18 +7458,18 @@
                       },
                       {
                         "name": "pimiento rojo",
-                        "quantity": 0.5,
-                        "unit": "unidades"
+                        "quantity": 75,
+                        "unit": "g"
                       },
                       {
                         "name": "calabacín",
-                        "quantity": 0.5,
-                        "unit": "unidades"
+                        "quantity": 100,
+                        "unit": "g"
                       },
                       {
                         "name": "zanahoria",
-                        "quantity": 1,
-                        "unit": "unidades"
+                        "quantity": 80,
+                        "unit": "g"
                       },
                       {
                         "name": "leche de coco ligera",
@@ -7496,18 +7568,18 @@
                       },
                       {
                         "name": "zanahoria",
-                        "quantity": 1.25,
-                        "unit": "unidades"
+                        "quantity": 100,
+                        "unit": "g"
                       },
                       {
                         "name": "patata",
-                        "quantity": 1,
-                        "unit": "unidades"
+                        "quantity": 180,
+                        "unit": "g"
                       },
                       {
                         "name": "cebolla",
-                        "quantity": 0.5,
-                        "unit": "unidades"
+                        "quantity": 75,
+                        "unit": "g"
                       },
                       {
                         "name": "aceite de oliva virgen extra",
@@ -7574,18 +7646,18 @@
                       },
                       {
                         "name": "calabacín",
-                        "quantity": 0.75,
-                        "unit": "unidades"
+                        "quantity": 150,
+                        "unit": "g"
                       },
                       {
                         "name": "zanahoria",
-                        "quantity": 1.25,
-                        "unit": "unidades"
+                        "quantity": 100,
+                        "unit": "g"
                       },
                       {
                         "name": "cebolla",
-                        "quantity": 0.4,
-                        "unit": "unidades"
+                        "quantity": 60,
+                        "unit": "g"
                       },
                       {
                         "name": "caldo de verduras",
@@ -7643,8 +7715,8 @@
                     "ingredients": [
                       {
                         "name": "boniato",
-                        "quantity": 1,
-                        "unit": "unidades"
+                        "quantity": 300,
+                        "unit": "g"
                       }
                     ],
                     "steps": [
@@ -7692,13 +7764,13 @@
                       },
                       {
                         "name": "cebolla",
-                        "quantity": 1,
-                        "unit": "unidades"
+                        "quantity": 150,
+                        "unit": "g"
                       },
                       {
                         "name": "patata",
-                        "quantity": 4,
-                        "unit": "unidades"
+                        "quantity": 720,
+                        "unit": "g"
                       },
                       {
                         "name": "huevo",
@@ -7777,13 +7849,13 @@
                     "ingredients": [
                       {
                         "name": "lechuga",
-                        "quantity": 0.5,
-                        "unit": "unidades"
+                        "quantity": 150,
+                        "unit": "g"
                       },
                       {
                         "name": "tomate",
-                        "quantity": 1,
-                        "unit": "unidades"
+                        "quantity": 150,
+                        "unit": "g"
                       },
                       {
                         "name": "atún al natural escurrido",
@@ -7907,13 +7979,13 @@
                     "ingredients": [
                       {
                         "name": "patata",
-                        "quantity": 2,
-                        "unit": "unidades"
+                        "quantity": 360,
+                        "unit": "g"
                       },
                       {
                         "name": "cebolla",
-                        "quantity": 0.667,
-                        "unit": "unidades"
+                        "quantity": 100,
+                        "unit": "g"
                       },
                       {
                         "name": "huevo",
@@ -8028,18 +8100,18 @@
                       },
                       {
                         "name": "calabacín",
-                        "quantity": 0.75,
-                        "unit": "unidades"
+                        "quantity": 150,
+                        "unit": "g"
                       },
                       {
                         "name": "zanahoria",
-                        "quantity": 1.25,
-                        "unit": "unidades"
+                        "quantity": 100,
+                        "unit": "g"
                       },
                       {
                         "name": "cebolla",
-                        "quantity": 0.4,
-                        "unit": "unidades"
+                        "quantity": 60,
+                        "unit": "g"
                       },
                       {
                         "name": "caldo de verduras",
@@ -8219,18 +8291,18 @@
                       },
                       {
                         "name": "zanahoria",
-                        "quantity": 1.25,
-                        "unit": "unidades"
+                        "quantity": 100,
+                        "unit": "g"
                       },
                       {
                         "name": "patata",
-                        "quantity": 1,
-                        "unit": "unidades"
+                        "quantity": 180,
+                        "unit": "g"
                       },
                       {
                         "name": "cebolla",
-                        "quantity": 0.5,
-                        "unit": "unidades"
+                        "quantity": 75,
+                        "unit": "g"
                       },
                       {
                         "name": "aceite de oliva virgen extra",
@@ -8345,8 +8417,8 @@
                     "ingredients": [
                       {
                         "name": "alcachofas cocidas escurridas",
-                        "quantity": 10,
-                        "unit": "unidades"
+                        "quantity": 400,
+                        "unit": "g"
                       },
                       {
                         "name": "jamón serrano en tacos",
@@ -8355,8 +8427,8 @@
                       },
                       {
                         "name": "diente de ajo",
-                        "quantity": 1,
-                        "unit": "unidades"
+                        "quantity": 3,
+                        "unit": "g"
                       },
                       {
                         "name": "aceite de oliva virgen extra",
@@ -8489,18 +8561,18 @@
                       },
                       {
                         "name": "zanahoria",
-                        "quantity": 1.25,
-                        "unit": "unidades"
+                        "quantity": 100,
+                        "unit": "g"
                       },
                       {
                         "name": "patata",
-                        "quantity": 1,
-                        "unit": "unidades"
+                        "quantity": 180,
+                        "unit": "g"
                       },
                       {
                         "name": "cebolla",
-                        "quantity": 0.5,
-                        "unit": "unidades"
+                        "quantity": 75,
+                        "unit": "g"
                       },
                       {
                         "name": "aceite de oliva virgen extra",
