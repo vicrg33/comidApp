@@ -8768,7 +8768,7 @@
               "requiredQuantity": null,
               "manual": true,
               "override": false,
-              "bought": false
+              "bought": true
             },
             {
               "id": "6d140278-50f6-475f-95b9-db52762c6aa1",
@@ -8818,7 +8818,7 @@
               "requiredQuantity": null,
               "manual": true,
               "override": false,
-              "bought": false
+              "bought": true
             },
             {
               "id": "1332e31e-8efa-4876-9cf0-7cf029800dee",
